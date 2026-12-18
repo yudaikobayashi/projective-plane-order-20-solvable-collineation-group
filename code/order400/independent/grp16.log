@@ -1,0 +1,7 @@
+Z16 {1: 1, 2: 1, 4: 2, 8: 4, 16: 8} abelian |Phi|= 8
+Z4xZ4 {1: 1, 2: 3, 4: 12} abelian |Phi|= 4
+Z8xZ2 {1: 1, 2: 3, 4: 4, 8: 8} abelian |Phi|= 4
+Z4sZ4 {1: 1, 2: 3, 4: 12} nonabelian |Phi|= 4
+M16 {1: 1, 2: 3, 4: 4, 8: 8} nonabelian |Phi|= 4
+Q16 {1: 1, 2: 1, 4: 10, 8: 4} nonabelian |Phi|= 4
+Z2xQ8 {1: 1, 2: 3, 4: 12} nonabelian |Phi|= 2

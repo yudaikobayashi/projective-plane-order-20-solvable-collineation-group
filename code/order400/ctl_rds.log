@@ -1,0 +1,6 @@
+q = 4 | f=0: solutions 0 nodes 1 / abelian: solutions 16 nodes 21 / abelian: solutions 16 nodes 21 / nonabelian: solutions 32 nodes 21
+q = 5 | f=0: solutions 20 nodes 46 / abelian: solutions 20 nodes 46 / abelian: solutions 20 nodes 46 / abelian: solutions 20 nodes 46 / abelian: solutions 20 nodes 46 / abelian: solutions 20 nodes 46 / abelian: solutions 20 nodes 46 / abelian: solutions 20 nodes 46
+q = 7 | f=0: solutions 42 nodes 722 / abelian: solutions 42 nodes 722 / abelian: solutions 42 nodes 722 / abelian: solutions 42 nodes 722 / abelian: solutions 42 nodes 722 / abelian: solutions 42 nodes 722
+q = 8 | f=0: solutions 0 nodes 1 / abelian: solutions 4096 nodes 14217 / nonabelian: solutions 1024 nodes 5449 / nonabelian: solutions 1024 nodes 5449 / nonabelian: solutions 1024 nodes 5449
+q = 9 | f=0: solutions 1+ nodes 8 / abelian: solutions 1+ nodes 8 / nonabelian: solutions 1+ nodes 8 / nonabelian: solutions 1+ nodes 8 / abelian: solutions 1+ nodes 8 / nonabelian: solutions 1+ nodes 8
+q = 16 | f=0: solutions 0 nodes 1 / abelian: solutions 1+ nodes 15 / nonabelian: solutions 1+ nodes 15 / nonabelian: solutions 1+ nodes 15 / nonabelian: solutions 1+ nodes 15

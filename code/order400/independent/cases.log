@@ -1,0 +1,17 @@
+translation classes of E: 128
+Z25: (G,N) classes 3  (G,N,E) classes 22
+Z5^2: number of commuting (A,B) 3616
+ phi orbit (size 90 ) stabiliser 512  possible U [0, 1, 2, 3, 4, 5]  cumulative (G,N) 3  (G,N,E) 12
+ phi orbit (size 360 ) stabiliser 128  possible U [0, 1, 2, 3, 4, 5]  cumulative (G,N) 5  (G,N,E) 60
+ phi orbit (size 90 ) stabiliser 512  possible U [0, 1, 2, 3, 4, 5]  cumulative (G,N) 7  (G,N,E) 72
+ phi orbit (size 720 ) stabiliser 64  possible U [2, 5]  cumulative (G,N) 9  (G,N,E) 136
+ phi orbit (size 360 ) stabiliser 128  possible U [2, 5]  cumulative (G,N) 11  (G,N,E) 168
+ phi orbit (size 360 ) stabiliser 128  possible U [2, 5]  cumulative (G,N) 13  (G,N,E) 200
+ phi orbit (size 1440 ) stabiliser 32  possible U [3, 5]  cumulative (G,N) 14  (G,N,E) 328
+ phi orbit (size 180 ) stabiliser 256  possible U [0, 1, 2, 3, 4, 5]  cumulative (G,N) 16  (G,N,E) 352
+ phi orbit (size 1 ) stabiliser 46080  possible U [0, 1, 2, 3, 4, 5]  cumulative (G,N) 17  (G,N,E) 354
+ phi orbit (size 12 ) stabiliser 3840  possible U [0, 1, 2, 3, 4, 5]  cumulative (G,N) 18  (G,N,E) 370
+ phi orbit (size 3 ) stabiliser 15360  possible U [0, 1, 2, 3, 4, 5]  cumulative (G,N) 19  (G,N,E) 374
+number of phi 3616  covered by the orbits 3616
+Z5^2: (G,N) classes 19  (G,N,E) classes 374
+total (G,N) 22  (G,N,E) 396

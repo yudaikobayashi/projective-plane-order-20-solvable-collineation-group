@@ -1,0 +1,4 @@
+q=5 f=id K=<(1, 1)> abelian: unconstrained solutions 20 nodes 142 / quotient |K|=5: 6 images, constrained counts all agree
+q=7 f=id K=<(0, 1)> abelian: unconstrained solutions 42 nodes 5775 / quotient |K|=7: 8 images, constrained counts all agree
+q=8 f=id K=<(0, 1)> abelian: unconstrained solutions 4096 nodes 118816 / quotient |K|=4: 112 images, constrained counts all agree
+q=8 f=id K=<(3, 5)> abelian: unconstrained solutions 4096 nodes 118816 / quotient |K|=4: 112 images, constrained counts all agree

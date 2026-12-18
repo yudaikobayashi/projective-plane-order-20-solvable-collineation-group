@@ -1,0 +1,10 @@
+q=4 f=id abelian: unconstrained solutions 16 nodes 64 / quotient |K|=2: 4 images, constrained counts all agree
+q=4 f=d^2 nonabelian: unconstrained solutions 32 nodes 80 / quotient |K|=2: 4 images, constrained counts all agree
+q=4 f=0 abelian: unconstrained solutions 0 nodes 1
+q=5 f=id abelian: unconstrained solutions 20 nodes 142 / quotient |K|=5: 1 images, constrained counts all agree
+q=5 f=2d abelian: unconstrained solutions 20 nodes 142
+q=7 f=id abelian: unconstrained solutions 42 nodes 5775 / quotient |K|=7: 1 images, constrained counts all agree
+q=7 f=2d abelian: unconstrained solutions 42 nodes 5783
+q=8 f=id abelian: unconstrained solutions 4096 nodes 118816 / quotient |K|=2: 512 images, constrained counts all agree
+q=8 f=d^2 nonabelian: unconstrained solutions 1024 nodes 24706 / quotient |K|=2: 128 images, constrained counts all agree
+q=8 f=0 abelian: unconstrained solutions 0 nodes 1

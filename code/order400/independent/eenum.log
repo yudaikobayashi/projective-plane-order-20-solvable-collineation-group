@@ -1,0 +1,8 @@
+S_Z16.txt: vectors(sum20,sq40)=36466264  solutions=0
+S_Z4xZ4.txt: vectors(sum20,sq40)=36466264  solutions=2048
+  W mask  2089 { 0 3 5 11 } : 2048
+S_Z8xZ2.txt: vectors(sum20,sq40)=36466264  solutions=0
+S_Z4sZ4.txt: vectors(sum20,sq40)=36466264  solutions=0
+S_M16.txt: vectors(sum20,sq40)=36466264  solutions=0
+S_Q16.txt: vectors(sum20,sq40)=36466264  solutions=0
+S_Z2xQ8.txt: vectors(sum20,sq40)=36466264  solutions=0

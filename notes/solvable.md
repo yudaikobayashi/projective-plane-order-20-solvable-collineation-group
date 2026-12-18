@@ -1,0 +1,151 @@
+# The collineation group of a plane of order 20 is solvable
+
+Π is a projective plane of order 20 and G = Aut Π. We use [`sylow.md`](sylow.md), [`order7.md`](order7.md), [`nonsolvable.md`](nonsolvable.md), [`sl25.md`](sl25.md), [`homology19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19.md) and [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md); the order 400 is removed in [`order400.md`](order400.md).
+
+Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of order 5 has all its fixed points on a line l_τ and all its fixed lines through a point c_τ ∈ l_τ; it fixes f_τ = 1 + 5a_τ points, a_τ ∈ {0, 1, 2, 3, 4} (a = 0: a flag; a = 4: an elation). An element of order 3 is of antiflag type (one fixed point, one fixed line) or of Fano type (a fixed Fano subplane). Involutions are elations.
+
+## Main results
+
+**Theorem A.** Aut Π is solvable.
+
+*Proof.* If not, it contains SL(2, 5) (Theorem N2 of [`nonsolvable.md`](nonsolvable.md)), which is impossible (Theorem SL of [`sl25.md`](sl25.md)). ∎
+
+**Theorem B.** 15 does not divide |G|, and |G| divides one of the following.
+
+| case | \|G\| divides | where |
+|---|---|---|
+| 7 divides \|G\| | 126; \|G\| = 126 only for (Z₇ × Z₃) ⋊ Z₆ | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md) |
+| an element of order 19 of triangle type | 171 = 19 · 9 (and \|G\| = 19 unless type B or A1 of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md) occurs) | Proposition 5 below |
+| a homology of order 19 | 760 = 2³ · 5 · 19 or 1368 = 2³ · 3² · 19 | Proposition 6 below |
+| otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for 2O or (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md) and Corollary 11.3 of [`charparity.md`](charparity.md) |
+| otherwise, a {2, 5}-group | 400, and \|G\| ≠ 400 (so \|G\| ≤ 200); the Sylow 5-subgroup is normal | Theorem 4 below; Theorem 12 of [`order400.md`](order400.md) |
+
+In particular **|Aut Π| ≤ 200**, unless Π has a homology of order 19; then |Aut Π| ≤ 1368. (Kramer 1985 states, by computer, that there is no homology of order 19; we do not use this. If one accepts it, |Aut Π| ≤ 200.) Without Theorem 12 of [`order400.md`](order400.md) (by hand + computer), the first bound is 400. This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md).
+
+**Dependence and confidence** (our own estimates after independent re-derivations; not peer reviewed).
+
+| result | confidence | uses |
+|---|---|---|
+| Theorem A | 90% | N2 (CFSG, Sylow bounds, GJ 2003), Theorem SL. No computer, no Kramer |
+| Proposition 1 (no element of order 15) | 97% | Lemma 2 of sylow.md |
+| Proposition 2 (Z₅²), Theorem G3 | 95%, 93% | by hand |
+| Theorem 3 ({2, 3}-groups) | 92% (refinement 9.4: 90%; 11.3: 93%) | Sylow 3 shapes, Lemma 18 (S3); refinements: Theorem 9 of parity.md (no D₈), Theorem 11 of charparity.md (no Z₃ × Z₂²) |
+| Theorem 4 ({2, 5}-groups) | 95% | Theorem 14 (≤ 5 involutions) |
+| Theorem 12 of order400.md (no order 400) | 95% | Theorem 4, Lemma 4.1, Proposition 2; computer (two independent programs) |
+| Proposition 5 (triangle type) | 90% | Theorem 6 of order19_normalizer.md, Theorem D (d19.md, includes a computer result) |
+| Proposition 6 (homology) | 93% | Theorem 19h, which uses Proposition H7 (computer) for the bound |
+| Theorem B as a whole | 88% | all of the above; the case 7 uses Proposition H7 (computer); the bound 200 uses Theorem 12 (computer) |
+
+## 1. No element of order 15
+
+**Proposition 1.** An element ρ of order 3 and an element τ of order 5 do not commute.
+
+*Proof.* c_τ and l_τ are determined by τ (for a flag, the fixed point and line; otherwise the line through ≥ 2 fixed points and the point on ≥ 2 fixed lines). If ρ commutes with τ, it fixes c_τ and l_τ.
+- ρ of antiflag type (P, L): then c_τ = P and l_τ = L, but c_τ ∈ l_τ and P ∉ L.
+- ρ of Fano type: τ acts on F = Fix(ρ) through PGL(3, 2), of order 168, prime to 5. So τ fixes F pointwise, a quadrangle; but the fixed points of τ are collinear. ∎
+
+*Remark.* PG(2, 16) has elements of order 15; there the elements of order 5 are of another type (fixing a triangle). The proof uses the type table for n = 20.
+
+## 2. Z₅²
+
+**Proposition 2.** Let T ≅ Z₅² ≤ G, with subgroups U₁, …, U₆ of order 5 and their (c_j, l_j, a_j). Then T fixes exactly one point c and one line l, c ∈ l, all c_j = c and l_j = l, and **Σ_j a_j = 4**. T has 4 orbits of length 5 on l ∖ {c} and is semiregular off l; dually.
+
+*Proof.*
+1. T is abelian, so τ_i fixes c_j and l_j: c_j ∈ l_i and c_i ∈ l_j for all i, j. If c_i ≠ c_j, then l_i = l_j = c_ic_j. Hence all l_j are equal or all c_j are equal (if l_i ≠ l_j, then c_i = c_j = c, and any c_k ≠ c would force l_k = l_i and l_k = l_j). The statement is self-dual, so let all l_j = l.
+2. T acts on the 21 points of l with orbits of length 1 or 5. A non-identity element of U_j fixes f_j = 1 + 5a_j points, all on l. Put A = Σ a_j. Burnside: the number of orbits is (21 + 4Σf_j)/25 = (9 + 4A)/5, so A ≡ 4 (mod 5). The number x of fixed points and y of orbits of length 5 satisfy x + 5y = 21, so **x = A − 3, y = (24 − A)/5**.
+3. Let R ∈ l be fixed by T. T acts on the 20 lines ≠ l through R. If an element of U_j fixes such a line m, then m passes through c_j ∈ l, so c_j = R; then each non-identity element of U_j fixes f_j − 1 = 5a_j of these lines. Burnside: (20 + 4 · Σ_{c_j = R} 5a_j)/25 is an integer, so **Σ_{c_j = R} a_j ≡ 4 (mod 5)**, in particular ≥ 4.
+4. Summing over the x fixed points: A ≥ 4x = 4(A − 3), so A ≤ 4. With A ≡ 4 and A ≥ 4: A = 4, x = 1, y = 4. Each c_j is a fixed point of T on l, so all c_j = c. All fixed points of T are fixed by U₁, hence on l, so c is the only one.
+5. Now all c_j are equal, and the dual argument shows that l is the only fixed line. ∎
+
+Possible (a_j): (4,0,0,0,0,0), (3,1,0,…), (2,2,0,…), (2,1,1,0,…), (1,1,1,1,0,0).
+
+**Theorem G3 (general form).** Let p be an odd prime, n = pr with 2 ≤ r < p. In a projective plane of order n, a subgroup T ≅ Z_p² of collineations fixes exactly one point c and one line l, c ∈ l; its p + 1 subgroups U_j of order p all have (c_j, l_j) = (c, l), fix f_j = 1 + p a_j points (0 ≤ a_j ≤ r), and **Σ_j a_j = r**.
+
+*Proof.* As above. (For p ∤ r, p² > n, the fixed points of an element of order p are collinear and its fixed lines concurrent, at a point c_τ ∈ l_τ.) On l the orbits have length 1 or p (n + 1 < p²). Burnside gives A ≡ r (mod p), x = A − r + 1, y = ((p + 1)r − A)/p; at a fixed point R ∈ l, Σ_{c_j = R} a_j ≡ r (mod p), hence ≥ r. So A ≥ xr = (A − r + 1)r, i.e. A(r − 1) ≤ r(r − 1), and A ≤ r as r ≥ 2. With A ≡ r and x ≥ 1, A = r and x = 1. ∎
+
+- Examples: (n, p) = (20, 5): Σ a_j = 4. (26, 13): Σ a_j = 2. (28, 7): Σ a_j = 4.
+- Control (computer): for r = 1 (PG(2, p), p = 3, 5, 7), all Z_p² in a Sylow p-subgroup (4, 6, 8 of them) satisfy every identity used in the proof. For r = 1 the final inequality says nothing, consistent with the types (1, 1, …, 1) that occur there.
+
+**Proposition 2′.** An element of order 3 does not normalise a subgroup T ≅ Z₅².
+
+*Proof.* If it acts trivially, there is an element of order 15 (Proposition 1). Otherwise it acts as an element of order 3 of GL(2, 5). x² + x + 1 is irreducible over F₅, so there is no invariant 1-space, and the 6 subgroups fall into two orbits of length 3. Conjugate subgroups have the same a_j, so Σ a_j is a multiple of 3, not 4. ∎
+
+**Corollary 2″.** 15 does not divide the order of any solvable subgroup H of G; in particular (Theorem A) 15 ∤ |G|.
+
+*Proof.* Otherwise H has a Hall {3, 5}-subgroup K of order 3^a 5^b (1 ≤ a ≤ 3, 1 ≤ b ≤ 2). The number of its Sylow 5-subgroups divides 3^a ∈ {3, 9, 27} and is ≡ 1 (mod 5), so it is 1: K = P ⋊ S. If P is Z₅ or Z₂₅, |Aut P| is 4 or 20, so S centralises P: an element of order 15. If P ≅ Z₅², an element of order 3 normalises it, contradicting Proposition 2′. ∎
+
+## 3. {2, 3}-groups
+
+Facts used:
+- (L1) An element of order 3 commuting with an involution is of Fano type (for antiflag type (P, L), the involution's centre would be P and its axis L, but the centre is on the axis).
+- (L2) An involution does not invert an element of Fano type (Lemma 18 of [`order7.md`](order7.md)).
+- (L3) For ρ of Fano type with F = Fix(ρ): the elements fixing F pointwise form a 3-group T_F of order ≤ 9 (an element of prime order fixing a quadrangle is of Fano type; Proposition 8 of [`sylow.md`](sylow.md)). N_G(⟨ρ⟩)/(N ∩ T_F) embeds in PGL(3, 2). In PGL(3, 2) the element orders are 1, 2, 3, 4, 7, an element of order 3 has centraliser Z₃, and the Sylow 2-subgroup is D₈.
+- (L4) A subgroup Z₃² is of one of three types: (α) all 8 non-identity elements of Fano type with the same F; (β) all of Fano type, with 4 different subplanes F_i meeting in one point; (γ) one subgroup of Fano type and three of antiflag type (with a common antiflag).
+  *Proof.* Burnside on the 421 points: (421 + 7k + (8 − k))/9 is an integer, where k is the number of Fano-type elements; so k ≡ 2 (mod 3), and k ∈ {2, 8} (k is even). For k = 8: if σ₂ acts trivially on F₁ then F₂ = F₁ (α); otherwise its only fixed point in F₁ is common to all (β). For k = 2: (γ).
+- In 3^{1+2}_+ (Theorem 9 of [`sylow.md`](sylow.md)) the four subgroups Z₃² are: one of type α (T), one of type γ, two of type β.
+
+**Theorem 3.** Let H ≤ G be a {2, 3}-group. Then |H| divides 48, 72 or 108. (Corollary 9.4 of [`parity.md`](parity.md) sharpens this, using that there is no D₈: |H| ≤ 36, or H is one of two groups of order 48 or one group of order 108. Corollary 11.3 of [`charparity.md`](charparity.md), using that there is no Z₃ × Z₂², removes the group of order 108: |H| ≤ 48.) More precisely, with M = O₃(H) and D = O₂(H):
+
+| M | conclusion |
+|---|---|
+| 1 | H/D is 1, Z₃ or S₃; \|H\| divides 48 |
+| Z₃, antiflag type | H is Z₃ or S₃ |
+| Z₃, Fano type | H/M ≤ PGL(3, 2); \|H\| divides 72 |
+| Z₉ | \|H\| divides 72 |
+| Z₃², type α | H/M is a 2-group (in D₈) or A₄; \|H\| divides 72 or 108 |
+| Z₃², type β | H = M |
+| Z₃², type γ | \|H\| divides 18 |
+| 3^{1+2}_+ | H = M |
+
+*Proof.* H is solvable (Burnside's p^a q^b theorem), so C_H(F(H)) ≤ F(H) = D × M. The Sylow 2-subgroup has order ≤ 16 with at most 5 involutions ([`sylow.md`](sylow.md), Step 2 of [`order7.md`](order7.md)).
+- **M = 1.** C_H(D) ≤ D. H/D acts faithfully on D/Φ(D) ≅ F₂^d (automorphisms of a 2-group trivial on the Frattini quotient form a 2-group). d ≤ 3, since Z₂⁴ has 15 involutions. H/D ≤ GL(3, 2) is a {2, 3}-group with O₂ = 1: 1, Z₃ or S₃. The 2-part of |H| is ≤ 16, so |H| divides 48.
+- **M = ⟨ρ⟩, antiflag type.** D commutes with M, so D = 1 by (L1). C_H(M) = M, and H/M ≤ Aut Z₃ = Z₂.
+- **M = ⟨ρ⟩, Fano type.** H acts on F; the kernel is a normal 3-subgroup, inside M. H/M ≤ PGL(3, 2) has {2, 3}-order dividing 24.
+- **M = ⟨u⟩ ≅ Z₉.** σ = u³ is of Fano type (Lemma 7 of [`sylow.md`](sylow.md)). The Sylow 3-subgroup is M (a group of order 27 here has exponent 3). The kernel on F is ⟨σ⟩ or M, and the quotient lies in PGL(3, 2). The 3-part is 9 and the 2-part ≤ 8: |H| divides 72.
+- **Z₃², α.** The group fixing F pointwise is M, and H/M ≤ PGL(3, 2). An involution cannot invert any element of M (L2), so it centralises M (an involution of GL(2, 3) without eigenvalue −1 is trivial). C_H(M) = M × D (its Sylow 3 is M, since 3^{1+2}_+ is non-abelian), so all involutions of H lie in D. In J = H/M all involutions lie in O₂(J), and O₃(J) = 1. The {2, 3}-subgroups of PGL(3, 2) (order dividing 24) with this property are the 2-groups and A₄. So |H| = 9 · 2^a (a ≤ 3) or 108.
+- **Z₃², β.** An involution of D would commute with σ₁, σ₂ and act on F₁ as an involution commuting with an element of order 3 of PGL(3, 2), whose centraliser is Z₃. So D = 1 and C_H(M) = M. An involution of H acts faithfully on M with an eigenvalue −1, so it inverts a Fano-type element, contradicting (L2). So |H| is odd, and H = M.
+- **Z₃², γ.** D commutes with antiflag-type elements, so D = 1 (L1), C_H(M) = M. H preserves the unique Fano-type subgroup ⟨ρ⟩, so H/M lies in a Borel subgroup of GL(2, 3) (order 12, Sylow 2-subgroup Z₂²) and is a 2-group (O₃ = 1). An involution cannot invert ρ, so it acts as diag(1, −1): |H/M| ≤ 2.
+- **3^{1+2}_+.** H preserves T (type α) and the subgroup of type γ. An involution t commutes with Z(M) = ⟨σ⟩ (Fano type, L2), so it acts on M/Z(M) with determinant 1 and two invariant lines: as ±1. As −1 it inverts the Fano-type elements of T; as +1 it centralises M (coprime action), including antiflag-type elements (L1). Both are impossible, so H = M. ∎
+
+Examples of the shapes: 108: (Z₃² × Z₂²) ⋊ Z₃ with M = T of type α, D a Klein group acting on F (it does not occur: Theorem 11 of [`charparity.md`](charparity.md)). 72: M = Z₃ of Fano type with H/M ≅ S₄, or type α with H/M ≅ D₈. No real example is known.
+
+## 4. {2, 5}-groups
+
+**Lemma 4.1 (D₁₀).** If an involution t (centre C, axis ℓ) inverts an element τ of order 5, then C = c_τ, ℓ = l_τ, and τ is also an elation with centre C and axis ℓ.
+
+*Proof.* t fixes c_τ and l_τ, so c_τ ∈ ℓ and C ∈ l_τ; if C ≠ c_τ then ℓ = l_τ = C c_τ. Put t′ = τtτ⁻¹ ≠ t; tt′ is a power of τ of order 5.
+- C = c_τ: t′ has centre τ(C) = C. Elations with a common centre form a group, so τ is an elation with centre C. It fixes all lines through C, so t′ has axis τ(ℓ) = ℓ, tt′ is an elation with axis ℓ, and so is τ.
+- C ≠ c_τ, ℓ = l_τ: t′ has axis τ(ℓ) = ℓ, so τ is an elation with axis ℓ, fixing ℓ pointwise. Then t′ has centre τ(C) = C, and tt′ has centre C, but τ has centre c_τ ≠ C. Contradiction. ∎
+
+**Theorem 4.** Let H ≤ G be a {2, 5}-group with 5 | |H|. Then the Sylow 5-subgroup P is normal, H = P ⋊ S with S a 2-group, and |H| divides 400. H fixes a flag (for P ≅ Z₅: (c_τ, l_τ); Z₂₅: that of its subgroup of order 5; Z₅²: the flag of Proposition 2).
+
+*Proof.* |P| ≤ 25 and |S| ≤ 16. The number of Sylow 5-subgroups divides 16 and is ≡ 1 (mod 5): 1 or 16. If 16, then N_H(P) = P, which is abelian, so by Burnside's normal complement theorem H = K ⋊ P with |K| = 16, K = O₂(H). P acts on K/Φ(K) ≅ F₂^d with d ≤ 3 (K is not Z₂⁴: at most 5 involutions); 5 ∤ |GL(3, 2)|, so P acts trivially on K/Φ(K), hence on K. Then P ⊴ H, a contradiction. So P ⊴ H. ∎
+
+*Remark.* An element g of order 25: g⁵ is an elation with centre c and axis l, and g fixes only c and only l (on the 20 lines ≠ l through a point R ∈ l ∖ {c}, g⁵ fixes none, so ⟨g⟩ would have orbits of length 25 > 20).
+
+*Order 400.* |H| = 400 does not occur (Theorem 12 of [`order400.md`](order400.md)): if 25 divides |H|, every involution of H is a (c, l)-elation and H is semiregular off l (Lemma 12.1 there); for |H| = 400 this gives a (20, 20, 20, 1) relative difference set in H, which an exhaustive computer search rules out (contradiction in every case). So a {2, 5}-subgroup has order dividing 400 and at most 200.
+
+## 5. Order 19, triangle type
+
+**Proposition 5.** Suppose G has an element σ of order 19 of triangle type. Then ⟨σ⟩ ⊴ G and |G| divides 171 = 19 · 9. If |G| > 19, G contains Z₁₉ ⋊ Z₃ of type B or A1 (or A7) of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md).
+
+*Proof.* G is solvable (Theorem A), so C_G(F(G)) ≤ F(G).
+- Let r ≠ 19 be a prime with O_r(G) ≠ 1, and R = O_r(G). σ normalises R, and C_R(σ) ≤ C_G(σ) ∩ R = ⟨σ⟩ ∩ R = 1 (Proposition 4 of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md)). So σ acts fixed-point-freely on R, and steps 4–5 of the proof of Theorem 6 there give a contradiction (|E| ≡ 1 (mod 19) is too large for E = Ω₁(Z(R))).
+- So F(G) = O₁₉(G) = ⟨σ⟩ (Sylow 19-subgroups have order 19), and ⟨σ⟩ ⊴ G. G/⟨σ⟩ embeds in Aut(Z₁₉) ≅ Z₁₈ (C_G(σ) = ⟨σ⟩).
+- If |G/⟨σ⟩| is even, some 2-element g maps to the element of order 2 of Z₁₈; g² ∈ ⟨σ⟩ is a 2-element, so g is an involution inverting σ: type D19, excluded ([`d19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/d19.md)). So |G/⟨σ⟩| divides 9.
+- An element of order 3 in G/⟨σ⟩ lifts to one of order 3 normalising ⟨σ⟩: type B, A1 or A7 of Proposition 5 there. ∎
+
+## 6. Order 19, homology
+
+**Proposition 6.** Suppose G has a homology ψ of order 19. Then |G| divides 760 or 1368.
+
+*Proof.* By Theorem 19h of [`homology19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19.md), H = ⟨ψ⟩ ⊴ G, |C_G(ψ)| divides 19 · 60 and G/C_G(ψ) embeds in Z₁₈. H is a central Sylow subgroup of C_G(ψ), so C_G(ψ) = H × K with |K| dividing 60. 15 ∤ |G| (Corollary 2″).
+- 5 | |G|: then 3 ∤ |G|, |C_G(ψ)| divides 19 · 4 · 5, and the 2-part of G/C_G(ψ) is ≤ 2. |G| divides 760.
+- 5 ∤ |G|: |K| divides 12. For a Sylow 3-subgroup S, |S ∩ K| ≤ 3 and S/(S ∩ K) is cyclic. If |S| = 27, S is 3^{1+2}_+ (exponent 3), which has no cyclic quotient of order 9. So |S| ≤ 9 and |G| divides 19 · 4 · 9 · 2 = 1368. ∎
+
+## 7. Proof of Theorem B
+
+G is solvable (Theorem A) and 15 ∤ |G| (Corollary 2″).
+- 7 | |G|: Theorem 7 of [`order7.md`](order7.md).
+- 19 | |G|: Sylow 19-subgroups have order 19, so all elements of order 19 are of the same type. Triangle type: Proposition 5. Homology: Proposition 6.
+- Otherwise G is a {2, 3, 5}-group with 15 ∤ |G|: a {2, 3}-group (Theorem 3) or a {2, 5}-group (Theorem 4). ∎
