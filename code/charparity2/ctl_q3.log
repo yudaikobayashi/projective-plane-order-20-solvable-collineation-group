@@ -1,0 +1,5 @@
+p = 5: 300 groups (orders [6, 24, 96]...96), checks 600, failures 0. Comparison: without the sign 0 failures, without 3^N1 0 failures
+p = 7: 300 groups (orders [6, 24, 54, 72, 216]...216), checks 600, failures 0. Comparison: without the sign 510 failures, without 3^N1 48 failures
+p = 11: 200 groups (orders [6, 24, 150, 600]...600), checks 400, failures 0. Comparison: without the sign 324 failures, without 3^N1 0 failures
+p = 13: 150 groups (orders [6, 24, 54, 96, 216, 864]...864), checks 300, failures 0. Comparison: without the sign 0 failures, without 3^N1 0 failures
+p = 17: 80 groups (orders [24, 96, 384, 1536]...1536), checks 160, failures 0. Comparison: without the sign 0 failures, without 3^N1 0 failures

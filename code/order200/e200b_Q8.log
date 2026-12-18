@@ -1,0 +1,11 @@
+Q8 row pairs 35328 640
+Q8 column pairs 35328
+Q8 W = Z4[0, 1, 4, 5] W' = Z4[0, 1, 4, 5]  row pairs 35328  column pairs 35328  solutions 0  example None
+Q8 column pairs 35328
+Q8 W = Z4[0, 1, 4, 5] W' = Z4[0, 2, 4, 6]  row pairs 35328  column pairs 35328  solutions 0  example None
+Q8 column pairs 35328
+Q8 W = Z4[0, 1, 4, 5] W' = Z4[0, 3, 4, 7]  row pairs 35328  column pairs 35328  solutions 0  example None
+Q8 row pairs 35328 640
+Q8 column pairs 35328
+Q8 W = Z4[0, 2, 4, 6] W' = Z4[0, 1, 4, 5]  row pairs 35328  column pairs 35328  solutions 0  example None
+Q8 column pairs 35328

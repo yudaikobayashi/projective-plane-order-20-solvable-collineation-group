@@ -1,0 +1,29 @@
+Z25 λ=(0, 0) generators 27 rs [8, 8] times leaving the set of columns 0
+Z25 λ=(0, 1) generators 23 rs [8, 8] times leaving the set of columns 0
+Z25 λ=(1, 0) generators 21 rs [8, 8] times leaving the set of columns 0
+Z25 λ=(2, 0) generators 27 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) generators 274 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) generators 274 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) generators 50 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) generators 146 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) generators 82 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) generators 146 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) generators 146 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) generators 82 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) generators 274 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) generators 146 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) generators 46 rs [8, 4] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) generators 274 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) generators 46 rs [8, 4] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) generators 74 rs [4, 4] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) generators 42 rs [4, 4] times leaving the set of columns 0
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) generators 74 rs [4, 4] times leaving the set of columns 0
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) generators 146 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) generators 82 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) generators 274 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) generators 274 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) generators 50 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) generators 146 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) generators 82 rs [8, 8] times leaving the set of columns 0
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) generators 146 rs [8, 8] times leaving the set of columns 0
+total 0

@@ -8,9 +8,9 @@
 
 **Theorem 12.** Aut Π has no subgroup of order 400.
 
-**Corollary 12.2.** A {2, 5}-subgroup of Aut Π has order dividing 400 and different from 400; in particular its order is at most 200. Hence (with Theorem B of [`solvable.md`](solvable.md)) **|Aut Π| ≤ 200, unless Π has a homology of order 19**; in that case |Aut Π| ≤ 1368, as before.
+**Corollary 12.2.** A {2, 5}-subgroup of Aut Π has order dividing 400 and different from 400; in particular its order is at most 200. (Later: the order 200 is excluded as well, Theorem 12.5 of [`order200.md`](order200.md), so the order is at most 100; the resulting bounds for |Aut Π| are in Theorem B of [`solvable.md`](solvable.md).)
 
-Kramer 1985 states, by computer, that a plane of order 20 has no homology of order 19. If one accepts this, **|Aut Π| ≤ 200** for every plane of order 20. We do not use Kramer 1985: without it, the bound 1368 in the homology case is unchanged (Proposition 6 of [`solvable.md`](solvable.md)).
+Kramer 1985 states, by computer, that a plane of order 20 has no homology of order 19. We do not use Kramer 1985. The homology case is treated in Proposition 6 and Corollary 6′ of [`solvable.md`](solvable.md).
 
 **Method.** Lemma 12.1 and the reduction of Theorem 12 (§2, §3) are by hand. If |H| = 400, H is regular on the points off l, and Π gives a (20, 20, 20, 1) relative difference set in H relative to the stabiliser N of a line through c (the case (b) of Dembowski–Piper, with a non-abelian group allowed). Its image in H/P leaves only H/P ≅ Z₄ × Z₄ (computer, by two programs), and an exhaustive search over the 396 cases that remain, up to automorphisms, gives a **contradiction in every case** (computer, by two independent programs; §4).
 
@@ -119,7 +119,7 @@ When an element of Ω inverts all of P (for example λ = (0, 1) for Z₂₅, or 
 
 - The list of groups of order 16 with at most 3 involutions is taken from the standard classification of groups of order 16 (`grp16.py` only checks that the 7 groups built are pairwise non-isomorphic and have ≤ 3 involutions).
 - The symmetry reduction of Step 9 and the case list were made twice (`rds400d.py`, `independent/cases.py`), the second without diagonalisation; both give 22 and 396.
-- The bound in the homology case (1368) is not affected by this note.
+- The bound in the homology case is not affected by this note.
 
 ## References
 

@@ -1,6 +1,6 @@
 # The collineation group of a plane of order 20 is solvable
 
-Π is a projective plane of order 20 and G = Aut Π. We use [`sylow.md`](sylow.md), [`order7.md`](order7.md), [`nonsolvable.md`](nonsolvable.md), [`sl25.md`](sl25.md), [`homology19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19.md) and [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md); the order 400 is removed in [`order400.md`](order400.md).
+Π is a projective plane of order 20 and G = Aut Π. We use [`sylow.md`](sylow.md), [`order7.md`](order7.md), [`nonsolvable.md`](nonsolvable.md), [`sl25.md`](sl25.md), [`homology19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19.md) and [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md); the orders 400 and 200 are removed in [`order400.md`](order400.md) and [`order200.md`](order200.md), the group 2O in [`charparity2.md`](charparity2.md), and the group of order 126 in §8 below (Theorem D′).
 
 Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of order 5 has all its fixed points on a line l_τ and all its fixed lines through a point c_τ ∈ l_τ; it fixes f_τ = 1 + 5a_τ points, a_τ ∈ {0, 1, 2, 3, 4} (a = 0: a flag; a = 4: an elation). An element of order 3 is of antiflag type (one fixed point, one fixed line) or of Fano type (a fixed Fano subplane). Involutions are elations.
 
@@ -10,17 +10,22 @@ Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of or
 
 *Proof.* If not, it contains SL(2, 5) (Theorem N2 of [`nonsolvable.md`](nonsolvable.md)), which is impossible (Theorem SL of [`sl25.md`](sl25.md)). ∎
 
-**Theorem B.** 15 does not divide |G|, and |G| divides one of the following.
+**Theorem B.** 15 does not divide |G|, and one of the following holds.
 
-| case | \|G\| divides | where |
+| case | \|G\| | where |
 |---|---|---|
-| 7 divides \|G\| | 126; \|G\| = 126 only for (Z₇ × Z₃) ⋊ Z₆ | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md) |
-| an element of order 19 of triangle type | 171 = 19 · 9 (and \|G\| = 19 unless type B or A1 of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md) occurs) | Proposition 5 below |
-| a homology of order 19 | 760 = 2³ · 5 · 19 or 1368 = 2³ · 3² · 19 | Proposition 6 below |
-| otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for 2O or (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md) and Corollary 11.3 of [`charparity.md`](charparity.md) |
-| otherwise, a {2, 5}-group | 400, and \|G\| ≠ 400 (so \|G\| ≤ 200); the Sylow 5-subgroup is normal | Theorem 4 below; Theorem 12 of [`order400.md`](order400.md) |
+| 7 divides \|G\| | G is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁; so \|G\| ≤ 63 | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md); Theorem D′ (§8 below) |
+| an element of order 19 of triangle type | divides 171 = 19 · 9 (and \|G\| = 19 unless type B or A1 of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md) occurs); \|G\| = 171 only for Z₁₉ ⋊ Z₉ | Proposition 5 below |
+| a homology of order 19 | divides 760 = 2³ · 5 · 19 (if 5 divides \|G\|), or 684 = 2² · 3² · 19 or 456 = 2³ · 3 · 19 (if not); so \|G\| ≤ 760 | Proposition 6 and Corollary 6′ below |
+| otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md), Corollary 11.3 of [`charparity.md`](charparity.md) and Theorem 16.2 of [`charparity2.md`](charparity2.md) (no 2O) |
+| otherwise, a {2, 5}-group | divides 400, and \|G\| ≠ 400, 200; so \|G\| ≤ 100; the Sylow 5-subgroup is normal | Theorem 4 below; Theorem 12 of [`order400.md`](order400.md); Theorem 12.5 of [`order200.md`](order200.md) |
 
-In particular **|Aut Π| ≤ 200**, unless Π has a homology of order 19; then |Aut Π| ≤ 1368. (Kramer 1985 states, by computer, that there is no homology of order 19; we do not use this. If one accepts it, |Aut Π| ≤ 200.) Without Theorem 12 of [`order400.md`](order400.md) (by hand + computer), the first bound is 400. This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md).
+In particular:
+- **If Π has no homology of order 19, then |Aut Π| ≤ 100, or Aut Π ≅ Z₁₉ ⋊ Z₉ (order 171, an element of order 19 of triangle type).** The group Z₁₉ ⋊ Z₉ is not excluded by these notes.
+- **If Π has a homology of order 19, then |Aut Π| ≤ 760.** (Proposition 6 gives 760 or 1368; Corollary 6′ shows that the {2, 3}-part 72 of 1368 does not occur. Kramer 1985 states, by computer, that there is no homology of order 19; we do not use this.)
+- So **|Aut Π| ≤ 760 for every plane of order 20**, and, if one accepts Kramer 1985, |Aut Π| ≤ 171, with |Aut Π| ≤ 100 unless Aut Π ≅ Z₁₉ ⋊ Z₉.
+
+This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md). Without the computer results on the orders 400 and 200, the {2, 5}-bound is 400 (Theorem 4); without Theorem D′, the bound in the case 7 is 126.
 
 **Dependence and confidence** (our own estimates after independent re-derivations; not peer reviewed).
 
@@ -29,12 +34,15 @@ In particular **|Aut Π| ≤ 200**, unless Π has a homology of order 19; then |
 | Theorem A | 90% | N2 (CFSG, Sylow bounds, GJ 2003), Theorem SL. No computer, no Kramer |
 | Proposition 1 (no element of order 15) | 97% | Lemma 2 of sylow.md |
 | Proposition 2 (Z₅²), Theorem G3 | 95%, 93% | by hand |
-| Theorem 3 ({2, 3}-groups) | 92% (refinement 9.4: 90%; 11.3: 93%) | Sylow 3 shapes, Lemma 18 (S3); refinements: Theorem 9 of parity.md (no D₈), Theorem 11 of charparity.md (no Z₃ × Z₂²) |
+| Theorem 3 ({2, 3}-groups) | 92% (refinement 9.4: 90%; 11.3: 93%; no 2O: 95%) | Sylow 3 shapes, Lemma 18 (S3); refinements: Theorem 9 of parity.md (no D₈), Theorem 11 of charparity.md (no Z₃ × Z₂²), Theorem 16.2 of charparity2.md (no 2O) |
 | Theorem 4 ({2, 5}-groups) | 95% | Theorem 14 (≤ 5 involutions) |
 | Theorem 12 of order400.md (no order 400) | 95% | Theorem 4, Lemma 4.1, Proposition 2; computer (two independent programs) |
+| Theorem 12.5 of order200.md (no order 200) | 95% | Lemma 12.1, Lemma 4.1, Proposition 2, Lemma P; computer (two independent programs) |
 | Proposition 5 (triangle type) | 90% | Theorem 6 of order19_normalizer.md, Theorem D (d19.md, includes a computer result) |
 | Proposition 6 (homology) | 93% | Theorem 19h, which uses Proposition H7 (computer) for the bound |
-| Theorem B as a whole | 88% | all of the above; the case 7 uses Proposition H7 (computer); the bound 200 uses Theorem 12 (computer) |
+| Corollary 6′ (homology, ≤ 760) | as Proposition 6 and Corollary 11.3 | a direct consequence of them and Theorem A |
+| Theorem D′ (no D₄₂; no group of order 126) | 94% | Theorem 1 of the dihedral-groups repository (by hand, 97%) and its search for N = Z₂₁ (computer, two independent programs); Theorem 7 of order7.md |
+| Theorem B as a whole | 88% | all of the above; the case 7 uses Proposition H7 and the search of Theorem D′ (computer); the bound 100 uses Theorems 12 and 12.5 (computer) |
 
 ## 1. No element of order 15
 
@@ -84,7 +92,7 @@ Facts used:
   *Proof.* Burnside on the 421 points: (421 + 7k + (8 − k))/9 is an integer, where k is the number of Fano-type elements; so k ≡ 2 (mod 3), and k ∈ {2, 8} (k is even). For k = 8: if σ₂ acts trivially on F₁ then F₂ = F₁ (α); otherwise its only fixed point in F₁ is common to all (β). For k = 2: (γ).
 - In 3^{1+2}_+ (Theorem 9 of [`sylow.md`](sylow.md)) the four subgroups Z₃² are: one of type α (T), one of type γ, two of type β.
 
-**Theorem 3.** Let H ≤ G be a {2, 3}-group. Then |H| divides 48, 72 or 108. (Corollary 9.4 of [`parity.md`](parity.md) sharpens this, using that there is no D₈: |H| ≤ 36, or H is one of two groups of order 48 or one group of order 108. Corollary 11.3 of [`charparity.md`](charparity.md), using that there is no Z₃ × Z₂², removes the group of order 108: |H| ≤ 48.) More precisely, with M = O₃(H) and D = O₂(H):
+**Theorem 3.** Let H ≤ G be a {2, 3}-group. Then |H| divides 48, 72 or 108. (Corollary 9.4 of [`parity.md`](parity.md) sharpens this, using that there is no D₈: |H| ≤ 36, or H is one of two groups of order 48 or one group of order 108. Corollary 11.3 of [`charparity.md`](charparity.md), using that there is no Z₃ × Z₂², removes the group of order 108: |H| ≤ 48. Theorem 16.2 of [`charparity2.md`](charparity2.md) removes 2O: order 48 only for (Z₄ × Z₄) ⋊ Z₃.) More precisely, with M = O₃(H) and D = O₂(H):
 
 | M | conclusion |
 |---|---|
@@ -123,7 +131,11 @@ Examples of the shapes: 108: (Z₃² × Z₂²) ⋊ Z₃ with M = T of type α, 
 
 *Remark.* An element g of order 25: g⁵ is an elation with centre c and axis l, and g fixes only c and only l (on the 20 lines ≠ l through a point R ∈ l ∖ {c}, g⁵ fixes none, so ⟨g⟩ would have orbits of length 25 > 20).
 
-*Order 400.* |H| = 400 does not occur (Theorem 12 of [`order400.md`](order400.md)): if 25 divides |H|, every involution of H is a (c, l)-elation and H is semiregular off l (Lemma 12.1 there); for |H| = 400 this gives a (20, 20, 20, 1) relative difference set in H, which an exhaustive computer search rules out (contradiction in every case). So a {2, 5}-subgroup has order dividing 400 and at most 200.
+*Order 400.* |H| = 400 does not occur (Theorem 12 of [`order400.md`](order400.md)): if 25 divides |H|, every involution of H is a (c, l)-elation and H is semiregular off l (Lemma 12.1 there); for |H| = 400 this gives a (20, 20, 20, 1) relative difference set in H, which an exhaustive computer search rules out (contradiction in every case).
+
+*Order 200.* |H| = 200 does not occur either (Theorem 12.5 of [`order200.md`](order200.md)): then H has two regular point orbits off l, the Sylow 2-subgroup must be Z₄ × Z₂, and an exhaustive computer search for one line orbit gives a contradiction in every case. So a {2, 5}-subgroup has order dividing 400, different from 400 and 200, and at most 100.
+
+*Order 80.* For the shape of a {2, 5}-group of order 80 see Proposition 16.3 of [`charparity2.md`](charparity2.md) (no contradiction is known).
 
 ## 5. Order 19, triangle type
 
@@ -135,6 +147,8 @@ Examples of the shapes: 108: (Z₃² × Z₂²) ⋊ Z₃ with M = T of type α, 
 - If |G/⟨σ⟩| is even, some 2-element g maps to the element of order 2 of Z₁₈; g² ∈ ⟨σ⟩ is a 2-element, so g is an involution inverting σ: type D19, excluded ([`d19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/d19.md)). So |G/⟨σ⟩| divides 9.
 - An element of order 3 in G/⟨σ⟩ lifts to one of order 3 normalising ⟨σ⟩: type B, A1 or A7 of Proposition 5 there. ∎
 
+*Remark.* If |G| = 171, then G/⟨σ⟩ ≅ Z₉ acts faithfully on ⟨σ⟩ (C_G(σ) = ⟨σ⟩), and by Schur–Zassenhaus **G ≅ Z₁₉ ⋊ Z₉** with a faithful action; for an element u of order 9, u³ is of Fano type (Lemma 7 of [`sylow.md`](sylow.md)), so of type B or A7. We do not exclude this group here; it is the only possible order of Aut Π above 100 when Π has no homology of order 19 (Theorem B).
+
 ## 6. Order 19, homology
 
 **Proposition 6.** Suppose G has a homology ψ of order 19. Then |G| divides 760 or 1368.
@@ -143,9 +157,31 @@ Examples of the shapes: 108: (Z₃² × Z₂²) ⋊ Z₃ with M = T of type α, 
 - 5 | |G|: then 3 ∤ |G|, |C_G(ψ)| divides 19 · 4 · 5, and the 2-part of G/C_G(ψ) is ≤ 2. |G| divides 760.
 - 5 ∤ |G|: |K| divides 12. For a Sylow 3-subgroup S, |S ∩ K| ≤ 3 and S/(S ∩ K) is cyclic. If |S| = 27, S is 3^{1+2}_+ (exponent 3), which has no cyclic quotient of order 9. So |S| ≤ 9 and |G| divides 19 · 4 · 9 · 2 = 1368. ∎
 
+**Corollary 6′.** In Proposition 6, if 5 ∤ |G|, then |G| divides 684 = 2² · 3² · 19 or 456 = 2³ · 3 · 19. So |G| ≤ 760 in the homology case.
+
+*Proof.* G is solvable (Theorem A), so it has a Hall {2, 3}-subgroup K, of order |G|/19, a divisor of 72. By Corollary 11.3 of [`charparity.md`](charparity.md) (already by Corollary 9.4 of [`parity.md`](parity.md)), |K| ≤ 48, and |K| > 36 only for groups of order 48, which does not divide 72. So |K| divides 36 or 24. ∎
+
+This uses only results that were already in these notes before [`order200.md`](order200.md) and [`charparity2.md`](charparity2.md); the new results of those notes do not change the homology case (its {2, 5}-part divides 40).
+
 ## 7. Proof of Theorem B
 
 G is solvable (Theorem A) and 15 ∤ |G| (Corollary 2″).
-- 7 | |G|: Theorem 7 of [`order7.md`](order7.md).
-- 19 | |G|: Sylow 19-subgroups have order 19, so all elements of order 19 are of the same type. Triangle type: Proposition 5. Homology: Proposition 6.
-- Otherwise G is a {2, 3, 5}-group with 15 ∤ |G|: a {2, 3}-group (Theorem 3) or a {2, 5}-group (Theorem 4). ∎
+- 7 | |G|: Theorem 7 of [`order7.md`](order7.md) and §8 below.
+- 19 | |G|: Sylow 19-subgroups have order 19, so all elements of order 19 are of the same type. Triangle type: Proposition 5. Homology: Proposition 6 and Corollary 6′.
+- Otherwise G is a {2, 3, 5}-group with 15 ∤ |G|: a {2, 3}-group (Theorem 3 with its refinements, including Theorem 16.2 of [`charparity2.md`](charparity2.md)) or a {2, 5}-group (Theorem 4, Theorem 12 of [`order400.md`](order400.md), Theorem 12.5 of [`order200.md`](order200.md)). ∎
+
+## 8. Order 7: no D₄₂ and no group of order 126 (Theorem D′)
+
+**Theorem D′.** A projective plane of order 20 has no collineation group isomorphic to D₄₂ (the dihedral group of order 42). Consequently the group (Z₇ × Z₃) ⋊ Z₆ of order 126 does not occur either.
+
+The proof is in the companion repository [projective-planes-dihedral-groups-hadamard-designs](https://github.com/yudaikobayashi/projective-planes-dihedral-groups-hadamard-designs) ([`notes/theorem.md`](https://github.com/yudaikobayashi/projective-planes-dihedral-groups-hadamard-designs/blob/main/notes/theorem.md), §5, the application to order 20). In short: Theorem 1 there shows (by hand, for every order n > 2) that a collineation group N of order n + 1 fixing an antiflag (P₀, L₀) and semiregular off P₀, inverted by an involution, makes the plane equivalent to an (n − 1) × (n − 1) array with entries 0 or pairs {±d} ⊂ N; for n = 20 and N = Z₂₁ an exhaustive search by two independent programs gives a contradiction in every case. The hypotheses hold for every D₄₂ = Z₂₁ ⋊ ⟨t⟩ in a plane of order 20 by Theorem 7 of [`order7.md`](order7.md): an element of order 7 and an element of order 3 commuting with it are of antiflag type with the same antiflag, so Z₂₁ is semiregular off P₀; t is an elation since 20 is not a square.
+
+*Why the group of order 126 contains D₄₂.* In G = (Z₇ × Z₃) ⋊ Z₆ (Corollary 11.4 of [`charparity.md`](charparity.md)), C_G(τ) ≅ Z₂₁ is normal, and an involution t (the cube of a generator of Z₆) centralises no non-trivial element of Z₂₁ (such an element would fix the centre of the elation t, a point of L₀ ≠ P₀); a fixed-point-free automorphism of order 2 of an abelian group of odd order is inversion, so ⟨Z₂₁, t⟩ ≅ D₄₂.
+
+**Confidence** (our own estimate after an independent re-derivation and re-computation; not peer reviewed): 94% for the order-20 statements, not counting Theorem 7 of [`order7.md`](order7.md) (90%).
+
+**Corollary D′.** If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (order ≤ 63).
+
+*Proof.* By Theorem 7 of [`order7.md`](order7.md), ⟨τ⟩ ⊴ G, C = C_G(τ) is Z₇ or Z₂₁, G/C embeds in Aut(Z₇) ≅ Z₆, and the Sylow 3-subgroup is elementary abelian; G has no element of order 14 (item 4 of Theorem S of [`sylow.md`](sylow.md)).
+- C = Z₇: G = Z₇ ⋊ Q with Q ≤ Z₆ acting faithfully: Z₇, D₁₄, F₂₁ or F₄₂.
+- C = Z₂₁ = ⟨τ⟩ × A, A = ⟨a⟩ of antiflag type: |G/C| ∈ {1, 2, 3, 6}. |G/C| = 1: Z₂₁. |G/C| = 2: an involution t inverts τ, and it does not centralise a (L1 of §3), so it inverts a: G ≅ D₄₂, excluded by Theorem D′. |G/C| = 3: an element b of order 3 outside C acts on τ with order 3, and centralises a (⟨a, b⟩ lies in an elementary abelian Sylow 3-subgroup): G ≅ Z₃ × F₂₁. |G/C| = 6: G ≅ (Z₇ × Z₃) ⋊ Z₆ (Corollary 11.4 of [`charparity.md`](charparity.md)), excluded by Theorem D′. ∎

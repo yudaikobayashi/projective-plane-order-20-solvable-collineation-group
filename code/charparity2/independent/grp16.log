@@ -1,0 +1,15 @@
+the 14 groups are distinguished by invariants (abelian, order distribution, |Z|, exp Z, |Phi|, |G'|)
+Z16       involutions 1, |Omega| = 2, |Phi| = 8, Omega <= Phi: True. of 56 orbit shapes on l minus C, r_chi even for all characters of order 2: 28 (example: stabiliser orders [2, 4, 8, 16], numbers [0, 0, 1, 18])
+Z8xZ2     involutions 3, |Omega| = 4, |Phi| = 4, Omega <= Phi: False. of 36 orbit shapes on l minus C, r_chi even for all characters of order 2: 0
+Z4xZ4     involutions 3, |Omega| = 4, |Phi| = 4, Omega <= Phi: True. of 581 orbit shapes on l minus C, r_chi even for all characters of order 2: 70 (example: stabiliser orders [4, 8, 8, 8, 16], numbers [0, 1, 1, 1, 14])
+Z4xZ2xZ2  involutions  7 -> excluded (more than 3 involutions)
+Z2^4      involutions 15 -> excluded (more than 3 involutions)
+D8xZ2     involutions 11 -> excluded (more than 3 involutions)
+Q8xZ2     involutions 3, |Omega| = 4, |Phi| = 2, Omega <= Phi: False. of 161 orbit shapes on l minus C, r_chi even for all characters of order 2: 0
+D16       involutions  9 -> excluded (more than 3 involutions)
+SD16      involutions  5 -> excluded (more than 3 involutions)
+Q16       involutions 1, |Omega| = 2, |Phi| = 4, Omega <= Phi: True. of 2078 orbit shapes on l minus C, r_chi even for all characters of order 2: 255 (example: stabiliser orders [2, 4, 4, 4, 8, 8, 8, 16], numbers [0, 0, 0, 0, 1, 1, 1, 14])
+M16       involutions 3, |Omega| = 4, |Phi| = 4, Omega <= Phi: False. of 36 orbit shapes on l minus C, r_chi even for all characters of order 2: 0
+Z4:Z4     involutions 3, |Omega| = 4, |Phi| = 4, Omega <= Phi: True. of 581 orbit shapes on l minus C, r_chi even for all characters of order 2: 70 (example: stabiliser orders [4, 8, 8, 8, 16], numbers [0, 1, 1, 1, 14])
+Z2^2:Z4   involutions  7 -> excluded (more than 3 involutions)
+Z4oD8     involutions  7 -> excluded (more than 3 involutions)

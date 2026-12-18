@@ -1,0 +1,49 @@
+Q3 p = 5 2dim: 28 checks (group orders [32]...32), failures 0. Comparison: without the sign 0, without delta_O 28 failures
+Q3 p = 5 3dim: 198 checks (group orders [48, 96]...96), failures 0. Comparison: without the sign 0, without delta_O 44 failures
+Q3 p = 7 2dim: 40 checks (group orders [8, 24, 72]...72), failures 0. Comparison: without the sign 24, without delta_O 0 failures
+Q3 p = 7 3dim: 178 checks (group orders [12, 24, 36, 72, 108, 216]...216), failures 0. Comparison: without the sign 44, without delta_O 50 failures
+Q3 p = 11 2dim: 16 checks (group orders [40, 200]...200), failures 0. Comparison: without the sign 16, without delta_O 16 failures
+Q3 p = 11 3dim: 132 checks (group orders [24, 300, 600]...600), failures 0. Comparison: without the sign 28, without delta_O 0 failures
+Q3 p = 13 2dim: 12 checks (group orders [96, 288]...288), failures 0. Comparison: without the sign 0, without delta_O 12 failures
+Q3 p = 13 3dim: 74 checks (group orders [96, 144, 432, 864]...864), failures 0. Comparison: without the sign 0, without delta_O 0 failures
+Q3 p = 17 2dim: 6 checks (group orders [512]...512), failures 0. Comparison: without the sign 0, without delta_O 0 failures
+Q3 p = 17 3dim: 34 checks (group orders [768, 1536]...1536), failures 0. Comparison: without the sign 0, without delta_O 10 failures
+isometry over Q p = 5 sgn: 114 groups, failures 0
+isometry over Q p = 5 triv: 150 groups, failures 0
+isometry over Q p = 7 sgn: 108 groups, failures 0
+isometry over Q p = 7 triv: 150 groups, failures 0
+isometry over Q p = 11 sgn: 82 groups, failures 0
+isometry over Q p = 11 triv: 100 groups, failures 0
+isometry over Q p = 13 sgn: 52 groups, failures 0
+isometry over Q p = 13 triv: 60 groups, failures 0
+isometry over Q p = 17 sgn: 24 groups, failures 0
+isometry over Q p = 17 triv: 30 groups, failures 0
+candidates for n = 20 (same shape on points and lines, or pairs with equal fixed-point counts)
+2O
+  trivial: no contradiction
+  sign: no contradiction
+  3-dim via S4: no contradiction
+  2-dim via S3: no contradiction
+(Z4xZ4):Z3 (f_4: A 9, B 17, C 9, D 1)
+  points A, lines A, trivial: no contradiction
+  points A, lines A, 3-dim via A4: no contradiction
+  points B, lines B, trivial: no contradiction
+  points B, lines B, 3-dim via A4: no contradiction
+  points C, lines C, trivial: no contradiction
+  points C, lines C, 3-dim via A4: no contradiction
+  points D, lines D, trivial: no contradiction
+  points D, lines D, 3-dim via A4: no contradiction
+  points A, lines C, trivial: no contradiction
+  points A, lines C, 3-dim via A4: no contradiction
+  points C, lines A, trivial: no contradiction
+  points C, lines A, 3-dim via A4: no contradiction
+Z3⋊Z4
+  (length 3, length 6) = (4,1) trivial: no contradiction
+  (4,1) order 2: no contradiction
+  (4,1) 2-dim via S3: no contradiction
+  (length 3, length 6) = (0,3) trivial: no contradiction
+  (0,3) order 2: no contradiction
+  (0,3) 2-dim via S3: no contradiction
+sensitivity check (fictitious shape)
+  fictitious shape [1, 24, 4, 4, 4] + 48x8: passes Lemma P and the trivial-character condition of Q2 (odd number of orbits, v2+v3 even), v2 odd
+  over Q: contradiction (Hasse@2)

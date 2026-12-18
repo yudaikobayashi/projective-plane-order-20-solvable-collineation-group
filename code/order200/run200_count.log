@@ -1,0 +1,30 @@
+group cases: 28
+Z25 λ=(0, 0)  symmetries 8  columns 8
+Z25 λ=(0, 1)  symmetries 4  columns 13
+Z25 λ=(1, 0)  symmetries 2  columns 29
+Z25 λ=(2, 0)  symmetries 8  columns 8
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0)  symmetries 256  columns 8
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1)  symmetries 256  columns 8
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1)  symmetries 32  columns 13
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1)  symmetries 128  columns 8
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2)  symmetries 64  columns 8
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4)  symmetries 128  columns 8
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1)  symmetries 128  columns 13
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1)  symmetries 64  columns 29
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0)  symmetries 256  columns 8
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1)  symmetries 128  columns 13
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1)  symmetries 32  columns 13
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1)  symmetries 256  columns 8
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1)  symmetries 32  columns 13
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1)  symmetries 64  columns 16
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2)  symmetries 32  columns 26
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4)  symmetries 64  columns 16
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0)  symmetries 128  columns 13
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0)  symmetries 64  columns 29
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0)  symmetries 256  columns 8
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1)  symmetries 256  columns 8
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1)  symmetries 32  columns 13
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1)  symmetries 128  columns 8
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2)  symmetries 64  columns 8
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4)  symmetries 128  columns 8
+inputs in total 361

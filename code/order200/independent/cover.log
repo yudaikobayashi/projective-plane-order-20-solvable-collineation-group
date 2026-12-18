@@ -1,0 +1,29 @@
+Z25 λ=(0, 0): orbits here 8, author representatives 8, orbits without a representative 0 
+Z25 λ=(0, 1): orbits here 13, author representatives 13, orbits without a representative 0 
+Z25 λ=(1, 0): orbits here 29, author representatives 29, orbits without a representative 0 
+Z25 λ=(2, 0): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1): orbits here 8, author representatives 13, orbits without a representative 0 
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1): orbits here 13, author representatives 13, orbits without a representative 0 
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1): orbits here 29, author representatives 29, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1): orbits here 13, author representatives 13, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1): orbits here 13, author representatives 13, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1): orbits here 13, author representatives 13, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1): orbits here 16, author representatives 16, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2): orbits here 26, author representatives 26, orbits without a representative 0 
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4): orbits here 16, author representatives 16, orbits without a representative 0 
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0): orbits here 13, author representatives 13, orbits without a representative 0 
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0): orbits here 29, author representatives 29, orbits without a representative 0 
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1): orbits here 8, author representatives 13, orbits without a representative 0 
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2): orbits here 8, author representatives 8, orbits without a representative 0 
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4): orbits here 8, author representatives 8, orbits without a representative 0 
+all covered

@@ -13,7 +13,7 @@
 - 9.1: in a 2-subgroup of Aut Π, all involutions share their axis or all share their centre, and there are **at most 3** of them.
 - 9.2: for an element ρ of order 3 of Fano type, the Sylow 2-subgroups of N(⟨ρ⟩) have order ≤ 4.
 - 9.3: Aut Π has no subgroup S₄.
-- 9.4: a {2, 3}-subgroup of Aut Π has order ≤ 36, or is one of two groups of order 48 or one group of order 108 (§4). The group of order 108 is removed in [`charparity.md`](charparity.md) (Theorem 11, no Z₃ × Z₂²), so the order is ≤ 48.
+- 9.4: a {2, 3}-subgroup of Aut Π has order ≤ 36, or is one of two groups of order 48 or one group of order 108 (§4). The group of order 108 is removed in [`charparity.md`](charparity.md) (Theorem 11, no Z₃ × Z₂²), so the order is ≤ 48; 2O is removed in [`charparity2.md`](charparity2.md) (Theorem 16.2), so order 48 only for (Z₄ × Z₄) ⋊ Z₃.
 
 **Known and new.** The tool of Lemma P, the orbit-matrix identity A U Aᵀ = nW + wwᵀ and its determinant, is standard (Hughes; Lander, *Symmetric Designs: An Algebraic Approach*, 1983, orbit matrices). What is new here is its use for groups of a given isomorphism type. We have not checked whether the type-level statement of Theorem 9 is in the literature.
 
@@ -68,14 +68,14 @@ This refines Theorem 3 of [`solvable.md`](solvable.md), with the same notation: 
 
 | M | H |
 |---|---|
-| 1 | a 2-group (list 9.1), A₄, SL(2, 3), **2O** (binary octahedral, 48), **(Z₄ × Z₄) ⋊ Z₃** (48) |
+| 1 | a 2-group (list 9.1), A₄, SL(2, 3), **2O** (binary octahedral, 48; excluded later, Theorem 16.2 of [`charparity2.md`](charparity2.md)), **(Z₄ × Z₄) ⋊ Z₃** (48) |
 | Z₃, antiflag type | Z₃, S₃ |
 | Z₃, Fano type | H/M is 1, Z₂, Z₄, Z₂² or A₄; \|H\| ≤ 36 |
 | Z₉ | Z₉ × D or Z₉ ⋊ Z₄ with \|D\| ≤ 4; \|H\| ≤ 36 |
 | Z₃², type α | \|H\| ≤ 36 (e.g. T × D, T ⋊ Z₄), or **(Z₃² × Z₂²) ⋊ Z₃** (108) |
 | Z₃², type β / γ; 3^{1+2}_+ | order 9 / ≤ 18 / 27 |
 
-So **|H| ≤ 36, or H is one of two groups of order 48 or one group of order 108.** Orders 54 and 72 do not occur. (Corollary 11.3 of [`charparity.md`](charparity.md) removes the group of order 108 and shortens several rows: |H| ≤ 48.)
+So **|H| ≤ 36, or H is one of two groups of order 48 or one group of order 108.** Orders 54 and 72 do not occur. (Corollary 11.3 of [`charparity.md`](charparity.md) removes the group of order 108 and shortens several rows: |H| ≤ 48. Theorem 16.2 of [`charparity2.md`](charparity2.md) removes 2O.)
 
 *Proof (changes to Theorem 3 of solvable.md).*
 - **M = 1.** H/D is 1, Z₃ or S₃.
@@ -86,7 +86,7 @@ So **|H| ≤ 36, or H is one of two groups of order 48 or one group of order 108
 - **Z₃², type α.** The kernel on F is M; the image is a 2-group, now of order ≤ 4 (proper subgroup of D₈), or A₄. So |H| ≤ 36 or |H| = 108.
 - The other rows are as in solvable.md. ∎
 
-Not yet excluded, and no contradiction found from P1 or the local conditions: Z₆, S₃, A₄, Z₃ ⋊ Z₄, Z₁₂, Z₁₈, Z₃₆, SL(2, 3), 2O, (Z₄ × Z₄) ⋊ Z₃, and groups of order 16. (The group of order 108 is excluded by Lemma Q\* in [`charparity.md`](charparity.md), which also lists what the character parities leave.)
+Not yet excluded at this point, and no contradiction found from P1 or the local conditions: Z₆, S₃, A₄, Z₃ ⋊ Z₄, Z₁₂, Z₁₈, Z₃₆, SL(2, 3), 2O, (Z₄ × Z₄) ⋊ Z₃, and groups of order 16. (The group of order 108 is excluded by Lemma Q\* in [`charparity.md`](charparity.md), which also lists what the character parities leave. Later, [`charparity2.md`](charparity2.md) excludes 2O (Theorem 16.2) and Z₈ × Z₂, M₁₆, Z₂ × Q₈ (Proposition 14.1); the others remain.)
 
 ## References
 

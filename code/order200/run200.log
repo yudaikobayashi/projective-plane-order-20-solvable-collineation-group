@@ -1,0 +1,361 @@
+Z25 λ=(0, 0) C0 | solutions 0 nodes 42198156
+Z25 λ=(0, 0) C1 | solutions 0 nodes 42670661
+Z25 λ=(0, 0) C2 | solutions 0 nodes 42169661
+Z25 λ=(0, 0) C3 | solutions 0 nodes 42169661
+Z25 λ=(0, 0) C4 | solutions 0 nodes 43507886
+Z25 λ=(0, 0) C5 | solutions 0 nodes 36265276
+Z25 λ=(0, 0) C6 | solutions 0 nodes 46746796
+Z25 λ=(0, 0) C7 | solutions 0 nodes 35339221
+Z25 λ=(0, 1) C0 | solutions 0 nodes 311
+Z25 λ=(0, 1) C1 | solutions 0 nodes 311
+Z25 λ=(0, 1) C2 | solutions 0 nodes 26
+Z25 λ=(0, 1) C3 | solutions 0 nodes 311
+Z25 λ=(0, 1) C4 | solutions 0 nodes 311
+Z25 λ=(0, 1) C5 | solutions 0 nodes 311
+Z25 λ=(0, 1) C6 | solutions 0 nodes 311
+Z25 λ=(0, 1) C7 | solutions 0 nodes 311
+Z25 λ=(0, 1) C8 | solutions 0 nodes 311
+Z25 λ=(0, 1) C9 | solutions 0 nodes 311
+Z25 λ=(0, 1) C10 | solutions 0 nodes 311
+Z25 λ=(0, 1) C11 | solutions 0 nodes 311
+Z25 λ=(0, 1) C12 | solutions 0 nodes 311
+Z25 λ=(1, 0) C0 | solutions 0 nodes 26
+Z25 λ=(1, 0) C1 | solutions 0 nodes 26
+Z25 λ=(1, 0) C2 | solutions 0 nodes 26
+Z25 λ=(1, 0) C3 | solutions 0 nodes 311
+Z25 λ=(1, 0) C4 | solutions 0 nodes 311
+Z25 λ=(1, 0) C5 | solutions 0 nodes 311
+Z25 λ=(1, 0) C6 | solutions 0 nodes 311
+Z25 λ=(1, 0) C7 | solutions 0 nodes 311
+Z25 λ=(1, 0) C8 | solutions 0 nodes 311
+Z25 λ=(1, 0) C9 | solutions 0 nodes 311
+Z25 λ=(1, 0) C10 | solutions 0 nodes 311
+Z25 λ=(1, 0) C11 | solutions 0 nodes 311
+Z25 λ=(1, 0) C12 | solutions 0 nodes 311
+Z25 λ=(1, 0) C13 | solutions 0 nodes 311
+Z25 λ=(1, 0) C14 | solutions 0 nodes 311
+Z25 λ=(1, 0) C15 | solutions 0 nodes 311
+Z25 λ=(1, 0) C16 | solutions 0 nodes 311
+Z25 λ=(1, 0) C17 | solutions 0 nodes 311
+Z25 λ=(1, 0) C18 | solutions 0 nodes 311
+Z25 λ=(1, 0) C19 | solutions 0 nodes 311
+Z25 λ=(1, 0) C20 | solutions 0 nodes 311
+Z25 λ=(1, 0) C21 | solutions 0 nodes 311
+Z25 λ=(1, 0) C22 | solutions 0 nodes 311
+Z25 λ=(1, 0) C23 | solutions 0 nodes 311
+Z25 λ=(1, 0) C24 | solutions 0 nodes 311
+Z25 λ=(1, 0) C25 | solutions 0 nodes 311
+Z25 λ=(1, 0) C26 | solutions 0 nodes 311
+Z25 λ=(1, 0) C27 | solutions 0 nodes 311
+Z25 λ=(1, 0) C28 | solutions 0 nodes 311
+Z25 λ=(2, 0) C0 | solutions 0 nodes 1427916
+Z25 λ=(2, 0) C1 | solutions 0 nodes 1613466
+Z25 λ=(2, 0) C2 | solutions 0 nodes 1613466
+Z25 λ=(2, 0) C3 | solutions 0 nodes 1613466
+Z25 λ=(2, 0) C4 | solutions 0 nodes 1613466
+Z25 λ=(2, 0) C5 | solutions 0 nodes 1613466
+Z25 λ=(2, 0) C6 | solutions 0 nodes 1046591
+Z25 λ=(2, 0) C7 | solutions 0 nodes 1046591
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C0 | solutions 0 nodes 41983076
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C1 | solutions 0 nodes 44196556
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C2 | solutions 0 nodes 43912156
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C3 | solutions 0 nodes 43912156
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C4 | solutions 0 nodes 45243256
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C5 | solutions 0 nodes 37953776
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C6 | solutions 0 nodes 54094321
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 0) C7 | solutions 0 nodes 41326621
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C0 | solutions 0 nodes 57014036
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C1 | solutions 0 nodes 61994596
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C2 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C3 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C4 | solutions 0 nodes 60682816
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C5 | solutions 0 nodes 45915416
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C6 | solutions 0 nodes 64252561
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(0, 1) C7 | solutions 0 nodes 74007121
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C0 | solutions 0 nodes 41086716
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C1 | solutions 0 nodes 57014036
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C2 | solutions 0 nodes 57301496
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C3 | solutions 0 nodes 61994596
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C4 | solutions 0 nodes 61994596
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C5 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C6 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C7 | solutions 0 nodes 60682816
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C8 | solutions 0 nodes 1205600501
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C9 | solutions 0 nodes 45915416
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C10 | solutions 0 nodes 45915416
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C11 | solutions 0 nodes 64252561
+Z5^2 λ=(0, 0),(0, 0) U=(1, 0),(1, 1) C12 | solutions 0 nodes 74007121
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C0 | solutions 0 nodes 41983076
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C1 | solutions 0 nodes 44196556
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C2 | solutions 0 nodes 43912156
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C3 | solutions 0 nodes 43912156
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C4 | solutions 0 nodes 45243256
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C5 | solutions 0 nodes 37953776
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C6 | solutions 0 nodes 54094321
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 1) C7 | solutions 0 nodes 41326621
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C0 | solutions 0 nodes 57014036
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C1 | solutions 0 nodes 61994596
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C2 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C3 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C4 | solutions 0 nodes 60682816
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C5 | solutions 0 nodes 45915416
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C6 | solutions 0 nodes 64252561
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 2) C7 | solutions 0 nodes 74007121
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C0 | solutions 0 nodes 57014036
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C1 | solutions 0 nodes 61994596
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C2 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C3 | solutions 0 nodes 61698916
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C4 | solutions 0 nodes 60682816
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C5 | solutions 0 nodes 45915416
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C6 | solutions 0 nodes 64252561
+Z5^2 λ=(0, 0),(0, 0) U=(1, 1),(1, 4) C7 | solutions 0 nodes 74007121
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C0 | solutions 0 nodes 3867096
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C1 | solutions 0 nodes 1388523
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C2 | solutions 0 nodes 2167532
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C3 | solutions 0 nodes 2005995
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C4 | solutions 0 nodes 2003895
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C5 | solutions 0 nodes 1968495
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C6 | solutions 0 nodes 1990695
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C7 | solutions 0 nodes 2034795
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C8 | solutions 0 nodes 96246385
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C9 | solutions 0 nodes 1993163
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C10 | solutions 0 nodes 2033663
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C11 | solutions 0 nodes 2561714
+Z5^2 λ=(0, 0),(0, 1) U=(0, 1),(0, 1) C12 | solutions 0 nodes 2001914
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C0 | solutions 0 nodes 752776
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C1 | solutions 0 nodes 761176
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C2 | solutions 0 nodes 747376
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C3 | solutions 0 nodes 575056
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C4 | solutions 0 nodes 571456
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C5 | solutions 0 nodes 899971
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C6 | solutions 0 nodes 158781566
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C7 | solutions 0 nodes 621616
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C8 | solutions 0 nodes 610216
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C9 | solutions 0 nodes 745116
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C10 | solutions 0 nodes 749616
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C11 | solutions 0 nodes 741216
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C12 | solutions 0 nodes 735816
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C13 | solutions 0 nodes 610816
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C14 | solutions 0 nodes 604216
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C15 | solutions 0 nodes 607516
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C16 | solutions 0 nodes 739116
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C17 | solutions 0 nodes 743616
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C18 | solutions 0 nodes 747816
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C19 | solutions 0 nodes 741816
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C20 | solutions 0 nodes 742416
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C21 | solutions 0 nodes 579856
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C22 | solutions 0 nodes 581356
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C23 | solutions 0 nodes 899971
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C24 | solutions 0 nodes 716971
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C25 | solutions 0 nodes 507531
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C26 | solutions 0 nodes 467631
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C27 | solutions 0 nodes 574841
+Z5^2 λ=(0, 0),(1, 0) U=(0, 1),(0, 1) C28 | solutions 0 nodes 510641
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C0 | solutions 0 nodes 3121172
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C1 | solutions 0 nodes 3300712
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C2 | solutions 0 nodes 3314752
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C3 | solutions 0 nodes 3298432
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C4 | solutions 0 nodes 3232252
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C5 | solutions 0 nodes 2419836
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C6 | solutions 0 nodes 3508889
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 0) C7 | solutions 0 nodes 2728769
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C0 | solutions 0 nodes 3224044
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C1 | solutions 0 nodes 4420172
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C2 | solutions 0 nodes 4192772
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C3 | solutions 0 nodes 4310512
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C4 | solutions 0 nodes 4277512
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C5 | solutions 0 nodes 4372612
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C6 | solutions 0 nodes 4402312
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C7 | solutions 0 nodes 4302712
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C8 | solutions 0 nodes 496202581
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C9 | solutions 0 nodes 2935896
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C10 | solutions 0 nodes 2941596
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C11 | solutions 0 nodes 4871009
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(0, 1) C12 | solutions 0 nodes 5774609
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C0 | solutions 0 nodes 3542974
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C1 | solutions 0 nodes 3758042
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C2 | solutions 0 nodes 3832067
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C3 | solutions 0 nodes 3972862
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C4 | solutions 0 nodes 3949357
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C5 | solutions 0 nodes 3976597
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C6 | solutions 0 nodes 3959347
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C7 | solutions 0 nodes 3938872
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C8 | solutions 0 nodes 920883931
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C9 | solutions 0 nodes 2628981
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C10 | solutions 0 nodes 2626986
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C11 | solutions 0 nodes 4024919
+Z5^2 λ=(0, 0),(2, 0) U=(1, 0),(1, 1) C12 | solutions 0 nodes 4506254
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C0 | solutions 0 nodes 573516
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C1 | solutions 0 nodes 710511
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C2 | solutions 0 nodes 700011
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C3 | solutions 0 nodes 698511
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C4 | solutions 0 nodes 736311
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C5 | solutions 0 nodes 527171
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C6 | solutions 0 nodes 2077866
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(0, 1) C7 | solutions 0 nodes 1510566
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C0 | solutions 0 nodes 518096
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C1 | solutions 0 nodes 625551
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C2 | solutions 0 nodes 647136
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C3 | solutions 0 nodes 887121
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C4 | solutions 0 nodes 896631
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C5 | solutions 0 nodes 901941
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C6 | solutions 0 nodes 889161
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C7 | solutions 0 nodes 876156
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C8 | solutions 0 nodes 481391853
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C9 | solutions 0 nodes 568556
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C10 | solutions 0 nodes 568721
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C11 | solutions 0 nodes 2443146
+Z5^2 λ=(0, 0),(2, 0) U=(0, 1),(1, 1) C12 | solutions 0 nodes 2867466
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C0 | solutions 0 nodes 12065785
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C1 | solutions 0 nodes 12264625
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C2 | solutions 0 nodes 11589479
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C3 | solutions 0 nodes 11796539
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C4 | solutions 0 nodes 11554364
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C5 | solutions 0 nodes 12191834
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C6 | solutions 0 nodes 10870634
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C7 | solutions 0 nodes 11539829
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C8 | solutions 0 nodes 11384384
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C9 | solutions 0 nodes 10939199
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C10 | solutions 0 nodes 5152595
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C11 | solutions 0 nodes 5049920
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C12 | solutions 0 nodes 12902993
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C13 | solutions 0 nodes 13424918
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C14 | solutions 0 nodes 12081008
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 1) C15 | solutions 0 nodes 13000583
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C0 | solutions 0 nodes 4460345
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C1 | solutions 0 nodes 4530455
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C2 | solutions 0 nodes 13473640
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C3 | solutions 0 nodes 14111680
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C4 | solutions 0 nodes 13020775
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C5 | solutions 0 nodes 13066705
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C6 | solutions 0 nodes 13612709
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C7 | solutions 0 nodes 13042679
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C8 | solutions 0 nodes 13543229
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C9 | solutions 0 nodes 13595384
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C10 | solutions 0 nodes 13567799
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C11 | solutions 0 nodes 12622379
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C12 | solutions 0 nodes 12656549
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C13 | solutions 0 nodes 12663674
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C14 | solutions 0 nodes 12540959
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C15 | solutions 0 nodes 12537539
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C16 | solutions 0 nodes 718844722
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C17 | solutions 0 nodes 795318292
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C18 | solutions 0 nodes 5952755
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C19 | solutions 0 nodes 5892290
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C20 | solutions 0 nodes 5741255
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C21 | solutions 0 nodes 5675135
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C22 | solutions 0 nodes 14095658
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C23 | solutions 0 nodes 16029368
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C24 | solutions 0 nodes 13828118
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 2) C25 | solutions 0 nodes 15869453
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C0 | solutions 0 nodes 12727150
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C1 | solutions 0 nodes 10960450
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C2 | solutions 0 nodes 12468629
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C3 | solutions 0 nodes 11383919
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C4 | solutions 0 nodes 12312854
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C5 | solutions 0 nodes 11753774
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C6 | solutions 0 nodes 10940714
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C7 | solutions 0 nodes 10352414
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C8 | solutions 0 nodes 10350119
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C9 | solutions 0 nodes 10755614
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C10 | solutions 0 nodes 5243045
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C11 | solutions 0 nodes 4855400
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C12 | solutions 0 nodes 12382553
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C13 | solutions 0 nodes 13142978
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C14 | solutions 0 nodes 12716993
+Z5^2 λ=(0, 0),(2, 0) U=(1, 1),(1, 4) C15 | solutions 0 nodes 13309718
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C0 | solutions 0 nodes 2571101
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C1 | solutions 0 nodes 6485820
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C2 | solutions 0 nodes 5249276
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C3 | solutions 0 nodes 2789216
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C4 | solutions 0 nodes 2792216
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C5 | solutions 0 nodes 2800616
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C6 | solutions 0 nodes 2757116
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C7 | solutions 0 nodes 2591516
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C8 | solutions 0 nodes 256165766
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C9 | solutions 0 nodes 2369780
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C10 | solutions 0 nodes 2368880
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C11 | solutions 0 nodes 2609369
+Z5^2 λ=(0, 1),(2, 0) U=(1, 0),(1, 0) C12 | solutions 0 nodes 2227469
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C0 | solutions 0 nodes 1108676
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C1 | solutions 0 nodes 1151076
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C2 | solutions 0 nodes 1202376
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C3 | solutions 0 nodes 562596
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C4 | solutions 0 nodes 562596
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C5 | solutions 0 nodes 1700621
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C6 | solutions 0 nodes 225287966
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C7 | solutions 0 nodes 2101876
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C8 | solutions 0 nodes 2096176
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C9 | solutions 0 nodes 835756
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C10 | solutions 0 nodes 838456
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C11 | solutions 0 nodes 852256
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C12 | solutions 0 nodes 849856
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C13 | solutions 0 nodes 2074856
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C14 | solutions 0 nodes 2023256
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C15 | solutions 0 nodes 2061656
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C16 | solutions 0 nodes 850136
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C17 | solutions 0 nodes 845936
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C18 | solutions 0 nodes 875336
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C19 | solutions 0 nodes 870536
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C20 | solutions 0 nodes 842336
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C21 | solutions 0 nodes 562476
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C22 | solutions 0 nodes 562476
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C23 | solutions 0 nodes 1687941
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C24 | solutions 0 nodes 1269141
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C25 | solutions 0 nodes 351521
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C26 | solutions 0 nodes 351521
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C27 | solutions 0 nodes 359921
+Z5^2 λ=(1, 0),(2, 0) U=(1, 0),(1, 0) C28 | solutions 0 nodes 359921
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C0 | solutions 0 nodes 1480416
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C1 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C2 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C3 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C4 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C5 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C6 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 0) C7 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C0 | solutions 0 nodes 1480416
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C1 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C2 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C3 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C4 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C5 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C6 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(0, 1) C7 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C0 | solutions 0 nodes 1533716
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C1 | solutions 0 nodes 1480416
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C2 | solutions 0 nodes 1480416
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C3 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C4 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C5 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C6 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C7 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C8 | solutions 0 nodes 1116951676
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C9 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C10 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C11 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 0),(1, 1) C12 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C0 | solutions 0 nodes 1480416
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C1 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C2 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C3 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C4 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C5 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C6 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 1) C7 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C0 | solutions 0 nodes 1480416
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C1 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C2 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C3 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C4 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C5 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C6 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 2) C7 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C0 | solutions 0 nodes 1480416
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C1 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C2 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C3 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C4 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C5 | solutions 0 nodes 1722616
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C6 | solutions 0 nodes 1135241
+Z5^2 λ=(2, 0),(2, 0) U=(1, 1),(1, 4) C7 | solutions 0 nodes 1135241

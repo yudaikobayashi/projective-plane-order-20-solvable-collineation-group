@@ -1,0 +1,7 @@
+q = 4 f=0 | solutions 0 nodes 1
+q = 4 abelian | solutions 1+ nodes 6
+q = 8 f=0 | solutions 0 nodes 1
+q = 8 abelian | solutions 1+ nodes 14
+q = 8 non-abelian | solutions 1+ nodes 14
+q = 16 f=0 | solutions 0 nodes 1
+q = 16 abelian | solutions 1+ nodes 33

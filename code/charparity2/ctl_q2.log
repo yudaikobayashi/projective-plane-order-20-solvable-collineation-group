@@ -1,0 +1,10 @@
+p = 3: 86 groups (orders [2, 4, 8, 13, 16]...16), order-2 characters 220 checks, trivial 172 checks, failures 0. Comparison: condition without the sign fails 94, condition on the complementary orbits fails 220
+  seconds 0.8
+p = 5: 232 groups (orders [2, 3, 4, 6, 8, 12, 16, 24, 31, 32, 48, 96]...96), order-2 characters 432 checks, trivial 464 checks, failures 0. Comparison: condition without the sign fails 0, condition on the complementary orbits fails 432
+  seconds 2.5
+p = 7: 215 groups (orders [2, 3, 4, 6, 8, 9, 12, 16, 18, 19, 24, 27]...216), order-2 characters 380 checks, trivial 430 checks, failures 0. Comparison: condition without the sign fails 112, condition on the complementary orbits fails 380
+  seconds 5.1
+p = 11: 180 groups (orders [2, 3, 4, 5, 8, 10, 12, 19, 20, 24, 30, 40]...600), order-2 characters 322 checks, trivial 360 checks, failures 0. Comparison: condition without the sign fails 84, condition on the complementary orbits fails 322
+  seconds 9.6
+p = 13: 99 groups (orders [2, 3, 4, 6, 8, 12, 21, 24, 36, 42, 48, 61]...864), order-2 characters 174 checks, trivial 198 checks, failures 0. Comparison: condition without the sign fails 0, condition on the complementary orbits fails 174
+  seconds 9.6

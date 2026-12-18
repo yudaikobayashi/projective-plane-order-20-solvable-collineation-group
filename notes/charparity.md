@@ -18,8 +18,8 @@ For a linear character of order d, (b) says: p^j ≡ −1 (mod d) for some j. Fo
 **Corollaries (n = 20).**
 - 11.1: for an element ρ of order 3 of Fano type, the Sylow 2-subgroups of C(ρ) are cyclic (1, Z₂ or Z₄).
 - 11.2: Aut Π has no subgroup (Z₃² × Z₂²) ⋊ Z₃ (order 108), Z₃ × A₄, Z₂² ⋊ Z₉, Z₉ × Z₂² or Z₃² × Z₂².
-- 11.3: a {2, 3}-subgroup of Aut Π has order ≤ 48, and order > 36 only if it is 2O (binary octahedral) or (Z₄ × Z₄) ⋊ Z₃ (both of order 48).
-- 11.4: if 7 divides |Aut Π| (so |Aut Π| divides 126), then |Aut Π| = 126 only for **(Z₇ × Z₃) ⋊ Z₆**, where a generator of Z₆ acts with order 6 on Z₇ and inverts Z₃. (This one does not use Lemma Q\*.)
+- 11.3: a {2, 3}-subgroup of Aut Π has order ≤ 48, and order > 36 only if it is 2O (binary octahedral) or (Z₄ × Z₄) ⋊ Z₃ (both of order 48). (Later: 2O does not occur, Theorem 16.2 of [`charparity2.md`](charparity2.md); so order 48 only for (Z₄ × Z₄) ⋊ Z₃.)
+- 11.4: if 7 divides |Aut Π| (so |Aut Π| divides 126), then |Aut Π| = 126 only for **(Z₇ × Z₃) ⋊ Z₆**, where a generator of Z₆ acts with order 6 on Z₇ and inverts Z₃. (This one does not use Lemma Q\*.) (Later: this group contains D₄₂ and does not occur, Theorem D′ in §8 of [`solvable.md`](solvable.md); so if 7 divides |Aut Π|, then |Aut Π| ≤ 63.)
 
 **Known and new.** The tool, the lattice of G-maps from an irreducible lattice into the permutation lattices of points and lines, and the determinant of the incidence map on it, is in the spirit of Hughes (1957) and Lander (1983, orbit matrices); for the trivial character it is Lemma P. We have not found the general form of Lemma Q\* (split by Frobenius–Schur type and p-adic self-conjugacy) in the literature, and do not claim it is new.
 
@@ -83,7 +83,7 @@ must be even. For n = 20, m = 2 it is 18 · 26/12 = 39.
 
 | M | H |
 |---|---|
-| 1 | a 2-group (list 9.1), A₄, SL(2, 3), 2O (48), (Z₄ × Z₄) ⋊ Z₃ (48) |
+| 1 | a 2-group (list 9.1), A₄, SL(2, 3), 2O (48; excluded later by Theorem 16.2 of [`charparity2.md`](charparity2.md)), (Z₄ × Z₄) ⋊ Z₃ (48) |
 | Z₃, antiflag type | Z₃, S₃ |
 | Z₃, Fano type | Z₃, Z₆, Z₁₂, Z₃ ⋊ Z₄ |
 | Z₉ | Z₉, Z₁₈, Z₃₆, Z₉ ⋊ Z₄ |
@@ -97,6 +97,8 @@ must be even. For n = 20, m = 2 it is 18 · 26/12 = 39.
 - The other rows are unchanged.
 
 So **|H| ≤ 48**, and |H| > 36 only for 2O and (Z₄ × Z₄) ⋊ Z₃. ∎
+
+(2O is excluded by Theorem 16.2 of [`charparity2.md`](charparity2.md), with Lemma 16.1 there; the 2-groups of order 16 are restricted to Z₁₆, Q₁₆, Z₄ × Z₄, Z₄ ⋊ Z₄ by Proposition 14.1 there.)
 
 **11.4.** Suppose τ ∈ Aut Π has order 7 and |G| = 126, G = Aut Π. By Theorem 7 of [`order7.md`](order7.md), ⟨τ⟩ ⊴ G, C = C_G(τ) is Z₇ or Z₂₁, and G/C embeds in Z₆; so C = ⟨τ⟩ × A ≅ Z₂₁ and G/C ≅ Z₆. A = ⟨a⟩ is of antiflag type (Step 1 there), and A = O₃(C) ⊴ G.
 - An involution t does not centralise a (L1: a would be of Fano type), so it inverts a. It does not centralise τ (C has odd order).
@@ -112,6 +114,8 @@ A computer check (not included here) applied to candidate groups all the necessa
 - **by earlier results, without Lemma Q\*:** Z₁₄, Z₄₂, Z₂ × F₂₁, Z₇ × S₃, Z₆ × F₂₁ (all contain Z₁₄; a collineation of order 14 would have f ≤ fix(τ) = 1, f ≡ 21 ≡ 0 mod 7, f odd: no value; also item 4 of Theorem S in [`sylow.md`](sylow.md)), and Z₃ × D₁₄, Z₃ × F₄₂ (an element of order 3 commuting with τ is of antiflag type, Step 1 of [`order7.md`](order7.md), but commuting with an involution it is of Fano type, L1).
 
 No contradiction was found for: the 2-groups of list 9.1, Z₆, S₃, Z₁₂, Z₃ ⋊ Z₄, A₄, SL(2, 3), 2O, (Z₄ × Z₄) ⋊ Z₃, Z₁₈, Z₃₆, Z₉ ⋊ Z₄, Z₃², Z₃² × Z₂, Z₃² × Z₄, the two Z₃² ⋊ Z₄, Z₃ × S₃, D₁₄, Z₂₁, F₂₁, F₄₂, D₄₂, Z₃ × F₂₁, (Z₇ × Z₃) ⋊ Z₆, Z₁₉ ⋊ Z₃, Z₁₉ ⋊ Z₉. For cyclic groups the point and line orbit structures coincide, so the explicit linear-character form of §1 gives nothing new.
+
+Later results remove some of these: Z₈ × Z₂, M₁₆ and Z₂ × Q₈ (Proposition 14.1 of [`charparity2.md`](charparity2.md)), 2O (Theorem 16.2 there), D₄₂ and (Z₇ × Z₃) ⋊ Z₆ (Theorem D′ in §8 of [`solvable.md`](solvable.md)). For Z₁₉ ⋊ Z₉ see the Remark after Proposition 5 of [`solvable.md`](solvable.md).
 
 ## References
 

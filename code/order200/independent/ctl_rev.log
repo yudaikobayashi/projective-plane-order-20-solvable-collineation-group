@@ -1,0 +1,42 @@
+q=4 f=id |H|=8 abelian=True |D_ij|=[2, 2, 2, 2] |N_i|=[4, 4] |N'_j|=[4, 4] N_1=N_2:True 4eq:True
+   quotient order 8  lift: solutions 1 nodes 3
+q=4 f=id |H|=8 abelian=True |D_ij|=[2, 2, 2, 2] |N_i|=[4, 4] |N'_j|=[4, 4] N_1=N_2:True 4eq:True
+   quotient order 4  lift: solutions 4 nodes 7
+q=4 f=sq |H|=8 abelian=True |D_ij|=[2, 2, 2, 2] |N_i|=[4, 4] |N'_j|=[4, 4] N_1=N_2:True 4eq:True
+   quotient order 8  lift: solutions 1 nodes 3
+q=4 f=sq |H|=8 abelian=True |D_ij|=[2, 2, 2, 2] |N_i|=[4, 4] |N'_j|=[4, 4] N_1=N_2:True 4eq:True
+   quotient order 4  lift: solutions 8 nodes 7
+q=4 f=zero |H|=8 abelian=True |D_ij|=[2, 2, 2, 2] |N_i|=[4, 4] |N'_j|=[8, 8] N_1=N_2:True 4eq:False
+   quotient order 8  lift: solutions 0 nodes 1
+q=4 f=zero |H|=8 abelian=True |D_ij|=[2, 2, 2, 2] |N_i|=[4, 4] |N'_j|=[8, 8] N_1=N_2:True 4eq:False
+   quotient order 4  lift: solutions 0 nodes 1
+q=8 f=id |H|=32 abelian=True |D_ij|=[4, 4, 4, 4] |N_i|=[8, 8] |N'_j|=[8, 8] N_1=N_2:True 4eq:True
+   quotient order 32  lift: solutions 1 nodes 7
+q=8 f=id |H|=32 abelian=True |D_ij|=[4, 4, 4, 4] |N_i|=[8, 8] |N'_j|=[8, 8] N_1=N_2:True 4eq:True
+   quotient order 16  lift: solutions 8 nodes 55
+q=8 f=sq |H|=32 abelian=False |D_ij|=[4, 4, 4, 4] |N_i|=[8, 8] |N'_j|=[8, 8] N_1=N_2:True 4eq:True
+   quotient order 32  lift: solutions 1 nodes 7
+q=8 f=sq |H|=32 abelian=False |D_ij|=[4, 4, 4, 4] |N_i|=[8, 8] |N'_j|=[8, 8] N_1=N_2:True 4eq:True
+   quotient order 16  lift: solutions 8 nodes 55
+q=8 f=zero |H|=32 abelian=True |D_ij|=[4, 4, 4, 4] |N_i|=[8, 8] |N'_j|=[32, 32] N_1=N_2:True 4eq:False
+   quotient order 32  lift: solutions 0 nodes 1
+q=8 f=zero |H|=32 abelian=True |D_ij|=[4, 4, 4, 4] |N_i|=[8, 8] |N'_j|=[32, 32] N_1=N_2:True 4eq:False
+   quotient order 16  lift: solutions 0 nodes 1
+q=16 f=id |H|=128 abelian=True |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[16, 16] N_1=N_2:True 4eq:True
+   quotient order 64  lift: solutions 16 nodes 335
+q=16 f=id |H|=128 abelian=True |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[16, 16] N_1=N_2:True 4eq:True
+   quotient order 32  lift: solutions 1024 nodes 57365
+q=16 f=id |H|=128 abelian=True |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[16, 16] N_1=N_2:True 4eq:True
+   quotient order 16  lift: solutions 786432 nodes 12250185
+q=16 f=sq |H|=128 abelian=False |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[16, 16] N_1=N_2:True 4eq:True
+   quotient order 64  lift: solutions 16 nodes 167
+q=16 f=sq |H|=128 abelian=False |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[16, 16] N_1=N_2:True 4eq:True
+   quotient order 32  lift: solutions 1536 nodes 12293
+q=16 f=sq |H|=128 abelian=False |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[16, 16] N_1=N_2:True 4eq:True
+   quotient order 16  lift: solutions 458752 nodes 3151817
+q=16 f=zero |H|=128 abelian=True |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[128, 128] N_1=N_2:True 4eq:False
+   quotient order 64  lift: solutions 0 nodes 1
+q=16 f=zero |H|=128 abelian=True |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[128, 128] N_1=N_2:True 4eq:False
+   quotient order 32  lift: solutions 0 nodes 1
+q=16 f=zero |H|=128 abelian=True |D_ij|=[8, 8, 8, 8] |N_i|=[16, 16] |N'_j|=[128, 128] N_1=N_2:True 4eq:False
+   quotient order 16  lift: solutions 0 nodes 1
