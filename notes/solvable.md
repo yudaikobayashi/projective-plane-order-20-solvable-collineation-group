@@ -14,7 +14,7 @@ Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of or
 
 | case | \|G\| | where |
 |---|---|---|
-| 7 divides \|G\| | G is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂, so \|G\| ≤ 42 | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md); Theorem D′ (§8 below); Theorem Z of [`z3xf21.md`](z3xf21.md) |
+| 7 divides \|G\| | G is Z₇, D₁₄, Z₂₁ or F₂₁, so \|G\| ≤ 21 | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md); Theorem D′ (§8 below); Theorem Z of [`z3xf21.md`](z3xf21.md); Theorem F42 of [`f42.md`](f42.md) |
 | an element of order 19 of triangle type | G ≅ Z₁₉ | Proposition 5 below (Theorem 8 of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md)) |
 | a homology of order 19 | G ≅ Z₁₉ | Proposition 6′ below (Theorem H of [`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md)) |
 | otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md), Corollary 11.3 of [`charparity.md`](charparity.md) and Theorem 16.2 of [`charparity2.md`](charparity2.md) (no 2O) |
@@ -187,7 +187,7 @@ The proof is in the companion repository [projective-planes-dihedral-groups-hada
 
 **Confidence** (our own estimate after an independent re-derivation and re-computation; not peer reviewed): 94% for the order-20 statements, not counting Theorem 7 of [`order7.md`](order7.md) (90%).
 
-**Corollary D′.** If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (order ≤ 63). (Later: Z₃ × F₂₁ does not occur either, Theorem Z of [`z3xf21.md`](z3xf21.md). So the list is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂, of order ≤ 42. An earlier version added "with Janko–van Trung 1980 (no F₄₂), of order ≤ 21"; that was a misreading, see the note after Theorem D′. This is Corollary Z there.)
+**Corollary D′.** If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (order ≤ 63). (Later: Z₃ × F₂₁ does not occur either, Theorem Z of [`z3xf21.md`](z3xf21.md). So the list is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂, of order ≤ 42. An earlier version added "with Janko–van Trung 1980 (no F₄₂), of order ≤ 21"; that was a misreading, see the note after Theorem D′. This is Corollary Z there. F₄₂ is excluded by Theorem F42 of [`f42.md`](f42.md), so the list is Z₇, D₁₄, Z₂₁, F₂₁, of order ≤ 21.)
 
 *Proof.* By Theorem 7 of [`order7.md`](order7.md), ⟨τ⟩ ⊴ G, C = C_G(τ) is Z₇ or Z₂₁, G/C embeds in Aut(Z₇) ≅ Z₆, and the Sylow 3-subgroup is elementary abelian; G has no element of order 14 (item 4 of Theorem S of [`sylow.md`](sylow.md)).
 - C = Z₇: G = Z₇ ⋊ Q with Q ≤ Z₆ acting faithfully: Z₇, D₁₄, F₂₁ or F₄₂.

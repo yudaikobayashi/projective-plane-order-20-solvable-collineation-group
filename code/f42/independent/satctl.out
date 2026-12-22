@@ -1,0 +1,7 @@
+vars 222642 clauses 4636887
+(a) real array as assumptions: True 0.1
+(b) hide orbits [5] : solutions 1 equal to real 1 0.2 s
+(b) hide orbits [4, 5] : solutions 1 equal to real 1 0.2 s
+(b) hide orbits [3, 4, 5] : solutions 1 equal to real 1 0.4 s
+(b) hide orbits [2, 3, 4, 5] : solutions 5 equal to real 1 16.4 s
+(c) perturbed array violations: 86

@@ -12,7 +12,7 @@
 
 In particular G is solvable, and if N_G(⟨τ⟩) = C_G(τ), then G ≅ Z₇ or Z₂₁.
 
-*Later refinement.* |G| = 126 is excluded: the only candidate, (Z₇ × Z₃) ⋊ Z₆ (Corollary 11.4 of [`charparity.md`](charparity.md)), contains D₄₂, which does not occur (Theorem D′ in §8 of [`solvable.md`](solvable.md), by hand + computer). So G is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (Corollary D′ there), of order ≤ 63. Z₃ × F₂₁ does not occur either (Theorem Z of [`z3xf21.md`](z3xf21.md), by hand + computer). So G is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂, |G| ≤ 42. (An earlier version added "with Janko–van Trung 1980 (no F₄₂), |G| ≤ 21"; that was a misreading, their group of order 42 is D₄₂.)
+*Later refinement.* |G| = 126 is excluded: the only candidate, (Z₇ × Z₃) ⋊ Z₆ (Corollary 11.4 of [`charparity.md`](charparity.md)), contains D₄₂, which does not occur (Theorem D′ in §8 of [`solvable.md`](solvable.md), by hand + computer). So G is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (Corollary D′ there), of order ≤ 63. Z₃ × F₂₁ does not occur either (Theorem Z of [`z3xf21.md`](z3xf21.md), by hand + computer). So G is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂, |G| ≤ 42. (An earlier version added "with Janko–van Trung 1980 (no F₄₂), |G| ≤ 21"; that was a misreading, their group of order 42 is D₄₂.) F₄₂ does not occur either (Theorem F42 of [`f42.md`](f42.md), by hand + computer), so G is Z₇, D₁₄, Z₂₁ or F₂₁, |G| ≤ 21.
 
 Along the way: **G has no subgroup isomorphic to PSL(2, 7) or A₇** (Proposition 19; by hand, no computation).
 

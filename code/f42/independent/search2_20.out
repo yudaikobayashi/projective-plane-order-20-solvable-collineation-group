@@ -1,0 +1,6 @@
+n = 20, m = [1 2 3 3 2 1 0 1 2 6 3 5 4 0 4 5 3 6 2 1]
+fixed a-labels [0, 1, 2, 3]
+fixed D-labels [0, 1, 2, 3, 4, 5, 6]
+orbit 0: 70158960 candidates, 229 representatives (72s)
+representatives of the first orbit: 229, total multiplicity 70158960
+done 229 / 229 representatives; configurations (representatives) 0; weighted by multiplicity 0
