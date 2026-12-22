@@ -1,0 +1,19 @@
+task 10 nodes 2573638 sols 0 585.1s
+task 11 nodes 2443490 sols 0 607.3s
+task 12 nodes 2348161 sols 0 584.0s
+task 13 nodes 2446110 sols 0 397.2s
+task 14 nodes 2364795 sols 0 607.2s
+task 15 nodes 2482597 sols 0 332.2s
+task 16 nodes 2348526 sols 0 605.8s
+task 17 nodes 2501809 sols 0 707.1s
+task 18 nodes 2397780 sols 0 472.8s
+task 19 nodes 2380062 sols 0 139.4s
+task 20 nodes 2497640 sols 0 310.9s
+task 21 nodes 2522182 sols 0 98.0s
+task 22 nodes 2500289 sols 0 170.9s
+task 23 nodes 2486037 sols 0 200.8s
+task 24 nodes 2531880 sols 0 189.7s
+task 25 nodes 2478695 sols 0 169.6s
+task 26 nodes 2505702 sols 0 275.6s
+task 27 nodes 2452317 sols 0 200.1s
+done N=21 m=4 f=1 sym=1 fano=1 nodes=59888825 sols=0 6715.1s stages: 32 32 0 0 0 0 0

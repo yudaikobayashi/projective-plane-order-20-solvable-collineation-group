@@ -1,0 +1,3 @@
+task 0 nodes 2435778 sols 0 353.6s
+task 1 nodes 2556633 sols 0 742.6s
+task 2 nodes 119578838 sols 0 22147.3s

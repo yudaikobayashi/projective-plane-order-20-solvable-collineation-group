@@ -1,0 +1,4 @@
+task 24 nodes 2529436 sols 0 588.5s
+task 25 nodes 2526950 sols 0 601.0s
+task 26 nodes 2506452 sols 0 267.0s
+task 27 nodes 2481177 sols 0 542.8s

@@ -1,6 +1,6 @@
 # The collineation group of a plane of order 20 is solvable
 
-Π is a projective plane of order 20 and G = Aut Π. We use [`sylow.md`](sylow.md), [`order7.md`](order7.md), [`nonsolvable.md`](nonsolvable.md), [`sl25.md`](sl25.md), and from the other repository [`homology19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19.md), [`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md), [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md) and [`order3.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order3.md); the orders 400 and 200 are removed in [`order400.md`](order400.md) and [`order200.md`](order200.md), the group 2O in [`charparity2.md`](charparity2.md), and the group of order 126 in §8 below (Theorem D′).
+Π is a projective plane of order 20 and G = Aut Π. We use [`sylow.md`](sylow.md), [`order7.md`](order7.md), [`nonsolvable.md`](nonsolvable.md), [`sl25.md`](sl25.md), and from the other repository [`homology19.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19.md), [`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md), [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md) and [`order3.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order3.md); the orders 400 and 200 are removed in [`order400.md`](order400.md) and [`order200.md`](order200.md), the group 2O in [`charparity2.md`](charparity2.md), the group of order 126 in §8 below (Theorem D′), and Z₃ × F₂₁ in [`z3xf21.md`](z3xf21.md) (Theorem Z).
 
 Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of order 5 has all its fixed points on a line l_τ and all its fixed lines through a point c_τ ∈ l_τ; it fixes f_τ = 1 + 5a_τ points, a_τ ∈ {0, 1, 2, 3, 4} (a = 0: a flag; a = 4: an elation). An element of order 3 is of antiflag type (one fixed point, one fixed line) or of Fano type (a fixed Fano subplane). Involutions are elations.
 
@@ -14,7 +14,7 @@ Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of or
 
 | case | \|G\| | where |
 |---|---|---|
-| 7 divides \|G\| | G is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁; so \|G\| ≤ 63 | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md); Theorem D′ (§8 below) |
+| 7 divides \|G\| | G is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂, so \|G\| ≤ 42; with Janko–van Trung 1980 (no F₄₂), G is Z₇, D₁₄, Z₂₁ or F₂₁, so \|G\| ≤ 21 | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md); Theorem D′ (§8 below); Theorem Z of [`z3xf21.md`](z3xf21.md) |
 | an element of order 19 of triangle type | G ≅ Z₁₉ | Proposition 5 below (Theorem 8 of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md)) |
 | a homology of order 19 | G ≅ Z₁₉ | Proposition 6′ below (Theorem H of [`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md)) |
 | otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md), Corollary 11.3 of [`charparity.md`](charparity.md) and Theorem 16.2 of [`charparity2.md`](charparity2.md) (no 2O) |
@@ -24,7 +24,7 @@ In particular: **either G ≅ Z₁₉, or 19 ∤ |G| and |G| ≤ 100.** So |Aut 
 
 (Without the computer results of [`order3.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order3.md) and [`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md), the arguments of §5–§6 below give |G| dividing 171 in the triangle case and |G| ≤ 760 in the homology case.)
 
-This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md). Without the computer results on the orders 400 and 200, the {2, 5}-bound is 400 (Theorem 4); without Theorem D′, the bound in the case 7 is 126.
+This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md). Without the computer results on the orders 400 and 200, the {2, 5}-bound is 400 (Theorem 4); without Theorem D′, the bound in the case 7 is 126; without Theorem Z it is 63.
 
 **Dependence and confidence** (our own estimates after independent re-derivations; not peer reviewed).
 
@@ -41,8 +41,9 @@ This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`
 | Proposition 6 (homology) | 93% | Theorem 19h, which uses Proposition H7 (computer) for the bound |
 | Corollary 6′ (homology, ≤ 760) | as Proposition 6 and Corollary 11.3 | a direct consequence of them and Theorem A |
 | Proposition 6′ (homology, G ≅ Z₁₉) | 88% | Theorem H of homology19_group.md: Theorem 19h, H7, Theorem 9 of sylow.md, Baer 1946 (polarities), two computer searches |
+| Theorem Z (no Z₃ × F₂₁) | 85% | Theorem 7 of order7.md; hand arguments and computer searches in z3xf21.md (31 row-0 classes by one program family; class 28 by hand + enumeration, two implementations for condition T) |
 | Theorem D′ (no D₄₂; no group of order 126) | 94% | Theorem 1 of the dihedral-groups repository (by hand, 97%) and its search for N = Z₂₁ (computer, two independent programs); Theorem 7 of order7.md |
-| Theorem B as a whole | 85% | all of the above; the case 7 uses Proposition H7 and the search of Theorem D′ (computer); the bound 100 uses Theorems 12 and 12.5 (computer); the case 19 uses the computer searches of order3.md and homology19_group.md |
+| Theorem B as a whole | 85% (the bound 63 in the case 7; the refinement to 42 or 21 is as Theorem Z, 85%) | all of the above; the case 7 uses Proposition H7 and the searches of Theorems D′ and Z (computer); the bound 100 uses Theorems 12 and 12.5 (computer); the case 19 uses the computer searches of order3.md and homology19_group.md |
 
 ## 1. No element of order 15
 
@@ -184,7 +185,7 @@ The proof is in the companion repository [projective-planes-dihedral-groups-hada
 
 **Confidence** (our own estimate after an independent re-derivation and re-computation; not peer reviewed): 94% for the order-20 statements, not counting Theorem 7 of [`order7.md`](order7.md) (90%).
 
-**Corollary D′.** If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (order ≤ 63).
+**Corollary D′.** If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (order ≤ 63). (Later: Z₃ × F₂₁ does not occur either, Theorem Z of [`z3xf21.md`](z3xf21.md). So the list is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂, and with Janko–van Trung 1980 (no F₄₂) it is Z₇, D₁₄, Z₂₁, F₂₁, of order ≤ 21. This is Corollary Z there.)
 
 *Proof.* By Theorem 7 of [`order7.md`](order7.md), ⟨τ⟩ ⊴ G, C = C_G(τ) is Z₇ or Z₂₁, G/C embeds in Aut(Z₇) ≅ Z₆, and the Sylow 3-subgroup is elementary abelian; G has no element of order 14 (item 4 of Theorem S of [`sylow.md`](sylow.md)).
 - C = Z₇: G = Z₇ ⋊ Q with Q ≤ Z₆ acting faithfully: Z₇, D₁₄, F₂₁ or F₄₂.

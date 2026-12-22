@@ -19,7 +19,7 @@ For a linear character of order d, (b) says: p^j ≡ −1 (mod d) for some j. Fo
 - 11.1: for an element ρ of order 3 of Fano type, the Sylow 2-subgroups of C(ρ) are cyclic (1, Z₂ or Z₄).
 - 11.2: Aut Π has no subgroup (Z₃² × Z₂²) ⋊ Z₃ (order 108), Z₃ × A₄, Z₂² ⋊ Z₉, Z₉ × Z₂² or Z₃² × Z₂².
 - 11.3: a {2, 3}-subgroup of Aut Π has order ≤ 48, and order > 36 only if it is 2O (binary octahedral) or (Z₄ × Z₄) ⋊ Z₃ (both of order 48). (Later: 2O does not occur, Theorem 16.2 of [`charparity2.md`](charparity2.md); so order 48 only for (Z₄ × Z₄) ⋊ Z₃.)
-- 11.4: if 7 divides |Aut Π| (so |Aut Π| divides 126), then |Aut Π| = 126 only for **(Z₇ × Z₃) ⋊ Z₆**, where a generator of Z₆ acts with order 6 on Z₇ and inverts Z₃. (This one does not use Lemma Q\*.) (Later: this group contains D₄₂ and does not occur, Theorem D′ in §8 of [`solvable.md`](solvable.md); so if 7 divides |Aut Π|, then |Aut Π| ≤ 63.)
+- 11.4: if 7 divides |Aut Π| (so |Aut Π| divides 126), then |Aut Π| = 126 only for **(Z₇ × Z₃) ⋊ Z₆**, where a generator of Z₆ acts with order 6 on Z₇ and inverts Z₃. (This one does not use Lemma Q\*.) (Later: this group contains D₄₂ and does not occur, Theorem D′ in §8 of [`solvable.md`](solvable.md); so if 7 divides |Aut Π|, then |Aut Π| ≤ 63; with Theorem Z of [`z3xf21.md`](z3xf21.md), ≤ 42, and ≤ 21 with Janko–van Trung 1980.)
 
 **Known and new.** The tool, the lattice of G-maps from an irreducible lattice into the permutation lattices of points and lines, and the determinant of the incidence map on it, is in the spirit of Hughes (1957) and Lander (1983, orbit matrices); for the trivial character it is Lemma P. We have not found the general form of Lemma Q\* (split by Frobenius–Schur type and p-adic self-conjugacy) in the literature, and do not claim it is new.
 
