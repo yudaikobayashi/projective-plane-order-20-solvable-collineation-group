@@ -14,7 +14,7 @@ Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of or
 
 | case | \|G\| | where |
 |---|---|---|
-| 7 divides \|G\| | G is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂, so \|G\| ≤ 42; with Janko–van Trung 1980 (no F₄₂), G is Z₇, D₁₄, Z₂₁ or F₂₁, so \|G\| ≤ 21 | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md); Theorem D′ (§8 below); Theorem Z of [`z3xf21.md`](z3xf21.md) |
+| 7 divides \|G\| | G is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂, so \|G\| ≤ 42 | Theorem 7 of [`order7.md`](order7.md); Corollary 11.4 of [`charparity.md`](charparity.md); Theorem D′ (§8 below); Theorem Z of [`z3xf21.md`](z3xf21.md) |
 | an element of order 19 of triangle type | G ≅ Z₁₉ | Proposition 5 below (Theorem 8 of [`order19_normalizer.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order19_normalizer.md)) |
 | a homology of order 19 | G ≅ Z₁₉ | Proposition 6′ below (Theorem H of [`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md)) |
 | otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md), Corollary 11.3 of [`charparity.md`](charparity.md) and Theorem 16.2 of [`charparity2.md`](charparity2.md) (no 2O) |
@@ -179,13 +179,15 @@ G is solvable (Theorem A) and 15 ∤ |G| (Corollary 2″).
 
 **Theorem D′.** A projective plane of order 20 has no collineation group isomorphic to D₄₂ (the dihedral group of order 42). Consequently the group (Z₇ × Z₃) ⋊ Z₆ of order 126 does not occur either.
 
+*Prior result.* This is Theorem B of Janko–van Trung 1980: their "Frobenius group of order 42" is ⟨ρ, α⟩ with ρ of order 21 and α an involution inverting ρ, that is, D₄₂ (a Frobenius group with kernel Z₂₁). Our proof was found independently. Janko–van Trung 1980, Theorem B, proves that the Frobenius group ⟨ρ, α⟩ of order 42 with ρ of order 21 and α an involution inverting ρ, i.e. D₄₂, does not occur; it does not concern F₄₂ = Z₇ ⋊ Z₆.
+
 The proof is in the companion repository [projective-planes-dihedral-groups-hadamard-designs](https://github.com/yudaikobayashi/projective-planes-dihedral-groups-hadamard-designs) ([`notes/theorem.md`](https://github.com/yudaikobayashi/projective-planes-dihedral-groups-hadamard-designs/blob/main/notes/theorem.md), §5, the application to order 20). In short: Theorem 1 there shows (by hand, for every order n > 2) that a collineation group N of order n + 1 fixing an antiflag (P₀, L₀) and semiregular off P₀, inverted by an involution, makes the plane equivalent to an (n − 1) × (n − 1) array with entries 0 or pairs {±d} ⊂ N; for n = 20 and N = Z₂₁ an exhaustive search by two independent programs gives a contradiction in every case. The hypotheses hold for every D₄₂ = Z₂₁ ⋊ ⟨t⟩ in a plane of order 20 by Theorem 7 of [`order7.md`](order7.md): an element of order 7 and an element of order 3 commuting with it are of antiflag type with the same antiflag, so Z₂₁ is semiregular off P₀; t is an elation since 20 is not a square.
 
 *Why the group of order 126 contains D₄₂.* In G = (Z₇ × Z₃) ⋊ Z₆ (Corollary 11.4 of [`charparity.md`](charparity.md)), C_G(τ) ≅ Z₂₁ is normal, and an involution t (the cube of a generator of Z₆) centralises no non-trivial element of Z₂₁ (such an element would fix the centre of the elation t, a point of L₀ ≠ P₀); a fixed-point-free automorphism of order 2 of an abelian group of odd order is inversion, so ⟨Z₂₁, t⟩ ≅ D₄₂.
 
 **Confidence** (our own estimate after an independent re-derivation and re-computation; not peer reviewed): 94% for the order-20 statements, not counting Theorem 7 of [`order7.md`](order7.md) (90%).
 
-**Corollary D′.** If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (order ≤ 63). (Later: Z₃ × F₂₁ does not occur either, Theorem Z of [`z3xf21.md`](z3xf21.md). So the list is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂, and with Janko–van Trung 1980 (no F₄₂) it is Z₇, D₁₄, Z₂₁, F₂₁, of order ≤ 21. This is Corollary Z there.)
+**Corollary D′.** If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂ or Z₃ × F₂₁ (order ≤ 63). (Later: Z₃ × F₂₁ does not occur either, Theorem Z of [`z3xf21.md`](z3xf21.md). So the list is Z₇, D₁₄, Z₂₁, F₂₁, F₄₂, of order ≤ 42. An earlier version added "with Janko–van Trung 1980 (no F₄₂), of order ≤ 21"; that was a misreading, see the note after Theorem D′. This is Corollary Z there.)
 
 *Proof.* By Theorem 7 of [`order7.md`](order7.md), ⟨τ⟩ ⊴ G, C = C_G(τ) is Z₇ or Z₂₁, G/C embeds in Aut(Z₇) ≅ Z₆, and the Sylow 3-subgroup is elementary abelian; G has no element of order 14 (item 4 of Theorem S of [`sylow.md`](sylow.md)).
 - C = Z₇: G = Z₇ ⋊ Q with Q ≤ Z₆ acting faithfully: Z₇, D₁₄, F₂₁ or F₄₂.

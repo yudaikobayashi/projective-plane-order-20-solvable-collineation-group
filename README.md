@@ -3,7 +3,7 @@
 **Main result.** Let Π be a projective plane of order 20 (whether one exists is open). Then **Aut Π is solvable**, and
 
 - **either Aut Π ≅ Z₁₉, or 19 ∤ |Aut Π| and |Aut Π| ≤ 50.**
-- **If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁ or F₂₁, so |Aut Π| ≤ 21.** This uses Janko–van Trung 1980 for F₄₂; without it, F₄₂ remains and the bound is 42. ([`notes/z3xf21.md`](notes/z3xf21.md), Corollary Z; the new step, no Z₃ × F₂₁, is by hand + computer, 85%.)
+- **If 7 divides |Aut Π|, then Aut Π is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂, so |Aut Π| ≤ 42.** ([`notes/z3xf21.md`](notes/z3xf21.md), Corollary Z; the new step, no Z₃ × F₂₁, is by hand + computer, 85%.) *Correction (2026-12-23):* earlier versions said that Janko–van Trung 1980 excludes F₄₂ and gave the bound 21. That was a misreading: their "Frobenius group of order 42" is D₄₂ (ρ of order 21 and an involution inverting it), the same group as in our Theorem D′. F₄₂ is open here.
 
 - **A collineation of order 4 fixes exactly one point; there is no collineation of order 8, no Q₈ (hence no SL(2, 3)), and no {2, 5}-subgroup of order 80.** A Sylow 2-subgroup is 1, Z₂, Z₄, Z₂², Z₄ × Z₂, Z₄ × Z₄ or Z₄ ⋊ Z₄. ([`notes/order4.md`](notes/order4.md): Lemma B and Theorem C by hand, 96%; Theorem 80 by hand + computer, two or three independent programs, 95%.)
 - **There is no collineation group Z₁₀ × Z₁₀**, so a {2, 5}-subgroup of order 100 has Sylow 2-subgroup Z₄. ([`notes/z10.md`](notes/z10.md), Theorem Z10: by hand + computer, two independent programs, 92%.) **If it has a subgroup of order 5 consisting of elations, there is a contradiction**, so there is no Z₁₀₀, Dic₂₅, Z₅ × F₂₀ or Z₅² ⋊ Z₄ with s ↦ diag(−1, 2). ([`notes/order100.md`](notes/order100.md), Proposition 100b: by hand + computer, two independent programs, 93%.)
@@ -16,7 +16,7 @@ More precisely, |Aut Π| divides 2⁴·3³·5²·7·19, 15 ∤ |Aut Π|, and one
 
 | case | Aut Π |
 |---|---|
-| 7 divides the order | Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂ (order ≤ 42); with Janko–van Trung 1980 (no F₄₂): Z₇, D₁₄, Z₂₁ or F₂₁ (order ≤ 21). There is no D₄₂, no Z₃ × F₂₁ and no group of order 126 |
+| 7 divides the order | Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂ (order ≤ 42). There is no D₄₂ (Theorem D′; also Janko–van Trung 1980, Theorem B), no Z₃ × F₂₁ and no group of order 126 |
 | 19 divides the order | Aut Π ≅ Z₁₉ (triangle type and homology alike) |
 | a {2,3}-group | order ≤ 36; there is no (Z₄ × Z₄) ⋊ Z₃, no Z₃ × Z₂², no D₈, no 2O, no Q₈ and no SL(2, 3) |
 | a {2,5}-group | order divides 400 and is not 400, 200, 100 or 80, so ≤ 50; the Sylow 5-subgroup is normal; of order 100 there is no Z₂ × Z₅₀, no Z₅ × D₂₀ and no Z₁₀ × Z₁₀ (Sylow 2-subgroup Z₂²), and nothing with Sylow 2-subgroup Z₄ |
@@ -51,7 +51,7 @@ The results on collineations of order 19 (the normaliser of a collineation of or
 | no D₄₂, hence no group of order 126 (Theorem D′) | [`solvable.md`](notes/solvable.md) §8; proof in [projective-planes-dihedral-groups-hadamard-designs](https://github.com/yudaikobayashi/projective-planes-dihedral-groups-hadamard-designs) | by hand + computer, two independent programs | 94% |
 | homology of order 19: \|Aut Π\| ≤ 760 by the methods of these notes (Corollary 6′); superseded by Theorem H | [`solvable.md`](notes/solvable.md) §6 | by hand, from Proposition 6 and Corollary 11.3 | as those |
 
-**What the results rely on.** Published results: Ghinelli–Jungnickel 2003, Theorem 5.7(c) (read by us); Hall's first multiplier theorem (order 421); Baer's theorems on involutions and on the absolute points of a polarity (the latter only for the homology case); Bruck's bound m² ≤ n for subplanes; the classification of finite simple groups (CFSG: the list of simple groups whose order divides 2⁴·3³·5²·7·19), with standard facts on small groups (subgroups, Schur multipliers, the stability-group theorem). Computer results: H7 (for the order-7 case and the homology case), the D19, B, A1 and A7 searches (only for the triangle-type case), the two searches of Theorem H (only for the homology case), the order-400 and order-200 searches (only for the bound 100 instead of 400 for {2,5}-groups) the D₄₂ search of Theorem D′ (only for the bound 63 instead of 126 in the order-7 case) the searches of Theorem Z (only for the bound 42 instead of 63 in the order-7 case) and the searches of Theorem 80, Propositions 100a and 100b and Theorems Z10 and H100c (only for removing groups of order 80 and 100, that is, for the bound 50 instead of 100 for {2,5}-groups; Theorem C is by hand), and the searches of Theorem 48 (only for the bound 36 instead of 48 for {2,3}-groups). Janko–van Trung 1980 (no F₄₂) is used only for the bound 21 instead of 42 in the order-7 case. Kramer 1985, Cigić 1985 and Gordon 1994 are not used.
+**What the results rely on.** Published results: Ghinelli–Jungnickel 2003, Theorem 5.7(c) (read by us); Hall's first multiplier theorem (order 421); Baer's theorems on involutions and on the absolute points of a polarity (the latter only for the homology case); Bruck's bound m² ≤ n for subplanes; the classification of finite simple groups (CFSG: the list of simple groups whose order divides 2⁴·3³·5²·7·19), with standard facts on small groups (subgroups, Schur multipliers, the stability-group theorem). Computer results: H7 (for the order-7 case and the homology case), the D19, B, A1 and A7 searches (only for the triangle-type case), the two searches of Theorem H (only for the homology case), the order-400 and order-200 searches (only for the bound 100 instead of 400 for {2,5}-groups) the D₄₂ search of Theorem D′ (only for the bound 63 instead of 126 in the order-7 case) the searches of Theorem Z (only for the bound 42 instead of 63 in the order-7 case) and the searches of Theorem 80, Propositions 100a and 100b and Theorems Z10 and H100c (only for removing groups of order 80 and 100, that is, for the bound 50 instead of 100 for {2,5}-groups; Theorem C is by hand), and the searches of Theorem 48 (only for the bound 36 instead of 48 for {2,3}-groups). Janko–van Trung 1980 is not used (their Theorem B is no D₄₂, which is our Theorem D′). Kramer 1985, Cigić 1985 and Gordon 1994 are not used.
 
 **Sylow structure** ([`notes/sylow.md`](notes/sylow.md), by hand, Theorem S). For every projective plane Π of order 20:
 
@@ -91,13 +91,13 @@ None of these uses Kramer 1985; "CFSG" means the list of simple groups relies on
 | 17 | excluded: Cigić 1985; also by hand (Theorem 4 of [`sylow.md`](notes/sylow.md)) |
 | 19, homology | excluded: Kramer 1985. Without it: Aut Π ≅ Z₁₉ ([`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md)) |
 | 19, triangle type | Aut Π ≅ Z₁₉; see [projective-plane-order-20-collineation-19](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19) (D19, B, A1, A7 removed) |
-| 7 | open; if present, ⟨τ⟩ ⊴ Aut Π and Aut Π is Z₇, D₁₄, Z₂₁ or F₂₁, F₄₂ being excluded by Janko–van Trung ([`order7.md`](notes/order7.md), Theorem D′ in [`solvable.md`](notes/solvable.md), Theorem Z in [`z3xf21.md`](notes/z3xf21.md)) |
+| 7 | open; if present, ⟨τ⟩ ⊴ Aut Π and Aut Π is Z₇, D₁₄, Z₂₁, F₂₁ or F₄₂ ([`order7.md`](notes/order7.md), Theorem D′ in [`solvable.md`](notes/solvable.md), Theorem Z in [`z3xf21.md`](notes/z3xf21.md)) |
 | 5 | open; Sylow 5-subgroup of order ≤ 5²; {2,5}-subgroups of order ≤ 100 ([`order400.md`](notes/order400.md), [`order200.md`](notes/order200.md)), and not of order 80 ([`order4.md`](notes/order4.md)); and not of order 100 ([`z10.md`](notes/z10.md), [`order100.md`](notes/order100.md), [`h100c.md`](notes/h100c.md)), so of order ≤ 50 |
 | 3 | open; Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+; no Z₃ × Z₂² ([`charparity.md`](notes/charparity.md)); no 2O ([`charparity2.md`](notes/charparity2.md)); no (Z₄ × Z₄) ⋊ Z₃, so {2,3}-subgroups have order ≤ 36 ([`order48.md`](notes/order48.md)) |
 | 2 | open; Sylow 2-subgroup of order ≤ 2⁴ with at most 3 involutions; no D₈ ([`parity.md`](notes/parity.md)); of order 16 only Z₁₆, Q₁₆, Z₄ × Z₄, Z₄ ⋊ Z₄ ([`charparity2.md`](notes/charparity2.md)); no element of order 8 and no Q₈, so the Sylow 2-subgroup is 1, Z₂, Z₄, Z₂², Z₄ × Z₂, Z₄ × Z₄ or Z₄ ⋊ Z₄ ([`order4.md`](notes/order4.md)) |
 
 Groups that are known not to occur:
-- the Frobenius group of order 42 (Janko–van Trung 1980);
+- D₄₂, the Frobenius group ⟨ρ, α⟩ with ρ of order 21 and α an inverting involution (Janko–van Trung 1980, Theorem B; also Theorem D′ here);
 - groups of order 19², 19²·2 and 19²·18 (Kramer 1985).
 
 ## Contents
