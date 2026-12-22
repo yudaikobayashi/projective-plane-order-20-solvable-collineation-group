@@ -1,0 +1,9 @@
+group C, |cosets|=10, nslot=35
+gens=2 |Aut_U|=500
+classes: size7 17250, size6 26750, size4 2490, size3 300
+size3 reps under Aut_U: 4
+rep3 0 done: row1 so far 0, lookups 2211100, half-arrays 0, dfs nodes 0
+rep3 1 done: row1 so far 0, lookups 6677850, half-arrays 0, dfs nodes 0
+rep3 2 done: row1 so far 0, lookups 11162775, half-arrays 0, dfs nodes 0
+rep3 14 done: row1 so far 4, lookups 13496071, half-arrays 0, dfs nodes 38159
+RESULT half_d50.sol: row-1 solutions (size-3 cell up to Aut_U, cells up to left translation) 4; half-arrays 0

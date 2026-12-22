@@ -1,0 +1,21 @@
+group C, |cosets|=10, nslot=23
+gens=1 |Aut_U|=20
+classes: size7 61450, size6 46270, size4 2600, size3 300
+size3 reps under Aut_U: 16
+rep3 0 done: row1 so far 388, lookups 9889926, half-arrays 0, dfs nodes 4448933
+rep3 1 done: row1 so far 976, lookups 28893429, half-arrays 0, dfs nodes 10813196
+rep3 2 done: row1 so far 1824, lookups 47958955, half-arrays 0, dfs nodes 20313704
+rep3 14 done: row1 so far 2660, lookups 62403878, half-arrays 0, dfs nodes 29806465
+rep3 16 done: row1 so far 3652, lookups 81507076, half-arrays 0, dfs nodes 42005602
+rep3 17 done: row1 so far 4376, lookups 100152714, half-arrays 0, dfs nodes 49388911
+rep3 18 done: row1 so far 5572, lookups 119330330, half-arrays 0, dfs nodes 64187717
+rep3 19 done: row1 so far 6540, lookups 138573760, half-arrays 0, dfs nodes 74429360
+rep3 20 done: row1 so far 7492, lookups 157830855, half-arrays 0, dfs nodes 84455552
+rep3 21 done: row1 so far 8500, lookups 177040293, half-arrays 0, dfs nodes 96861790
+rep3 22 done: row1 so far 9220, lookups 195682710, half-arrays 0, dfs nodes 104201810
+rep3 23 done: row1 so far 10296, lookups 214878379, half-arrays 0, dfs nodes 117537766
+rep3 24 done: row1 so far 11232, lookups 234117885, half-arrays 0, dfs nodes 127677772
+rep3 25 done: row1 so far 12168, lookups 253363654, half-arrays 0, dfs nodes 137681878
+rep3 26 done: row1 so far 13240, lookups 272520850, half-arrays 0, dfs nodes 150844825
+rep3 27 done: row1 so far 13664, lookups 282209186, half-arrays 0, dfs nodes 155426254
+RESULT half_z50.sol: row-1 solutions (size-3 cell up to Aut_U, cells up to left translation) 13664; half-arrays 0

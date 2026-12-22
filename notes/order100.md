@@ -4,7 +4,7 @@
 
 **Corollary.** Z₁₀₀, Dic₂₅, Z₅ × F₂₀ and Z₅² ⋊ Z₄ (s acting as diag(−1, 2)) do not occur. Z₅ × Z₂₀, Z₅² ⋊ Z₄ (s acting as −I) and Z₅ × Dic₅ occur at most without an elation subgroup of order 5.
 
-With Proposition 100a of [`order4.md`](order4.md) and Theorem Z10 of [`z10.md`](z10.md), the groups of order 100 that remain are Z₅ × Z₂₀, Z₅² ⋊ Z₄ (s ↦ −I) and Z₅ × Dic₅, each with P ≅ Z₅² and no subgroup of order 5 consisting of elations. **The bound |Aut Π| ≤ 100 is unchanged.**
+With Proposition 100a of [`order4.md`](order4.md) and Theorem Z10 of [`z10.md`](z10.md), the groups of order 100 that remain are Z₅ × Z₂₀, Z₅² ⋊ Z₄ (s ↦ −I) and Z₅ × Dic₅, each with P ≅ Z₅² and no subgroup of order 5 consisting of elations. **The bound |Aut Π| ≤ 100 is unchanged here.** Theorem H100c of [`h100c.md`](h100c.md) has since removed the rest of order 100, so the bound is now 50.
 
 | part | method | confidence |
 |---|---|---|

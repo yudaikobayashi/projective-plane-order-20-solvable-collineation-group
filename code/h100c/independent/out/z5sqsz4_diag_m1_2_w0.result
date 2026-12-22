@@ -1,0 +1,3 @@
+case cases/z5sqsz4_diag_m1_2_w0.txt N=100 n=20 |W|=10 t=10 columns=4 patterns=[[7, 6, 4, 3]]
+pattern [7, 6, 4, 3]: rows1 6000 | cross+transversal: rows1 with a row2 0, row2s 0 | transversal+self (no cross): 0 , 0 | cross only: 5600 , 5600 | (capped 1000 per row1; relaxed searches stopped at 2e5 nodes without decision: 6000 / 0) | half_arrays 0
+TOTAL half arrays: 0

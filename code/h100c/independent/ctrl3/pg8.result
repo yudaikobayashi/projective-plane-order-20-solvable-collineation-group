@@ -1,0 +1,3 @@
+case cases/ctrl_pg8.txt N=8 n=8 |W|=4 t=2 columns=8 patterns=[[2, 2, 1, 1, 1, 1, 0, 0]]
+pattern [2, 2, 1, 1, 1, 1, 0, 0]: rows1 2 | cross+transversal: rows1 with a row2 2, row2s 768 | transversal+self (no cross): 2 , 2000 | cross only: 2 , 512 | (capped 1000 per row1; relaxed searches stopped at 2e5 nodes without decision: 0 / 0) | half_arrays 384
+TOTAL half arrays: 384

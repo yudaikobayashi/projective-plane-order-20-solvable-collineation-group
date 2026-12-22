@@ -1,0 +1,5 @@
+200 rows, bad 0 , half-arrays 0
+400 rows, bad 0 , half-arrays 0
+600 rows, bad 0 , half-arrays 0
+800 rows, bad 0 , half-arrays 0
+VERIFY dicUi: rows 876, rows failing the row equation 0, half-arrays 0

@@ -20,7 +20,7 @@ Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of or
 | otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md), Corollary 11.3 of [`charparity.md`](charparity.md) and Theorem 16.2 of [`charparity2.md`](charparity2.md) (no 2O) |
 | otherwise, a {2, 5}-group | divides 400, and \|G\| ≠ 400, 200; so \|G\| ≤ 100; the Sylow 5-subgroup is normal | Theorem 4 below; Theorem 12 of [`order400.md`](order400.md); Theorem 12.5 of [`order200.md`](order200.md) |
 
-In particular: **either G ≅ Z₁₉, or 19 ∤ |G| and |G| ≤ 100.** So |Aut Π| ≤ 100 for every plane of order 20. Kramer 1985 (no homology of order 19, by computer) is not used.
+In particular: **either G ≅ Z₁₉, or 19 ∤ |G| and |G| ≤ 100.** So |Aut Π| ≤ 100 for every plane of order 20 (lowered to 50 by Theorem H100c of [`h100c.md`](h100c.md), with Theorem Z10 of [`z10.md`](z10.md) and Proposition 100a of [`order4.md`](order4.md)). Kramer 1985 (no homology of order 19, by computer) is not used.
 
 (Without the computer results of [`order3.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/order3.md) and [`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md), the arguments of §5–§6 below give |G| dividing 171 in the triangle case and |G| ≤ 760 in the homology case.)
 

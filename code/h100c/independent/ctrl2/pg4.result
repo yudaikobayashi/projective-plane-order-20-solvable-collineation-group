@@ -1,0 +1,3 @@
+case ctrl2/pg4.txt N=4 n=4 |W|=2 t=2 columns=4 patterns=[[2, 1, 1, 0]]
+pattern [2, 1, 1, 0]: rows1 1 | cross+transversal: rows1 with a row2 1, row2s 4 | transversal+self (no cross): 1 , 8 | cross only: 1 , 4 | (capped 1000 per row1) | half_arrays 4
+TOTAL half arrays: 4

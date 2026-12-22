@@ -1,0 +1,3 @@
+case ctrl/pg8.txt N=8 n=8 |W|=4 t=2 columns=8 patterns=[[2, 2, 1, 1, 1, 1, 0, 0]]
+pattern [2, 2, 1, 1, 1, 1, 0, 0]: rows1 2 rows1_with_cross_solution 2 cross_solutions(capped 1000 per row) 768 half_arrays 384
+TOTAL half arrays: 384

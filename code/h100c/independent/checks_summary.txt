@@ -1,0 +1,10 @@
+dic25_w0 fwd 0 | dic25_w0: rows 0, |Aut_W| = 1000, closed under Aut_W: True, classes 0 | dic25_w0: rows1 0 | cross+transversal: rows 0, sols 0 | cross only: rows 0, sols 0 | half arrays 0 (cap 1000)
+z100_w0 fwd 1280 | z100_w0: rows 1280, |Aut_W| = 40, closed under Aut_W: True, classes 32 | z100_w0: rows1 1280 | cross+transversal: rows 0, sols 0 | cross only: rows 160, sols 160 | half arrays 0 (cap 1000)
+z5sqsz4_diag_m1_2_w0 fwd 6000 | z5sqsz4_diag_m1_2_w0: rows 6000, |Aut_W| = 400, closed under Aut_W: True, classes 15 | z5sqsz4_diag_m1_2_w0: rows1 6000 | cross+transversal: rows 0, sols 0 | cross only: rows 5600, sols 5600 | half arrays 0 (cap 1000)
+z5sqsz4_minusi_w0 fwd 0 | z5sqsz4_minusi_w0: rows 0, |Aut_W| = 4000, closed under Aut_W: True, classes 0 | z5sqsz4_minusi_w0: rows1 0 | cross+transversal: rows 0, sols 0 | cross only: rows 0, sols 0 | half arrays 0 (cap 1000)
+z5xdic5_w0 fwd 5760 | z5xdic5_w0: rows 5760, |Aut_W| = 160, closed under Aut_W: True, classes 36 | z5xdic5_w0: rows1 5760 | cross+transversal: rows 0, sols 0 | cross only: rows 5120, sols 5760 | half arrays 0 (cap 1000)
+z5xdic5_w1 fwd 160 | z5xdic5_w1: rows 160, |Aut_W| = 160, closed under Aut_W: True, classes 1 | z5xdic5_w1: rows1 160 | cross+transversal: rows 0, sols 0 | cross only: rows 160, sols 160 | half arrays 0 (cap 1000)
+z5xdic5_w2 fwd 1040 | z5xdic5_w2: rows 1040, |Aut_W| = 40, closed under Aut_W: True, classes 26 | z5xdic5_w2: rows1 1040 | cross+transversal: rows 0, sols 0 | cross only: rows 320, sols 480 | half arrays 0 (cap 1000)
+z5xf20_w0 fwd 1040 | z5xf20_w0: rows 1040, |Aut_W| = 80, closed under Aut_W: True, classes 13 | z5xf20_w0: rows1 1040 | cross+transversal: rows 0, sols 0 | cross only: rows 400, sols 400 | half arrays 0 (cap 1000)
+z5xz20_w0 fwd 2560 | z5xz20_w0: rows 2560, |Aut_W| = 160, closed under Aut_W: True, classes 16 | z5xz20_w0: rows1 2560 | cross+transversal: rows 0, sols 0 | cross only: rows 640, sols 640 | half arrays 0 (cap 1000)
+CHECKSDONE

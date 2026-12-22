@@ -1,0 +1,19 @@
+Z100: |Aut|=40, involutions=1, central involution=yes, subgroups of order 10=1, containing all involutions=1, Aut-classes=1
+   W0: Z10, orbit size 1, |Aut_W|=40, elements [0, 5, 10, 15, 20, 50, 55, 60, 65, 70]
+Dic25: |Aut|=1000, involutions=1, central involution=yes, subgroups of order 10=1, containing all involutions=1, Aut-classes=1
+   W0: Z10, orbit size 1, |Aut_W|=1000, elements [0, 5, 10, 15, 20, 50, 55, 60, 65, 70]
+Z25sZ4faithful: |Aut|=500, involutions=25, central involution=no, subgroups of order 10=5, containing all involutions=0, Aut-classes=0
+Z5xZ20: |Aut|=960, involutions=1, central involution=yes, subgroups of order 10=6, containing all involutions=6, Aut-classes=1
+   W0: Z10, orbit size 6, |Aut_W|=160, elements [0, 1, 2, 3, 4, 50, 51, 52, 53, 54]
+Z5sqsZ4_minusI: |Aut|=24000, involutions=1, central involution=yes, subgroups of order 10=6, containing all involutions=6, Aut-classes=1
+   W0: Z10, orbit size 6, |Aut_W|=4000, elements [0, 1, 2, 3, 4, 50, 51, 52, 53, 54]
+Z5xDic5: |Aut|=160, involutions=1, central involution=yes, subgroups of order 10=6, containing all involutions=6, Aut-classes=3
+   W0: Z10, orbit size 1, |Aut_W|=160, elements [0, 1, 2, 3, 4, 50, 51, 52, 53, 54]
+   W1: Z10, orbit size 1, |Aut_W|=160, elements [0, 5, 10, 15, 20, 50, 55, 60, 65, 70]
+   W2: Z10, orbit size 4, |Aut_W|=40, elements [0, 6, 12, 18, 24, 50, 56, 62, 68, 74]
+Z5xF20: |Aut|=80, involutions=5, central involution=no, subgroups of order 10=6, containing all involutions=1, Aut-classes=1
+   W0: D10, orbit size 1, |Aut_W|=80, elements [0, 5, 10, 15, 20, 50, 55, 60, 65, 70]
+Z5sqsZ4_diag_m1_2: |Aut|=400, involutions=5, central involution=no, subgroups of order 10=6, containing all involutions=1, Aut-classes=1
+   W0: D10, orbit size 1, |Aut_W|=400, elements [0, 5, 10, 15, 20, 50, 55, 60, 65, 70]
+Z5sqsZ4_diag_2_2: |Aut|=12000, involutions=25, central involution=no, subgroups of order 10=30, containing all involutions=0, Aut-classes=0
+Z5sqsZ4_diag_2_3: |Aut|=800, involutions=25, central involution=no, subgroups of order 10=30, containing all involutions=0, Aut-classes=0

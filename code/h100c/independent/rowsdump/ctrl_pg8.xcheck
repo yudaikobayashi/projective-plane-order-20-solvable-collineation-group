@@ -1,0 +1,1 @@
+ctrl_pg8: rows1 2 | cross+transversal: rows 2, sols 2000 | cross only: rows 2, sols 512 | half arrays 1000 (cap 1000)

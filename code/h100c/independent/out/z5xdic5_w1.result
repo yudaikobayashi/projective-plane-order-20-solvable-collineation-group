@@ -1,0 +1,3 @@
+case cases/z5xdic5_w1.txt N=100 n=20 |W|=10 t=10 columns=4 patterns=[[7, 6, 4, 3]]
+pattern [7, 6, 4, 3]: rows1 160 | cross+transversal: rows1 with a row2 0, row2s 0 | transversal+self (no cross): 0 , 0 | cross only: 160 , 160 | (capped 1000 per row1; relaxed searches stopped at 2e5 nodes without decision: 160 / 0) | half_arrays 0
+TOTAL half arrays: 0

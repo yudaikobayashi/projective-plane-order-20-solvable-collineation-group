@@ -1,0 +1,15 @@
+group E, |cosets|=10, nslot=25
+gens=2 |Aut_U|=80
+classes: size7 59320, size6 47120, size4 2615, size3 300
+size3 reps under Aut_U: 10
+rep3 0 done: row1 so far 120, lookups 8428780, half-arrays 0, dfs nodes 1494675
+rep3 2 done: row1 so far 460, lookups 25076530, half-arrays 0, dfs nodes 4835520
+rep3 3 done: row1 so far 920, lookups 41570100, half-arrays 0, dfs nodes 9177435
+rep3 14 done: row1 so far 1528, lookups 51980660, half-arrays 0, dfs nodes 14969423
+rep3 19 done: row1 so far 2108, lookups 68980860, half-arrays 0, dfs nodes 20531463
+rep3 76 done: row1 so far 2238, lookups 78464720, half-arrays 0, dfs nodes 21909228
+rep3 77 done: row1 so far 2588, lookups 95493460, half-arrays 0, dfs nodes 25383158
+rep3 84 done: row1 so far 3169, lookups 109296620, half-arrays 0, dfs nodes 30859514
+rep3 94 done: row1 so far 3742, lookups 126778498, half-arrays 0, dfs nodes 36176217
+rep3 99 done: row1 so far 4380, lookups 144313081, half-arrays 0, dfs nodes 42014600
+RESULT half_dicUc.sol: row-1 solutions (size-3 cell up to Aut_U, cells up to left translation) 4380; half-arrays 0
