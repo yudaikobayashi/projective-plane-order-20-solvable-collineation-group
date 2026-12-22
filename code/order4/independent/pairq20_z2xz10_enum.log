@@ -1,0 +1,9 @@
+worker 0/8 rows 26660 nodes 703372379
+worker 1/8 rows 24714 nodes 723287422
+worker 2/8 rows 25790 nodes 700434177
+worker 3/8 rows 28044 nodes 749733584
+worker 4/8 rows 27366 nodes 726200941
+worker 5/8 rows 28638 nodes 754125822
+worker 6/8 rows 25626 nodes 730450679
+worker 7/8 rows 27242 nodes 740835739
+Z2xZ10 own enumeration in 8 parts: rows 214080 (distinct 214080), nodes 5828440743; earlier list 214080; equal sets: True

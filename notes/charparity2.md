@@ -153,7 +153,7 @@ Let H = P ⋊ S ≤ Aut Π with |P| = 5, P = ⟨τ⟩, |S| = 16.
 - **Orbits.** H is semiregular off ℓ (a stabiliser meets P trivially, so it is a 2-group, and it contains no involution): 5 regular orbits. For R ∈ ℓ ∖ {C}, all involutions of H have centre C (they are conjugate into S, and H fixes C), so by Lemma 16.1 the Sylow 2-subgroup of H_R has order ≤ 4: |H_R| ∈ {1, 2, 4, 5, 10, 20}, and the orbit lengths on ℓ ∖ {C} (at most 20) are 20, 16, 8 or 4.
 - **τ.** P is the only subgroup of order 5, so an orbit of length 16, 8 or 4 (stabiliser of order divisible by 5) is fixed pointwise by τ, and an orbit of length 20 (stabiliser of order 4) contains no fixed point of τ (the set of fixed points of τ is H-invariant). τ fixes 5a_τ points of ℓ ∖ {C}, so 5a_τ ∈ {0, 20}:
 
-**τ is of flag type (a_τ = 0, and ℓ ∖ {C} is a single orbit of length 20) or a (C, ℓ)-elation (a_τ = 4).** The same holds dually. If a_τ = 4 and S is Z₄ × Z₄ or Z₄ ⋊ Z₄, then E(C, ℓ) contains ⟨τ⟩Ω(S) of order 20 and is semiregular on the 20 points ≠ C of a line through C, so |E(C, ℓ)| = 20 and Π is (C, ℓ)-transitive. No contradiction is known in either case.
+**τ is of flag type (a_τ = 0, and ℓ ∖ {C} is a single orbit of length 20) or a (C, ℓ)-elation (a_τ = 4).** The same holds dually. If a_τ = 4 and S is Z₄ × Z₄ or Z₄ ⋊ Z₄, then E(C, ℓ) contains ⟨τ⟩Ω(S) of order 20 and is semiregular on the 20 points ≠ C of a line through C, so |E(C, ℓ)| = 20 and Π is (C, ℓ)-transitive. (Later, [`order4.md`](order4.md) removes both cases: Theorem 80, no {2, 5}-subgroup of order 80. It also removes Z₁₆ and Q₁₆: Theorem C, no element of order 8 and no Q₈.)
 
 ## References
 

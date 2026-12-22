@@ -1,0 +1,23 @@
+cell classes 52 |Aut| 24
+row-1 classes 20
+0 (5, 6, 26, 42) rows compatible with row 1: 180 row-2 reps 9 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 6
+1 (5, 6, 26, 43) rows compatible with row 1: 260 row-2 reps 13 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 13
+2 (5, 6, 31, 46) rows compatible with row 1: 160 row-2 reps 8 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 21
+3 (5, 6, 31, 49) rows compatible with row 1: 160 row-2 reps 8 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 29
+4 (5, 9, 15, 48) rows compatible with row 1: 200 row-2 reps 10 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 30
+5 (5, 9, 15, 50) rows compatible with row 1: 120 row-2 reps 6 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 30
+6 (5, 9, 21, 46) rows compatible with row 1: 80 row-2 reps 4 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 30
+7 (5, 9, 21, 49) rows compatible with row 1: 160 row-2 reps 8 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 38
+8 (5, 9, 33, 48) rows compatible with row 1: 240 row-2 reps 12 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 46
+9 (5, 9, 33, 50) rows compatible with row 1: 240 row-2 reps 12 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 54
+10 (5, 14, 23, 46) rows compatible with row 1: 120 row-2 reps 6 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 62
+11 (5, 14, 23, 49) rows compatible with row 1: 200 row-2 reps 10 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 69
+12 (5, 14, 32, 46) rows compatible with row 1: 1920 row-2 reps 96 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 78
+13 (5, 14, 32, 49) rows compatible with row 1: 120 row-2 reps 6 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 86
+14 (5, 14, 37, 39) rows compatible with row 1: 120 row-2 reps 6 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 94
+15 (5, 15, 23, 44) rows compatible with row 1: 120 row-2 reps 6 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 98
+16 (5, 15, 23, 51) rows compatible with row 1: 260 row-2 reps 13 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 99
+17 (5, 15, 31, 37) rows compatible with row 1: 140 row-2 reps 7 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 99
+18 (5, 15, 32, 44) rows compatible with row 1: 340 row-2 reps 17 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 99
+19 (5, 15, 32, 51) rows compatible with row 1: 40 row-2 reps 2 (r2,r3) 0 (r2,r3,r4) 0 max rows 2 t 102
+DONE range 0 20 1 max number of mutually compatible rows 2 four-row solutions 0

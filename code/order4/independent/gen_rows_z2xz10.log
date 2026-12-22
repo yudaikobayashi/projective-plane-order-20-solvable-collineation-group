@@ -1,0 +1,7 @@
+Z2xZ10 N 20 cosets 5 cells 1024
+ordered valid rows (out of 1024^4): 1428480000
+left classes 52
+valid class multisets 372
+|Aut| 24
+row-1 orbits under Aut x right shifts: 20
+wrote in_Z2xZ10.txt

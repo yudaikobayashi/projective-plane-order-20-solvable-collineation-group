@@ -1,0 +1,7 @@
+Z4xZ4 N 16 cosets 4 cells 256
+ordered valid rows (out of 256^5): 33034338304
+left classes 16
+valid class multisets 412
+|Aut| 96
+row-1 orbits under Aut x right shifts: 23
+wrote in_Z4xZ4.txt

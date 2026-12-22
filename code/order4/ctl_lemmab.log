@@ -1,0 +1,6 @@
+fixed points of u: [(0, 1, 0), (1, 0, 0), (1, 1, 0), (1, 6, 0), (1, 7, 0)]
+class 0 orbits 4
+class 1 orbits 4
+class 2 orbits 4
+point orbits 64 sum b, c, c-b mod 4: 0 0 0 (6 r^2 mod 4 = 0 )
+OK: every (alpha,beta) pair of line orbits carries each value of Z4 once

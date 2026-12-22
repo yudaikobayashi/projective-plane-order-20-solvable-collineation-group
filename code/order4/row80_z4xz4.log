@@ -1,0 +1,26 @@
+cell classes 16 |Aut| 96
+row-1 classes 23
+0 (0, 0, 3, 15, 15) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 11
+1 (0, 0, 7, 14, 15) rows compatible with row 1: 20096 row-2 reps 1256 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 2 t 15
+2 (0, 1, 3, 13, 15) rows compatible with row 1: 34368 row-2 reps 2148 (r2,r3) pairs 576 (r2,r3,r4) 0 (r2..r5) 0 max rows 3 t 30
+3 (0, 1, 7, 12, 15) rows compatible with row 1: 23360 row-2 reps 1460 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 2 t 32
+4 (0, 3, 3, 3, 15) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 50
+5 (0, 3, 3, 6, 15) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 74
+6 (0, 3, 3, 7, 14) rows compatible with row 1: 42112 row-2 reps 2632 (r2,r3) pairs 192 (r2,r3,r4) 0 (r2..r5) 0 max rows 3 t 108
+7 (0, 3, 3, 9, 15) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 113
+8 (0, 3, 5, 12, 15) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 115
+9 (0, 3, 5, 13, 14) rows compatible with row 1: 31872 row-2 reps 1992 (r2,r3) pairs 128 (r2,r3,r4) 0 (r2..r5) 0 max rows 3 t 120
+10 (0, 3, 6, 7, 14) rows compatible with row 1: 42720 row-2 reps 2670 (r2,r3) pairs 192 (r2,r3,r4) 0 (r2..r5) 0 max rows 3 t 146
+11 (0, 3, 6, 9, 15) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 151
+12 (0, 3, 7, 9, 14) rows compatible with row 1: 43088 row-2 reps 2693 (r2,r3) pairs 576 (r2,r3,r4) 0 (r2..r5) 0 max rows 3 t 163
+13 (3, 3, 3, 3, 3) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 186
+14 (3, 3, 3, 3, 6) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 206
+15 (3, 3, 3, 3, 9) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 235
+16 (3, 3, 3, 6, 6) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 237
+17 (3, 3, 3, 6, 9) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 244
+18 (3, 3, 3, 9, 9) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 245
+19 (3, 3, 3, 9, 10) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 249
+20 (3, 3, 6, 6, 9) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 253
+21 (3, 3, 6, 9, 9) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 270
+22 (3, 3, 6, 9, 10) rows compatible with row 1: 0 row-2 reps 0 (r2,r3) pairs 0 (r2,r3,r4) 0 (r2..r5) 0 max rows 1 t 272
+DONE range 0 23 max number of mutually compatible rows 3 five-row solutions 0

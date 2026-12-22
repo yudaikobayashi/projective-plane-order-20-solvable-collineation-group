@@ -1,0 +1,6 @@
+cell classes 16 |Aut| 96
+row-1 classes 23
+(0, 0, 7, 38, 39) direct 9665 meet-in-the-middle 9665 equal True
+(0, 3, 3, 6, 39) direct 0 meet-in-the-middle 0 equal True
+(68, 32, 130, 60, 253) direct 49004 meet-in-the-middle 49004 equal True
+(230, 241, 194, 107, 48) direct 25596 meet-in-the-middle 25596 equal True

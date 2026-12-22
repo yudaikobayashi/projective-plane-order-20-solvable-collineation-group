@@ -1,0 +1,8 @@
+partitions 1600
+all satisfy sum D^-1 D = 16 + 4Q
+size types Counter({(6, 6, 4, 2, 2): 1600})
+|Aut(D20)| 40
+orbits under left/right shifts and Aut: 3
+row-1 reps [87, 322, 738]
+ordered (row1,row2,bijection) with all columns disjoint: 7758
+compatible (sum D1j^-1 D2j = 4Q-4): 0
