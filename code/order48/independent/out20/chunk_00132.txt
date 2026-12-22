@@ -1,0 +1,11 @@
+rep 1320 n2 3 n3 0 n4 0 n5 0
+rep 1321 n2 2 n3 0 n4 0 n5 0
+rep 1322 n2 1 n3 0 n4 0 n5 0
+rep 1323 n2 2 n3 0 n4 0 n5 0
+rep 1324 n2 8 n3 0 n4 0 n5 0
+rep 1325 n2 2 n3 0 n4 0 n5 0
+rep 1326 n2 2 n3 0 n4 0 n5 0
+rep 1327 n2 3 n3 0 n4 0 n5 0
+rep 1328 n2 5 n3 0 n4 0 n5 0
+rep 1329 n2 2 n3 0 n4 0 n5 0
+done 8.5s

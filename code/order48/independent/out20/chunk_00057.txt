@@ -1,0 +1,11 @@
+rep 570 n2 1 n3 0 n4 0 n5 0
+rep 571 n2 2 n3 0 n4 0 n5 0
+rep 572 n2 1 n3 0 n4 0 n5 0
+rep 573 n2 7 n3 0 n4 0 n5 0
+rep 574 n2 0 n3 0 n4 0 n5 0
+rep 575 n2 1 n3 0 n4 0 n5 0
+rep 576 n2 1 n3 0 n4 0 n5 0
+rep 577 n2 1 n3 0 n4 0 n5 0
+rep 578 n2 0 n3 0 n4 0 n5 0
+rep 579 n2 2 n3 0 n4 0 n5 0
+done 9.0s

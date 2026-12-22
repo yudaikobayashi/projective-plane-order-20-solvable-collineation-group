@@ -1,0 +1,11 @@
+rep 1640 n2 6 n3 0 n4 0 n5 0
+rep 1641 n2 5 n3 0 n4 0 n5 0
+rep 1642 n2 2 n3 0 n4 0 n5 0
+rep 1643 n2 1 n3 0 n4 0 n5 0
+rep 1644 n2 3 n3 0 n4 0 n5 0
+rep 1645 n2 6 n3 0 n4 0 n5 0
+rep 1646 n2 2 n3 0 n4 0 n5 0
+rep 1647 n2 2 n3 0 n4 0 n5 0
+rep 1648 n2 2 n3 0 n4 0 n5 0
+rep 1649 n2 3 n3 0 n4 0 n5 0
+done 7.4s

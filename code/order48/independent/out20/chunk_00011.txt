@@ -1,0 +1,11 @@
+rep 110 n2 6 n3 0 n4 0 n5 0
+rep 111 n2 2 n3 0 n4 0 n5 0
+rep 112 n2 4 n3 0 n4 0 n5 0
+rep 113 n2 4 n3 0 n4 0 n5 0
+rep 114 n2 2 n3 0 n4 0 n5 0
+rep 115 n2 5 n3 0 n4 0 n5 0
+rep 116 n2 10 n3 0 n4 0 n5 0
+rep 117 n2 0 n3 0 n4 0 n5 0
+rep 118 n2 4 n3 0 n4 0 n5 0
+rep 119 n2 2 n3 0 n4 0 n5 0
+done 8.3s

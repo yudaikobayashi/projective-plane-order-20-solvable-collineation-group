@@ -1,0 +1,11 @@
+rep 1710 n2 8 n3 0 n4 0 n5 0
+rep 1711 n2 8 n3 0 n4 0 n5 0
+rep 1712 n2 2 n3 0 n4 0 n5 0
+rep 1713 n2 6 n3 0 n4 0 n5 0
+rep 1714 n2 0 n3 0 n4 0 n5 0
+rep 1715 n2 8 n3 0 n4 0 n5 0
+rep 1716 n2 1 n3 0 n4 0 n5 0
+rep 1717 n2 3 n3 0 n4 0 n5 0
+rep 1718 n2 2 n3 0 n4 0 n5 0
+rep 1719 n2 6 n3 0 n4 0 n5 0
+done 6.9s

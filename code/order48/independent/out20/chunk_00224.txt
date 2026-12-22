@@ -1,0 +1,11 @@
+rep 2240 n2 0 n3 0 n4 0 n5 0
+rep 2241 n2 0 n3 0 n4 0 n5 0
+rep 2242 n2 0 n3 0 n4 0 n5 0
+rep 2243 n2 4 n3 0 n4 0 n5 0
+rep 2244 n2 4 n3 0 n4 0 n5 0
+rep 2245 n2 0 n3 0 n4 0 n5 0
+rep 2246 n2 4 n3 0 n4 0 n5 0
+rep 2247 n2 4 n3 0 n4 0 n5 0
+rep 2248 n2 4 n3 0 n4 0 n5 0
+rep 2249 n2 0 n3 0 n4 0 n5 0
+done 6.8s

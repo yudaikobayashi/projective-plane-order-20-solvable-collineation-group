@@ -1,0 +1,11 @@
+rep 1230 n2 8 n3 0 n4 0 n5 0
+rep 1231 n2 0 n3 0 n4 0 n5 0
+rep 1232 n2 6 n3 0 n4 0 n5 0
+rep 1233 n2 4 n3 0 n4 0 n5 0
+rep 1234 n2 1 n3 0 n4 0 n5 0
+rep 1235 n2 4 n3 0 n4 0 n5 0
+rep 1236 n2 6 n3 0 n4 0 n5 0
+rep 1237 n2 6 n3 0 n4 0 n5 0
+rep 1238 n2 3 n3 0 n4 0 n5 0
+rep 1239 n2 6 n3 0 n4 0 n5 0
+done 8.2s

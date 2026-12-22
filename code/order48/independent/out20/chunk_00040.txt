@@ -1,0 +1,11 @@
+rep 400 n2 6 n3 0 n4 0 n5 0
+rep 401 n2 3 n3 0 n4 0 n5 0
+rep 402 n2 3 n3 0 n4 0 n5 0
+rep 403 n2 7 n3 0 n4 0 n5 0
+rep 404 n2 6 n3 0 n4 0 n5 0
+rep 405 n2 6 n3 0 n4 0 n5 0
+rep 406 n2 8 n3 0 n4 0 n5 0
+rep 407 n2 3 n3 0 n4 0 n5 0
+rep 408 n2 5 n3 0 n4 0 n5 0
+rep 409 n2 7 n3 0 n4 0 n5 0
+done 9.0s

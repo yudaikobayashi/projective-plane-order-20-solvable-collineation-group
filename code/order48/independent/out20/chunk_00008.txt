@@ -1,0 +1,11 @@
+rep 80 n2 0 n3 0 n4 0 n5 0
+rep 81 n2 2 n3 0 n4 0 n5 0
+rep 82 n2 4 n3 0 n4 0 n5 0
+rep 83 n2 2 n3 0 n4 0 n5 0
+rep 84 n2 3 n3 0 n4 0 n5 0
+rep 85 n2 2 n3 0 n4 0 n5 0
+rep 86 n2 3 n3 0 n4 0 n5 0
+rep 87 n2 6 n3 0 n4 0 n5 0
+rep 88 n2 6 n3 0 n4 0 n5 0
+rep 89 n2 2 n3 0 n4 0 n5 0
+done 8.9s

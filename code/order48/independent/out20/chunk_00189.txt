@@ -1,0 +1,11 @@
+rep 1890 n2 1 n3 0 n4 0 n5 0
+rep 1891 n2 0 n3 0 n4 0 n5 0
+rep 1892 n2 4 n3 0 n4 0 n5 0
+rep 1893 n2 6 n3 0 n4 0 n5 0
+rep 1894 n2 2 n3 0 n4 0 n5 0
+rep 1895 n2 2 n3 0 n4 0 n5 0
+rep 1896 n2 2 n3 0 n4 0 n5 0
+rep 1897 n2 6 n3 0 n4 0 n5 0
+rep 1898 n2 0 n3 0 n4 0 n5 0
+rep 1899 n2 8 n3 0 n4 0 n5 0
+done 7.2s

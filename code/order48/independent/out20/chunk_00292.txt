@@ -1,0 +1,11 @@
+rep 2920 n2 154 n3 0 n4 0 n5 0
+rep 2921 n2 6 n3 0 n4 0 n5 0
+rep 2922 n2 4 n3 0 n4 0 n5 0
+rep 2923 n2 4 n3 0 n4 0 n5 0
+rep 2924 n2 0 n3 0 n4 0 n5 0
+rep 2925 n2 4 n3 0 n4 0 n5 0
+rep 2926 n2 0 n3 0 n4 0 n5 0
+rep 2927 n2 4 n3 0 n4 0 n5 0
+rep 2928 n2 4 n3 0 n4 0 n5 0
+rep 2929 n2 4 n3 0 n4 0 n5 0
+done 6.6s

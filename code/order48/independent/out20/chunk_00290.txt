@@ -1,0 +1,11 @@
+rep 2900 n2 4 n3 0 n4 0 n5 0
+rep 2901 n2 6 n3 0 n4 0 n5 0
+rep 2902 n2 6 n3 0 n4 0 n5 0
+rep 2903 n2 4 n3 0 n4 0 n5 0
+rep 2904 n2 6 n3 0 n4 0 n5 0
+rep 2905 n2 0 n3 0 n4 0 n5 0
+rep 2906 n2 0 n3 0 n4 0 n5 0
+rep 2907 n2 6 n3 0 n4 0 n5 0
+rep 2908 n2 2 n3 0 n4 0 n5 0
+rep 2909 n2 6 n3 0 n4 0 n5 0
+done 6.4s

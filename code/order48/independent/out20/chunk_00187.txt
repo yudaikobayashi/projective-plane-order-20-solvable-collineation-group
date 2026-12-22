@@ -1,0 +1,11 @@
+rep 1870 n2 20 n3 0 n4 0 n5 0
+rep 1871 n2 16 n3 0 n4 0 n5 0
+rep 1872 n2 18 n3 0 n4 0 n5 0
+rep 1873 n2 16 n3 0 n4 0 n5 0
+rep 1874 n2 2 n3 0 n4 0 n5 0
+rep 1875 n2 0 n3 0 n4 0 n5 0
+rep 1876 n2 5 n3 0 n4 0 n5 0
+rep 1877 n2 1 n3 0 n4 0 n5 0
+rep 1878 n2 6 n3 0 n4 0 n5 0
+rep 1879 n2 4 n3 0 n4 0 n5 0
+done 8.3s

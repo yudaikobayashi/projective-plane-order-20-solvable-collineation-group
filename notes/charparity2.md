@@ -143,7 +143,7 @@ Steps 3 and 4 contradict each other. ∎
 - Without Lemma 16.1 (only Lemmas Q\*, Q2 and fix(ρ) = 2 on ℓ ∖ {C}) **two** shapes survive: orbits of lengths 12, 6, 2 on ℓ ∖ {C}, and two fixed points of G with three orbits of length 6 (stabilisers Z₈, Q₈, Q₈). Both contradict Lemma 16.1 (an earlier draft of ours found only the first and listed 2O as a remaining candidate).
 - *Re-check (computer, [`independent/review_h_2o.py`](../code/charparity2/independent/review_h_2o.py)).* 2O as the 48 unit Hurwitz quaternions; its 8 irreducible characters and Frobenius–Schur indicators; all 475 G-sets of size 20 on ℓ ∖ {C} with stabilisers containing z, completed by the orbits off ℓ and C; Lemmas Q\* and Q2 for all orthogonal and 5-adically self-conjugate characters. With Lemma 16.1 no shape survives; without it the two shapes above. Controls: 2O ≤ SL(2, p) in PG(2, p), p = 7, 17, 23, and SL(2, 3) in PG(2, p), p = 5, 7, 11, 13 give no contradiction (there z is a homology, so these control the implementation, not the hypotheses of Lemma 16.1).
 
-**Corollary 16.2a.** By Corollary 11.3 of [`charparity.md`](charparity.md), a {2, 3}-subgroup of order > 36 is 2O or (Z₄ × Z₄) ⋊ Z₃; so **order 48 occurs only for (Z₄ × Z₄) ⋊ Z₃**, with the single shape of §6.
+**Corollary 16.2a.** By Corollary 11.3 of [`charparity.md`](charparity.md), a {2, 3}-subgroup of order > 36 is 2O or (Z₄ × Z₄) ⋊ Z₃; so **order 48 occurs only for (Z₄ × Z₄) ⋊ Z₃**, with the single shape of §6. (Theorem 48 of [`order48.md`](order48.md) has since removed (Z₄ × Z₄) ⋊ Z₃, so {2, 3}-subgroups have order ≤ 36.)
 
 ## 8. {2, 5}-groups of order 80 (Proposition 16.3)
 

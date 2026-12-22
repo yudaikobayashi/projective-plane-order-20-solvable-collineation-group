@@ -1,0 +1,11 @@
+rep 1720 n2 0 n3 0 n4 0 n5 0
+rep 1721 n2 6 n3 0 n4 0 n5 0
+rep 1722 n2 0 n3 0 n4 0 n5 0
+rep 1723 n2 2 n3 0 n4 0 n5 0
+rep 1724 n2 0 n3 0 n4 0 n5 0
+rep 1725 n2 2 n3 0 n4 0 n5 0
+rep 1726 n2 5 n3 0 n4 0 n5 0
+rep 1727 n2 5 n3 0 n4 0 n5 0
+rep 1728 n2 8 n3 0 n4 0 n5 0
+rep 1729 n2 3 n3 0 n4 0 n5 0
+done 6.5s

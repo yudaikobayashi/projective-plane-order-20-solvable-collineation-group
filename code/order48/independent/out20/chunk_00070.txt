@@ -1,0 +1,11 @@
+rep 700 n2 8 n3 0 n4 0 n5 0
+rep 701 n2 6 n3 0 n4 0 n5 0
+rep 702 n2 0 n3 0 n4 0 n5 0
+rep 703 n2 2 n3 0 n4 0 n5 0
+rep 704 n2 2 n3 0 n4 0 n5 0
+rep 705 n2 0 n3 0 n4 0 n5 0
+rep 706 n2 4 n3 0 n4 0 n5 0
+rep 707 n2 0 n3 0 n4 0 n5 0
+rep 708 n2 3 n3 0 n4 0 n5 0
+rep 709 n2 2 n3 0 n4 0 n5 0
+done 8.0s

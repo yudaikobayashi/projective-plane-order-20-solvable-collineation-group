@@ -1,0 +1,11 @@
+rep 1820 n2 4 n3 0 n4 0 n5 0
+rep 1821 n2 4 n3 0 n4 0 n5 0
+rep 1822 n2 2 n3 0 n4 0 n5 0
+rep 1823 n2 1 n3 0 n4 0 n5 0
+rep 1824 n2 5 n3 0 n4 0 n5 0
+rep 1825 n2 6 n3 0 n4 0 n5 0
+rep 1826 n2 2 n3 0 n4 0 n5 0
+rep 1827 n2 6 n3 0 n4 0 n5 0
+rep 1828 n2 5 n3 0 n4 0 n5 0
+rep 1829 n2 6 n3 0 n4 0 n5 0
+done 8.2s

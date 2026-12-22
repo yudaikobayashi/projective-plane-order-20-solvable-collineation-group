@@ -1,0 +1,11 @@
+rep 2600 n2 2 n3 0 n4 0 n5 0
+rep 2601 n2 4 n3 0 n4 0 n5 0
+rep 2602 n2 4 n3 0 n4 0 n5 0
+rep 2603 n2 2 n3 0 n4 0 n5 0
+rep 2604 n2 6 n3 0 n4 0 n5 0
+rep 2605 n2 6 n3 0 n4 0 n5 0
+rep 2606 n2 0 n3 0 n4 0 n5 0
+rep 2607 n2 0 n3 0 n4 0 n5 0
+rep 2608 n2 0 n3 0 n4 0 n5 0
+rep 2609 n2 2 n3 0 n4 0 n5 0
+done 7.0s

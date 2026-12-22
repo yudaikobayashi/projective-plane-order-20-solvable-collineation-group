@@ -1,0 +1,11 @@
+rep 2730 n2 4 n3 0 n4 0 n5 0
+rep 2731 n2 0 n3 0 n4 0 n5 0
+rep 2732 n2 2 n3 0 n4 0 n5 0
+rep 2733 n2 2 n3 0 n4 0 n5 0
+rep 2734 n2 0 n3 0 n4 0 n5 0
+rep 2735 n2 4 n3 0 n4 0 n5 0
+rep 2736 n2 11 n3 2 n4 0 n5 0
+rep 2737 n2 7 n3 2 n4 0 n5 0
+rep 2738 n2 0 n3 0 n4 0 n5 0
+rep 2739 n2 0 n3 0 n4 0 n5 0
+done 7.5s

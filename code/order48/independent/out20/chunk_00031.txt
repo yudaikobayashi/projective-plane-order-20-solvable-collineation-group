@@ -1,0 +1,11 @@
+rep 310 n2 4 n3 0 n4 0 n5 0
+rep 311 n2 4 n3 0 n4 0 n5 0
+rep 312 n2 6 n3 0 n4 0 n5 0
+rep 313 n2 2 n3 0 n4 0 n5 0
+rep 314 n2 3 n3 0 n4 0 n5 0
+rep 315 n2 0 n3 0 n4 0 n5 0
+rep 316 n2 2 n3 0 n4 0 n5 0
+rep 317 n2 0 n3 0 n4 0 n5 0
+rep 318 n2 2 n3 0 n4 0 n5 0
+rep 319 n2 2 n3 0 n4 0 n5 0
+done 8.1s

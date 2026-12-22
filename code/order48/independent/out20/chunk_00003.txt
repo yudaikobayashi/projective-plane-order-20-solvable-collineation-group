@@ -1,0 +1,11 @@
+rep 30 n2 0 n3 0 n4 0 n5 0
+rep 31 n2 4 n3 0 n4 0 n5 0
+rep 32 n2 2 n3 0 n4 0 n5 0
+rep 33 n2 6 n3 0 n4 0 n5 0
+rep 34 n2 8 n3 0 n4 0 n5 0
+rep 35 n2 2 n3 0 n4 0 n5 0
+rep 36 n2 2 n3 0 n4 0 n5 0
+rep 37 n2 2 n3 0 n4 0 n5 0
+rep 38 n2 8 n3 0 n4 0 n5 0
+rep 39 n2 5 n3 0 n4 0 n5 0
+done 8.7s

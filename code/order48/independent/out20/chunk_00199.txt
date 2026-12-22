@@ -1,0 +1,11 @@
+rep 1990 n2 6 n3 0 n4 0 n5 0
+rep 1991 n2 14 n3 0 n4 0 n5 0
+rep 1992 n2 0 n3 0 n4 0 n5 0
+rep 1993 n2 2 n3 0 n4 0 n5 0
+rep 1994 n2 4 n3 0 n4 0 n5 0
+rep 1995 n2 4 n3 0 n4 0 n5 0
+rep 1996 n2 2 n3 0 n4 0 n5 0
+rep 1997 n2 2 n3 0 n4 0 n5 0
+rep 1998 n2 0 n3 0 n4 0 n5 0
+rep 1999 n2 1 n3 0 n4 0 n5 0
+done 6.6s

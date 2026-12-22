@@ -1,0 +1,11 @@
+rep 710 n2 4 n3 0 n4 0 n5 0
+rep 711 n2 2 n3 0 n4 0 n5 0
+rep 712 n2 6 n3 0 n4 0 n5 0
+rep 713 n2 2 n3 0 n4 0 n5 0
+rep 714 n2 6 n3 0 n4 0 n5 0
+rep 715 n2 4 n3 0 n4 0 n5 0
+rep 716 n2 6 n3 0 n4 0 n5 0
+rep 717 n2 2 n3 0 n4 0 n5 0
+rep 718 n2 3 n3 0 n4 0 n5 0
+rep 719 n2 4 n3 0 n4 0 n5 0
+done 8.3s

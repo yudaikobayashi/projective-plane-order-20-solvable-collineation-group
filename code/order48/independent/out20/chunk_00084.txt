@@ -1,0 +1,11 @@
+rep 840 n2 4 n3 0 n4 0 n5 0
+rep 841 n2 5 n3 0 n4 0 n5 0
+rep 842 n2 6 n3 0 n4 0 n5 0
+rep 843 n2 4 n3 0 n4 0 n5 0
+rep 844 n2 4 n3 0 n4 0 n5 0
+rep 845 n2 6 n3 0 n4 0 n5 0
+rep 846 n2 3 n3 0 n4 0 n5 0
+rep 847 n2 2 n3 0 n4 0 n5 0
+rep 848 n2 2 n3 0 n4 0 n5 0
+rep 849 n2 6 n3 0 n4 0 n5 0
+done 8.5s

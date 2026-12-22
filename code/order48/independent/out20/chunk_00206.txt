@@ -1,0 +1,11 @@
+rep 2060 n2 2 n3 0 n4 0 n5 0
+rep 2061 n2 6 n3 0 n4 0 n5 0
+rep 2062 n2 4 n3 0 n4 0 n5 0
+rep 2063 n2 12 n3 0 n4 0 n5 0
+rep 2064 n2 4 n3 0 n4 0 n5 0
+rep 2065 n2 8 n3 0 n4 0 n5 0
+rep 2066 n2 6 n3 0 n4 0 n5 0
+rep 2067 n2 11 n3 0 n4 0 n5 0
+rep 2068 n2 3 n3 0 n4 0 n5 0
+rep 2069 n2 9 n3 0 n4 0 n5 0
+done 6.7s

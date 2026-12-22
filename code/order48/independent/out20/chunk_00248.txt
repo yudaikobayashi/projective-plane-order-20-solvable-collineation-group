@@ -1,0 +1,11 @@
+rep 2480 n2 6 n3 0 n4 0 n5 0
+rep 2481 n2 3 n3 0 n4 0 n5 0
+rep 2482 n2 2 n3 0 n4 0 n5 0
+rep 2483 n2 5 n3 0 n4 0 n5 0
+rep 2484 n2 3 n3 0 n4 0 n5 0
+rep 2485 n2 4 n3 0 n4 0 n5 0
+rep 2486 n2 0 n3 0 n4 0 n5 0
+rep 2487 n2 4 n3 0 n4 0 n5 0
+rep 2488 n2 2 n3 0 n4 0 n5 0
+rep 2489 n2 1 n3 0 n4 0 n5 0
+done 6.9s

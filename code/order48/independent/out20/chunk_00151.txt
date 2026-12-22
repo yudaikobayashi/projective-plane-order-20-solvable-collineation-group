@@ -1,0 +1,11 @@
+rep 1510 n2 3 n3 0 n4 0 n5 0
+rep 1511 n2 3 n3 0 n4 0 n5 0
+rep 1512 n2 6 n3 0 n4 0 n5 0
+rep 1513 n2 6 n3 0 n4 0 n5 0
+rep 1514 n2 5 n3 0 n4 0 n5 0
+rep 1515 n2 6 n3 0 n4 0 n5 0
+rep 1516 n2 3 n3 0 n4 0 n5 0
+rep 1517 n2 4 n3 0 n4 0 n5 0
+rep 1518 n2 5 n3 0 n4 0 n5 0
+rep 1519 n2 5 n3 0 n4 0 n5 0
+done 8.0s

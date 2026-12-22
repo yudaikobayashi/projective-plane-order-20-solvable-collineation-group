@@ -1,0 +1,11 @@
+rep 1950 n2 10 n3 0 n4 0 n5 0
+rep 1951 n2 12 n3 0 n4 0 n5 0
+rep 1952 n2 8 n3 0 n4 0 n5 0
+rep 1953 n2 2 n3 0 n4 0 n5 0
+rep 1954 n2 0 n3 0 n4 0 n5 0
+rep 1955 n2 0 n3 0 n4 0 n5 0
+rep 1956 n2 6 n3 0 n4 0 n5 0
+rep 1957 n2 2 n3 0 n4 0 n5 0
+rep 1958 n2 2 n3 0 n4 0 n5 0
+rep 1959 n2 0 n3 0 n4 0 n5 0
+done 7.1s

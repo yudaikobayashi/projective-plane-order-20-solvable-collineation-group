@@ -1,0 +1,11 @@
+rep 1030 n2 2 n3 0 n4 0 n5 0
+rep 1031 n2 5 n3 0 n4 0 n5 0
+rep 1032 n2 4 n3 0 n4 0 n5 0
+rep 1033 n2 2 n3 0 n4 0 n5 0
+rep 1034 n2 2 n3 0 n4 0 n5 0
+rep 1035 n2 2 n3 0 n4 0 n5 0
+rep 1036 n2 1 n3 0 n4 0 n5 0
+rep 1037 n2 2 n3 0 n4 0 n5 0
+rep 1038 n2 4 n3 0 n4 0 n5 0
+rep 1039 n2 5 n3 0 n4 0 n5 0
+done 8.0s

@@ -1,0 +1,11 @@
+rep 2080 n2 4 n3 0 n4 0 n5 0
+rep 2081 n2 4 n3 0 n4 0 n5 0
+rep 2082 n2 3 n3 0 n4 0 n5 0
+rep 2083 n2 3 n3 0 n4 0 n5 0
+rep 2084 n2 3 n3 0 n4 0 n5 0
+rep 2085 n2 3 n3 0 n4 0 n5 0
+rep 2086 n2 2 n3 0 n4 0 n5 0
+rep 2087 n2 3 n3 0 n4 0 n5 0
+rep 2088 n2 5 n3 0 n4 0 n5 0
+rep 2089 n2 2 n3 0 n4 0 n5 0
+done 8.6s

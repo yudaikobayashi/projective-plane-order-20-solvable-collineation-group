@@ -1,0 +1,11 @@
+rep 2000 n2 4 n3 0 n4 0 n5 0
+rep 2001 n2 6 n3 0 n4 0 n5 0
+rep 2002 n2 8 n3 0 n4 0 n5 0
+rep 2003 n2 0 n3 0 n4 0 n5 0
+rep 2004 n2 4 n3 0 n4 0 n5 0
+rep 2005 n2 6 n3 0 n4 0 n5 0
+rep 2006 n2 8 n3 0 n4 0 n5 0
+rep 2007 n2 4 n3 0 n4 0 n5 0
+rep 2008 n2 4 n3 0 n4 0 n5 0
+rep 2009 n2 4 n3 0 n4 0 n5 0
+done 6.5s

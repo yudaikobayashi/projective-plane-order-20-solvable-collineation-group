@@ -1,0 +1,11 @@
+rep 1410 n2 0 n3 0 n4 0 n5 0
+rep 1411 n2 1 n3 0 n4 0 n5 0
+rep 1412 n2 3 n3 0 n4 0 n5 0
+rep 1413 n2 2 n3 0 n4 0 n5 0
+rep 1414 n2 4 n3 0 n4 0 n5 0
+rep 1415 n2 1 n3 0 n4 0 n5 0
+rep 1416 n2 3 n3 0 n4 0 n5 0
+rep 1417 n2 4 n3 0 n4 0 n5 0
+rep 1418 n2 4 n3 0 n4 0 n5 0
+rep 1419 n2 4 n3 0 n4 0 n5 0
+done 7.8s

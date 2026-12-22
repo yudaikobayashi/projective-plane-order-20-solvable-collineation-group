@@ -1,0 +1,11 @@
+rep 690 n2 4 n3 0 n4 0 n5 0
+rep 691 n2 2 n3 0 n4 0 n5 0
+rep 692 n2 1 n3 0 n4 0 n5 0
+rep 693 n2 0 n3 0 n4 0 n5 0
+rep 694 n2 0 n3 0 n4 0 n5 0
+rep 695 n2 6 n3 0 n4 0 n5 0
+rep 696 n2 1 n3 0 n4 0 n5 0
+rep 697 n2 4 n3 0 n4 0 n5 0
+rep 698 n2 6 n3 0 n4 0 n5 0
+rep 699 n2 6 n3 0 n4 0 n5 0
+done 8.5s

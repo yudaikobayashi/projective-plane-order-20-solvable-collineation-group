@@ -1,0 +1,11 @@
+rep 1920 n2 1 n3 0 n4 0 n5 0
+rep 1921 n2 7 n3 0 n4 0 n5 0
+rep 1922 n2 4 n3 0 n4 0 n5 0
+rep 1923 n2 4 n3 0 n4 0 n5 0
+rep 1924 n2 0 n3 0 n4 0 n5 0
+rep 1925 n2 0 n3 0 n4 0 n5 0
+rep 1926 n2 0 n3 0 n4 0 n5 0
+rep 1927 n2 0 n3 0 n4 0 n5 0
+rep 1928 n2 7 n3 0 n4 0 n5 0
+rep 1929 n2 1 n3 0 n4 0 n5 0
+done 6.9s

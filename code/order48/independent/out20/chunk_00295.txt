@@ -1,0 +1,4 @@
+rep 2950 n2 0 n3 0 n4 0 n5 0
+rep 2951 n2 0 n3 0 n4 0 n5 0
+rep 2952 n2 1200 n3 96 n4 0 n5 0
+done 2.2s

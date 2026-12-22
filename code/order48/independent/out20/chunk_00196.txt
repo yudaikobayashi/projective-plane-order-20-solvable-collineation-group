@@ -1,0 +1,11 @@
+rep 1960 n2 1 n3 0 n4 0 n5 0
+rep 1961 n2 1 n3 0 n4 0 n5 0
+rep 1962 n2 4 n3 0 n4 0 n5 0
+rep 1963 n2 1 n3 0 n4 0 n5 0
+rep 1964 n2 1 n3 0 n4 0 n5 0
+rep 1965 n2 4 n3 0 n4 0 n5 0
+rep 1966 n2 4 n3 0 n4 0 n5 0
+rep 1967 n2 4 n3 0 n4 0 n5 0
+rep 1968 n2 6 n3 0 n4 0 n5 0
+rep 1969 n2 4 n3 0 n4 0 n5 0
+done 6.5s

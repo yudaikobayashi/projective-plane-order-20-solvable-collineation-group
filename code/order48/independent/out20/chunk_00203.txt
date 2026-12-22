@@ -1,0 +1,11 @@
+rep 2030 n2 5 n3 0 n4 0 n5 0
+rep 2031 n2 7 n3 0 n4 0 n5 0
+rep 2032 n2 3 n3 0 n4 0 n5 0
+rep 2033 n2 1 n3 0 n4 0 n5 0
+rep 2034 n2 6 n3 0 n4 0 n5 0
+rep 2035 n2 2 n3 0 n4 0 n5 0
+rep 2036 n2 2 n3 0 n4 0 n5 0
+rep 2037 n2 5 n3 0 n4 0 n5 0
+rep 2038 n2 2 n3 0 n4 0 n5 0
+rep 2039 n2 2 n3 0 n4 0 n5 0
+done 8.5s

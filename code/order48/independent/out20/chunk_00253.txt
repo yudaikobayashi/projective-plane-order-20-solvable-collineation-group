@@ -1,0 +1,11 @@
+rep 2530 n2 0 n3 0 n4 0 n5 0
+rep 2531 n2 6 n3 0 n4 0 n5 0
+rep 2532 n2 6 n3 0 n4 0 n5 0
+rep 2533 n2 7 n3 0 n4 0 n5 0
+rep 2534 n2 8 n3 0 n4 0 n5 0
+rep 2535 n2 1 n3 0 n4 0 n5 0
+rep 2536 n2 3 n3 0 n4 0 n5 0
+rep 2537 n2 4 n3 0 n4 0 n5 0
+rep 2538 n2 0 n3 0 n4 0 n5 0
+rep 2539 n2 2 n3 0 n4 0 n5 0
+done 6.3s

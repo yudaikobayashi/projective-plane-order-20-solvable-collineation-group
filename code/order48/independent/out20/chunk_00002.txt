@@ -1,0 +1,11 @@
+rep 20 n2 5 n3 0 n4 0 n5 0
+rep 21 n2 5 n3 0 n4 0 n5 0
+rep 22 n2 6 n3 0 n4 0 n5 0
+rep 23 n2 2 n3 0 n4 0 n5 0
+rep 24 n2 5 n3 0 n4 0 n5 0
+rep 25 n2 3 n3 0 n4 0 n5 0
+rep 26 n2 6 n3 0 n4 0 n5 0
+rep 27 n2 6 n3 0 n4 0 n5 0
+rep 28 n2 4 n3 0 n4 0 n5 0
+rep 29 n2 3 n3 0 n4 0 n5 0
+done 9.0s

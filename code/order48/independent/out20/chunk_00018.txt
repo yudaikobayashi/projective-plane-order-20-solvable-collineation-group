@@ -1,0 +1,11 @@
+rep 180 n2 3 n3 0 n4 0 n5 0
+rep 181 n2 8 n3 0 n4 0 n5 0
+rep 182 n2 2 n3 0 n4 0 n5 0
+rep 183 n2 4 n3 0 n4 0 n5 0
+rep 184 n2 2 n3 0 n4 0 n5 0
+rep 185 n2 3 n3 0 n4 0 n5 0
+rep 186 n2 7 n3 0 n4 0 n5 0
+rep 187 n2 6 n3 0 n4 0 n5 0
+rep 188 n2 6 n3 0 n4 0 n5 0
+rep 189 n2 12 n3 0 n4 0 n5 0
+done 8.6s

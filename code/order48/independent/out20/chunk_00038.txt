@@ -1,0 +1,11 @@
+rep 380 n2 8 n3 0 n4 0 n5 0
+rep 381 n2 8 n3 0 n4 0 n5 0
+rep 382 n2 0 n3 0 n4 0 n5 0
+rep 383 n2 8 n3 0 n4 0 n5 0
+rep 384 n2 12 n3 0 n4 0 n5 0
+rep 385 n2 0 n3 0 n4 0 n5 0
+rep 386 n2 2 n3 0 n4 0 n5 0
+rep 387 n2 2 n3 0 n4 0 n5 0
+rep 388 n2 12 n3 0 n4 0 n5 0
+rep 389 n2 144 n3 12 n4 0 n5 0
+done 7.0s

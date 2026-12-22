@@ -1,0 +1,11 @@
+rep 920 n2 2 n3 0 n4 0 n5 0
+rep 921 n2 2 n3 0 n4 0 n5 0
+rep 922 n2 0 n3 0 n4 0 n5 0
+rep 923 n2 8 n3 0 n4 0 n5 0
+rep 924 n2 2 n3 0 n4 0 n5 0
+rep 925 n2 2 n3 0 n4 0 n5 0
+rep 926 n2 4 n3 0 n4 0 n5 0
+rep 927 n2 4 n3 0 n4 0 n5 0
+rep 928 n2 2 n3 0 n4 0 n5 0
+rep 929 n2 3 n3 0 n4 0 n5 0
+done 8.7s

@@ -1,0 +1,21 @@
+A-configs 625, AB-keys 2426
+partitions(self<=4) 1033784, canonical 1639, raw rows (ordered columns) 5458492800, row-1 representatives 5836
+done 4150/4974 rows2=117 rows3=0 rows4=0 rows5=0 nodes=208394708
+done 4200/4974 rows2=261 rows3=0 rows4=0 rows5=0 nodes=404488999
+done 4250/4974 rows2=297 rows3=0 rows4=0 rows5=0 nodes=468085418
+done 4300/4974 rows2=362 rows3=0 rows4=0 rows5=0 nodes=597941571
+done 4350/4974 rows2=504 rows3=0 rows4=0 rows5=0 nodes=786916694
+done 4400/4974 rows2=795 rows3=0 rows4=0 rows5=0 nodes=1036916090
+done 4450/4974 rows2=941 rows3=0 rows4=0 rows5=0 nodes=1314592010
+done 4500/4974 rows2=1046 rows3=0 rows4=0 rows5=0 nodes=1558860971
+done 4550/4974 rows2=1174 rows3=0 rows4=0 rows5=0 nodes=1821505537
+done 4600/4974 rows2=1377 rows3=0 rows4=0 rows5=0 nodes=2095005960
+done 4650/4974 rows2=1537 rows3=0 rows4=0 rows5=0 nodes=2363399113
+done 4700/4974 rows2=1703 rows3=0 rows4=0 rows5=0 nodes=2603600113
+done 4750/4974 rows2=1863 rows3=0 rows4=0 rows5=0 nodes=2850367761
+done 4800/4974 rows2=2090 rows3=0 rows4=0 rows5=0 nodes=3086468238
+done 4850/4974 rows2=2339 rows3=0 rows4=0 rows5=0 nodes=3366143133
+done 4900/4974 rows2=2492 rows3=0 rows4=0 rows5=0 nodes=3646684732
+done 4950/4974 rows2=2616 rows3=0 rows4=0 rows5=0 nodes=3867133149
+done 4974/4974 rows2=2691 rows3=0 rows4=0 rows5=0 nodes=3991037430
+FINAL range 4113..4974 rows2=2691 rows3=0 rows4=0 rows5(solutions)=0

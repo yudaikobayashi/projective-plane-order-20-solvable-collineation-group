@@ -1,0 +1,11 @@
+rep 1970 n2 12 n3 0 n4 0 n5 0
+rep 1971 n2 4 n3 0 n4 0 n5 0
+rep 1972 n2 6 n3 0 n4 0 n5 0
+rep 1973 n2 12 n3 0 n4 0 n5 0
+rep 1974 n2 6 n3 0 n4 0 n5 0
+rep 1975 n2 4 n3 0 n4 0 n5 0
+rep 1976 n2 4 n3 0 n4 0 n5 0
+rep 1977 n2 4 n3 0 n4 0 n5 0
+rep 1978 n2 5 n3 0 n4 0 n5 0
+rep 1979 n2 2 n3 0 n4 0 n5 0
+done 6.3s

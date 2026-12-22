@@ -1,0 +1,11 @@
+rep 2310 n2 0 n3 0 n4 0 n5 0
+rep 2311 n2 4 n3 0 n4 0 n5 0
+rep 2312 n2 4 n3 0 n4 0 n5 0
+rep 2313 n2 2 n3 0 n4 0 n5 0
+rep 2314 n2 2 n3 0 n4 0 n5 0
+rep 2315 n2 2 n3 0 n4 0 n5 0
+rep 2316 n2 4 n3 0 n4 0 n5 0
+rep 2317 n2 2 n3 0 n4 0 n5 0
+rep 2318 n2 2 n3 0 n4 0 n5 0
+rep 2319 n2 4 n3 0 n4 0 n5 0
+done 7.0s
