@@ -1,0 +1,8 @@
+group N=20 z=6 n=20 lam=5 orders: 1^1 2^1 4^10 5^4 10^4
+|Aut fixing z|=40
+induced K-auts 20
+K row pairs (A,B): 0
+K quads: 0
+K quad orbits: 0
+already done 0 of 0
+finished; solutions found in this run: 0

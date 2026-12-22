@@ -1,0 +1,5 @@
+rep 0 orbsz 32 lifts 8 8 8 8 R0 2 blocks12 8 blocks34 0 r3vs1 4 r4vs1 4 r3vs12 4 r4vs12 4 sol 4
+  sol 0 3 1 2 3 0 2 1 1 8 0 6 2 4 9 0
+  sol 0 3 1 2 3 0 8 4 1 2 0 9 2 1 6 0
+  sol 0 9 1 2 9 0 2 1 1 8 0 12 2 4 3 0
+  sol 0 9 1 2 9 0 8 4 1 2 0 3 2 1 12 0

@@ -120,7 +120,7 @@ Let |H| = 100, S = Ω ≅ Z₂² (all (c, l)-elations), and U ≤ P of order 5 c
 
 ## 8. What remains for order 100
 
-The groups of order 100 not yet excluded (from Theorem 4 of [`solvable.md`](solvable.md), Theorem C, Corollary A3 and Proposition 100a): with S ≅ Z₂², **Z₁₀ × Z₁₀** without an elation subgroup (since removed: Theorem Z10 of [`z10.md`](z10.md)); with S ≅ Z₄, **Z₁₀₀, Dic₂₅, Z₅ × Z₂₀, Z₅ × Dic₅, Z₅ × F₂₀, Z₅² ⋊ Z₄** (s acting as −I, or as diag(−1, 2)). For Z₅ × Z₂₀ and Z₅² ⋊ Z₄ with s ↦ −I the type of P is (4, 0, 0, 0, 0, 0) or (2, 2, 0, 0, 0, 0) (§4). An extension of the method of §7 to S ≅ Z₄ with an elation subgroup (Z₁₀₀, Dic₂₅, Z₅ × F₂₀, Z₅² ⋊ Z₄ with diag(−1, 2), and some cases of the others) is in progress and not included here. **The bound |Aut Π| ≤ 100 is unchanged**; the {2, 5}-groups of order 80 are gone, as are Z₈, Q₈, SL(2, 3), Z₁₆, Q₁₆, D₅₀ and the faithful Z₂₅ ⋊ Z₄.
+The groups of order 100 not yet excluded (from Theorem 4 of [`solvable.md`](solvable.md), Theorem C, Corollary A3 and Proposition 100a): with S ≅ Z₂², **Z₁₀ × Z₁₀** without an elation subgroup (since removed: Theorem Z10 of [`z10.md`](z10.md)); with S ≅ Z₄, **Z₁₀₀, Dic₂₅, Z₅ × Z₂₀, Z₅ × Dic₅, Z₅ × F₂₀, Z₅² ⋊ Z₄** (s acting as −I, or as diag(−1, 2)). For Z₅ × Z₂₀ and Z₅² ⋊ Z₄ with s ↦ −I the type of P is (4, 0, 0, 0, 0, 0) or (2, 2, 0, 0, 0, 0) (§4). An extension of the method of §7 to S ≅ Z₄ with an elation subgroup (Z₁₀₀, Dic₂₅, Z₅ × F₂₀, Z₅² ⋊ Z₄ with diag(−1, 2), and some cases of the others) is Proposition 100b of [`order100.md`](order100.md). **The bound |Aut Π| ≤ 100 is unchanged**; the {2, 5}-groups of order 80 are gone, as are Z₈, Q₈, SL(2, 3), Z₁₆, Q₁₆, D₅₀ and the faithful Z₂₅ ⋊ Z₄.
 
 ## 9. Computations
 

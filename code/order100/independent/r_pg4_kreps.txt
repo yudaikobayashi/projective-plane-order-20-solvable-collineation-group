@@ -1,0 +1,2 @@
+# pairs 8 quads 32 orbits 1
+0 32 0 1 1 0

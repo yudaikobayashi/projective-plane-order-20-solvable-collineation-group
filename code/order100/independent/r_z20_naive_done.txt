@@ -1,0 +1,2 @@
+rep 0 row0 mitm 1536 naive 1536 SAME row1 mitm 1536 naive 1536 SAME row2 mitm 1536 naive 1536 SAME row3 mitm 1536 naive 1536 SAME
+rep 1 row0 mitm 1536 naive 1536 SAME row1 mitm 1536 naive 1536 SAME row2 mitm 1536 naive 1536 SAME row3 mitm 1536 naive 1536 SAME

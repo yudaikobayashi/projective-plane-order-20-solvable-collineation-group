@@ -1,0 +1,2 @@
+rep 0 orbsz 64000 lifts 1536 1536 1536 1536 R0 192 blocks12 18 blocks34 0 r3vs1 0 r4vs1 0 r3vs12 0 r4vs12 0 sol 0
+rep 1 orbsz 64000 lifts 1536 1536 1536 1536 R0 192 blocks12 18 blocks34 0 r3vs1 0 r4vs1 0 r3vs12 0 r4vs12 0 sol 0

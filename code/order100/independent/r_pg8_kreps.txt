@@ -1,0 +1,2 @@
+# pairs 64 quads 512 orbits 1
+0 512 14 1 1 1

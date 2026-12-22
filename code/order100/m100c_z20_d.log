@@ -1,0 +1,28 @@
+Z20 cell classes 52 |Aut| 8 F rows up to symmetry 172
+146 (16, 44, 68, 90) signings G 12 rows F' 2080 with a compatible G 80 with G' too 80 full (F,G,F',G') 0 t 191
+147 (16, 44, 70, 82) signings G 4 rows F' 2440 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 193
+148 (16, 44, 70, 90) signings G 22 rows F' 2020 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 266
+149 (16, 46, 82, 100) signings G 16 rows F' 2500 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 312
+150 (16, 46, 82, 108) signings G 16 rows F' 2360 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 383
+151 (16, 50, 68, 82) signings G 4 rows F' 2520 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 408
+152 (16, 50, 70, 82) signings G 40 rows F' 2260 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 429
+153 (16, 72, 72, 82) signings G 16 rows F' 3440 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 443
+154 (16, 72, 72, 90) signings G 24 rows F' 3520 with a compatible G 200 with G' too 200 full (F,G,F',G') 0 t 770
+155 (20, 20, 20, 76) signings G 48 rows F' 8280 with a compatible G 480 with G' too 480 full (F,G,F',G') 0 t 1463
+156 (20, 20, 26, 76) signings G 16 rows F' 3280 with a compatible G 80 with G' too 80 full (F,G,F',G') 0 t 1571
+157 (20, 20, 34, 100) signings G 8 rows F' 2400 with a compatible G 80 with G' too 80 full (F,G,F',G') 0 t 1744
+158 (20, 20, 34, 108) no signing
+159 (20, 20, 44, 68) no signing
+160 (20, 20, 44, 70) signings G 24 rows F' 2880 with a compatible G 80 with G' too 80 full (F,G,F',G') 0 t 1961
+161 (20, 20, 72, 72) signings G 160 rows F' 13620 with a compatible G 1780 with G' too 1780 full (F,G,F',G') 0 t 6465
+162 (20, 26, 34, 100) signings G 20 rows F' 2180 with a compatible G 200 with G' too 120 full (F,G,F',G') 0 t 6792
+163 (20, 26, 34, 108) signings G 8 rows F' 2540 with a compatible G 80 with G' too 80 full (F,G,F',G') 0 t 7036
+164 (20, 26, 72, 72) signings G 32 rows F' 3200 with a compatible G 320 with G' too 320 full (F,G,F',G') 0 t 7397
+165 (20, 34, 44, 72) signings G 60 rows F' 2800 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 7509
+166 (20, 34, 50, 72) signings G 40 rows F' 2160 with a compatible G 0 with G' too 0 full (F,G,F',G') 0 t 7574
+167 (20, 44, 46, 72) signings G 32 rows F' 2760 with a compatible G 160 with G' too 0 full (F,G,F',G') 0 t 7722
+168 (34, 34, 44, 44) signings G 800 rows F' 44500 with a compatible G 2900 with G' too 2180 full (F,G,F',G') 0 t 29799
+169 (34, 34, 44, 50) signings G 48 rows F' 2960 with a compatible G 480 with G' too 320 full (F,G,F',G') 0 t 30389
+170 (34, 34, 50, 50) signings G 96 rows F' 13780 with a compatible G 980 with G' too 980 full (F,G,F',G') 0 t 32062
+171 (34, 44, 46, 50) signings G 112 rows F' 4400 with a compatible G 660 with G' too 660 full (F,G,F',G') 0 t 33328
+DONE Z20 range 146 172 totals: F' 134880 G-compatible 8560 G' exists 7440 solutions 0

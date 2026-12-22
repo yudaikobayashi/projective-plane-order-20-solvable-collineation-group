@@ -1,0 +1,5 @@
+Z20 cell classes 52 |Aut| 8 F rows up to symmetry 172
+162 (20, 26, 34, 100) signings G 20 rows F' 2180 with a compatible G 200 with G' too 120 full (F,G,F',G') 0 t 264
+163 (20, 26, 34, 108) signings G 8 rows F' 2540 with a compatible G 80 with G' too 80 full (F,G,F',G') 0 t 381
+164 (20, 26, 72, 72) signings G 32 rows F' 3200 with a compatible G 320 with G' too 320 full (F,G,F',G') 0 t 830
+DONE Z20 range 162 165 totals: F' 7920 G-compatible 600 G' exists 520 solutions 0
