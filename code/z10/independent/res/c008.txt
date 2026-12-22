@@ -1,0 +1,6 @@
+class 8 orbit 1200000 A 0108841 0120501 0209101 0282081
+candidates k0..k5: 625 50 25 0 775 0 total 1475
+compatible pairs 0 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 0  ordered 0  rowcheck_bad 0
+column-condition survivors 0
+DONE

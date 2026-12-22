@@ -1,0 +1,6 @@
+class 17 orbit 150000 A 0108881 0108881 040c101 040c101
+candidates k0..k5: 0 100 100 0 100 100 total 400
+compatible pairs 0 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 0  ordered 0  rowcheck_bad 0
+column-condition survivors 0
+DONE

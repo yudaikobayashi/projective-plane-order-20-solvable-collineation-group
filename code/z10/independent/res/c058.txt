@@ -1,0 +1,6 @@
+class 58 orbit 7500 A 0112041 0112041 0181201 0181201
+candidates k0..k5: 4950 6400 6400 6400 6400 6400 total 36950
+compatible pairs 0 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 0  ordered 0  rowcheck_bad 0
+column-condition survivors 0
+DONE

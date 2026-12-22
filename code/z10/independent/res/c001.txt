@@ -1,0 +1,6 @@
+class 1 orbit 600000 A 0108441 0122081 0244081 0414101
+candidates k0..k5: 50 50 125 50 50 125 total 450
+compatible pairs 0 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 0  ordered 0  rowcheck_bad 0
+column-condition survivors 0
+DONE

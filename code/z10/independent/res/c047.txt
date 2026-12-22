@@ -1,0 +1,6 @@
+class 47 orbit 1200000 A 0108881 0122041 0181201 0409041
+candidates k0..k5: 0 75 50 50 25 150 total 350
+compatible pairs 0 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 0  ordered 0  rowcheck_bad 0
+column-condition survivors 0
+DONE

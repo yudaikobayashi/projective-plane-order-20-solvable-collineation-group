@@ -1,0 +1,64 @@
+=== CLASS 52 : 490 205 205 205
+candidates: 0
+compatible candidate pairs: 0
+MAXROWS 1
+=2 : 0 compatible rows
+  k=3 : 0 compatible rows
+  k=4 : 0 compatible rows
+  k=5 : 0 compatible rows
+=== CLASS 53 : 570 205 205 205
+candidates: 0
+compatible candidate pairs: 0
+MAXROWS 1
+=2 : 0 compatible rows
+  k=3 : 0 compatible rows
+  k=4 : 0 compatible rows
+  k=5 : 0 compatible rows
+=== CLASS 54 : 285 285 205 205
+candidates: 21225
+compatible candidate pairs: 0
+MAXROWS 2
+ k=2 : 4000 compatible rows
+  k=3 : 4000 compatible rows
+  k=4 : 4000 compatible rows
+  k=5 : 4000 compatible rows
+=== CLASS 55 : 490 285 205 205
+candidates: 16250
+compatible candidate pairs: 0
+MAXROWS 2
+ k=2 : 3000 compatible rows
+  k=3 : 3000 compatible rows
+  k=4 : 3000 compatible rows
+  k=5 : 3000 compatible rows
+=== CLASS 56 : 570 285 205 205
+candidates: 7475
+compatible candidate pairs: 0
+MAXROWS 2
+  k=2 : 1000 compatible rows
+  k=3 : 1000 compatible rows
+  k=4 : 1000 compatible rows
+  k=5 : 1000 compatible rows
+=== CLASS 57 : 570 490 205 205
+candidates: 8500
+compatible candidate pairs: 0
+MAXROWS 2
+  k=2 : 1200 compatible rows
+  k=3 : 1200 compatible rows
+  k=4 : 1200 compatible rows
+  k=5 : 1200 compatible rows
+=== CLASS 58 : 570 570 205 205
+candidates: 36950
+compatible candidate pairs: 0
+MAXROWS 2
+ k=2 : 6400 compatible rows
+  k=3 : 6400 compatible rows
+  k=4 : 6400 compatible rows
+  k=5 : 6400 compatible rows
+=== CLASS 59 : 570 490 285 205
+candidates: 19250
+compatible candidate pairs: 56250
+FOUR ROWS: k=(0,0,0,3) rows 2171 851 7 2885 | 788 1835 273 1131 | 1642 2423 41 822
+MAXROWS 4
+
+  k=5 : 2800 compatible rows
+PART DONE

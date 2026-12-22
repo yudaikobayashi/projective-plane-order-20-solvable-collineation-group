@@ -1,0 +1,9 @@
+class 59 orbit 15000 A 0112041 0120881 0144101 0181201
+candidates k0..k5: 5250 2800 2800 2800 2800 2800 total 19250
+compatible pairs 56250 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 625000  ordered 3750000  rowcheck_bad 0
+column-failure histogram (#failed of 16): 16:625000
+row-subgroup types: 0001:125000 0002:125000 0003:125000 0004:125000 0005:125000
+control: transposes passing column check 625000 of 625000
+column-condition survivors 0
+DONE

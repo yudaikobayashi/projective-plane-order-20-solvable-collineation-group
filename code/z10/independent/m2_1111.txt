@@ -1,0 +1,7 @@
+# type 1111 rows1 4 (resumed with 0 done)
+R 0 L 0 0 0 pairs23 0 arrays 0 survivors 0
+R 1 L 0 0 0 pairs23 0 arrays 0 survivors 0
+R 2 L 0 0 0 pairs23 0 arrays 0 survivors 0
+R 3 L 0 0 0 pairs23 0 arrays 0 survivors 0
+this run: rows1 processed, total L 0, row-valid arrays 0, column survivors 0
+DONE

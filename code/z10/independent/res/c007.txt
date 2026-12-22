@@ -1,0 +1,6 @@
+class 7 orbit 600000 A 0108841 0120481 0224101 0282081
+candidates k0..k5: 1250 0 1475 1450 1450 1475 total 7100
+compatible pairs 0 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 0  ordered 0  rowcheck_bad 0
+column-condition survivors 0
+DONE

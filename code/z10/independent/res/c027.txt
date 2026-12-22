@@ -1,0 +1,9 @@
+class 27 orbit 150000 A 0108881 010a201 040c101 0410501
+candidates k0..k5: 300 200 200 600 200 200 total 1700
+compatible pairs 13750 (direct mismatches 0)
+4-row arrays (unordered rows 2-4) 125000  ordered 750000  rowcheck_bad 0
+column-failure histogram (#failed of 16): 16:125000
+row-subgroup types: 0003:125000
+control: transposes passing column check 125000 of 125000
+column-condition survivors 0
+DONE

@@ -1,0 +1,57 @@
+=== CLASS 38 : 1305 330 205 35
+candidates: 200
+compatible candidate pairs: 0
+MAXROWS 2
+2 : 25 compatible rows
+  k=3 : 50 compatible rows
+  k=4 : 0 compatible rows
+  k=5 : 75 compatible rows
+=== CLASS 39 : 1490 380 205 35
+candidates: 325
+compatible candidate pairs: 0
+MAXROWS 2
+=2 : 0 compatible rows
+  k=3 : 50 compatible rows
+  k=4 : 125 compatible rows
+  k=5 : 25 compatible rows
+=== CLASS 40 : 1390 490 205 35
+candidates: 125
+compatible candidate pairs: 0
+MAXROWS 2
+2 : 25 compatible rows
+  k=3 : 50 compatible rows
+  k=4 : 25 compatible rows
+  k=5 : 0 compatible rows
+=== CLASS 41 : 1365 570 205 35
+candidates: 175
+compatible candidate pairs: 0
+MAXROWS 2
+=2 : 25 compatible rows
+  k=3 : 0 compatible rows
+  k=4 : 25 compatible rows
+  k=5 : 50 compatible rows
+=== CLASS 42 : 1390 570 205 35
+candidates: 50
+compatible candidate pairs: 0
+MAXROWS 2
+=2 : 0 compatible rows
+  k=3 : 0 compatible rows
+  k=4 : 0 compatible rows
+  k=5 : 25 compatible rows
+=== CLASS 43 : 1365 515 210 35
+candidates: 425
+compatible candidate pairs: 0
+MAXROWS 2
+=2 : 0 compatible rows
+  k=3 : 75 compatible rows
+  k=4 : 175 compatible rows
+  k=5 : 75 compatible rows
+=== CLASS 44 : 1365 285 285 35
+candidates: 250
+compatible candidate pairs: 0
+MAXROWS 2
+2 : 100 compatible rows
+  k=3 : 0 compatible rows
+  k=4 : 100 compatible rows
+  k=5 : 0 compatible rows
+PART DONE

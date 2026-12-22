@@ -1,0 +1,39 @@
+=== CLASS 26 : 1305 1210 70 35
+candidates: 250
+compatible candidate pairs: 0
+MAXROWS 2
+ : 50 compatible rows
+  k=3 : 75 compatible rows
+  k=4 : 50 compatible rows
+  k=5 : 75 compatible rows
+=== CLASS 27 : 1390 1365 95 35
+candidates: 1700
+compatible candidate pairs: 13750
+FOUR ROWS: k=(0,0,0,3) rows 1699 2206 41 2850 | 19 2032 273 1059 | 2554 1806 41 2743
+MAXROWS 4
+ : 200 compatible rows
+=== CLASS 28 : 1365 330 135 35
+candidates: 450
+compatible candidate pairs: 0
+MAXROWS 2
+=2 : 75 compatible rows
+  k=3 : 100 compatible rows
+  k=4 : 75 compatible rows
+  k=5 : 100 compatible rows
+=== CLASS 29 : 1390 330 135 35
+candidates: 325
+compatible candidate pairs: 0
+MAXROWS 2
+2 : 100 compatible rows
+  k=3 : 100 compatible rows
+  k=4 : 0 compatible rows
+  k=5 : 100 compatible rows
+=== CLASS 30 : 1390 565 135 35
+candidates: 575
+compatible candidate pairs: 0
+MAXROWS 2
+=2 : 25 compatible rows
+  k=3 : 75 compatible rows
+  k=4 : 175 compatible rows
+  k=5 : 200 compatible rows
+PART DONE
