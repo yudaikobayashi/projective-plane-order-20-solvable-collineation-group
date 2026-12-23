@@ -32,8 +32,8 @@ Written from the statement and a summary of the method, without reading the file
 | `a_m9.txt` | Stage A (272 classes) |
 | `b_m9.txt`, `b_m9.txt.log`, `stageb_m9.out` | Stage B: 96 classes under permutations, sign and transposition |
 | `b_m9_v2.txt.perm`, `b_m9_v2.txt.log` | the 320 classes under permutations only |
-| `c_done/Z6_*.done` | K̄ = Z₆ on the 96 classes: `sols=0 complete=true` on every line |
-| `c_done/S3_a.done`, `c_done/S3_b.done`, `c_done/S3_perm320*.done` | K̄ = S₃ on the 96 classes and on all 320 classes: 0 |
+| `c_done/z6_*.done` | K̄ = Z₆ on the 96 classes: `sols=0 complete=true` on every line |
+| `c_done/s3_a.done`, `c_done/s3_b.done`, `c_done/s3_perm320*.done` | K̄ = S₃ on the 96 classes and on all 320 classes: 0 |
 | `a_m3.txt`, `b_m3.txt` | the same stages for the PG(2, 8) control (|M| = 3) |
 | `run_c2.sh` | the Z₆ run in four ranges |
 | `stagec_cpsat.py` | a CP-SAT model of Stage C (agrees for n = 8; does not finish for n = 20) |
