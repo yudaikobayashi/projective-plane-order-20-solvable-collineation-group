@@ -14,7 +14,7 @@ C++: `g++ -O2 -std=c++17`. Python 3 (pysat for the SAT model). Rust: `rustc -O`.
 | `run_f42.py`, `f42_tasks.log` | the 229 tasks of `f42` (Idle priority, resumable); every line `sols 0` |
 | `run_g.py`, `ord1_tasks.log` | the same with `f42g`, ORD=1 |
 | `enum2.txt.gz` | the 27,272 states after two ψ-orbits (input of `geo`) |
-| `geo.cpp`, `run_geo.ps1` | geometric check on bitsets of the 399 points (`geo file from to`, one line per state) |
+| `geo.cpp`, `run_geo.ps1`, `geo_0.log`, `geo_1.log` | geometric check on bitsets of the 399 points (`geo file from to`, one line per state): 27,272 lines, `sols 0` in every line |
 | `pgctl.py`, `pg8.txt`, `pg32.txt` | the arrays of PG(2, 8) with Z₉ ⋊ Z₆ and PG(2, 32) with Z₁₁ ⋊ Z₁₀ (controls) |
 | `orbsize.py` | sums of orbit sizes for the check of the value symmetry |
 
