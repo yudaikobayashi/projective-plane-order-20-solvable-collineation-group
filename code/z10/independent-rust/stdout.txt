@@ -1,0 +1,10 @@
+V0 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V1 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V2 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V3 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V4 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V5 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+orbits: 59  (sum of orbit sizes in normalized rows 36310000)
+their reps: 59  matched to my orbits with orbit-size mismatches/missing: 0
+classes to do: 59
+all done

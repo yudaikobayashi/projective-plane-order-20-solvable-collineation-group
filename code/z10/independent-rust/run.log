@@ -1,0 +1,69 @@
+V0 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V1 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V2 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V3 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V4 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+V5 : valid ordered class tuples 58096  -> normalized rows (each cell contains 0) 36310000
+orbits: 59  (sum of orbit sizes in normalized rows 36310000)
+their reps: 59  matched to my orbits with orbit-size mismatches/missing: 0
+classes to do: 59
+class 2 done: cands 650 pairs 0 tri 0
+class 3 done: cands 500 pairs 0 tri 0
+class 1 done: cands 450 pairs 0 tri 0
+class 4 done: cands 350 pairs 0 tri 0
+class 5 done: cands 150 pairs 0 tri 0
+class 6 done: cands 425 pairs 0 tri 0
+class 8 done: cands 1475 pairs 0 tri 0
+class 7 done: cands 7100 pairs 0 tri 0
+class 11 done: cands 350 pairs 0 tri 0
+class 12 done: cands 200 pairs 0 tri 0
+class 10 done: cands 0 pairs 0 tri 0
+class 9 done: cands 150 pairs 0 tri 0
+class 13 done: cands 350 pairs 0 tri 0
+class 14 done: cands 125 pairs 0 tri 0
+class 16 done: cands 50 pairs 0 tri 0
+class 15 done: cands 100 pairs 0 tri 0
+class 18 done: cands 1150 pairs 0 tri 0
+class 17 done: cands 400 pairs 0 tri 0
+class 20 done: cands 275 pairs 0 tri 0
+class 19 done: cands 450 pairs 0 tri 0
+class 21 done: cands 125 pairs 0 tri 0
+class 22 done: cands 225 pairs 0 tri 0
+class 23 done: cands 50 pairs 0 tri 0
+class 25 done: cands 475 pairs 0 tri 0
+class 24 done: cands 450 pairs 0 tri 0
+class 26 done: cands 250 pairs 0 tri 0
+class 27 done: cands 1700 pairs 13750 tri 8
+class 29 done: cands 325 pairs 0 tri 0
+class 28 done: cands 450 pairs 0 tri 0
+class 30 done: cands 575 pairs 0 tri 0
+class 31 done: cands 600 pairs 0 tri 0
+class 32 done: cands 450 pairs 0 tri 0
+class 33 done: cands 200 pairs 0 tri 0
+class 34 done: cands 0 pairs 0 tri 0
+class 35 done: cands 100 pairs 0 tri 0
+class 36 done: cands 175 pairs 0 tri 0
+class 37 done: cands 350 pairs 0 tri 0
+class 38 done: cands 200 pairs 0 tri 0
+class 39 done: cands 325 pairs 0 tri 0
+class 40 done: cands 125 pairs 0 tri 0
+class 41 done: cands 175 pairs 0 tri 0
+class 42 done: cands 50 pairs 0 tri 0
+class 45 done: cands 225 pairs 0 tri 0
+class 46 done: cands 400 pairs 0 tri 0
+class 43 done: cands 425 pairs 0 tri 0
+class 44 done: cands 250 pairs 0 tri 0
+class 48 done: cands 500 pairs 0 tri 0
+class 47 done: cands 350 pairs 0 tri 0
+class 49 done: cands 400 pairs 0 tri 0
+class 50 done: cands 30000 pairs 450000 tri 240
+class 53 done: cands 0 pairs 0 tri 0
+class 52 done: cands 0 pairs 0 tri 0
+class 51 done: cands 0 pairs 0 tri 0
+class 54 done: cands 21225 pairs 0 tri 0
+class 55 done: cands 16250 pairs 0 tri 0
+class 57 done: cands 8500 pairs 0 tri 0
+class 56 done: cands 7475 pairs 0 tri 0
+class 58 done: cands 36950 pairs 0 tri 0
+class 59 done: cands 19250 pairs 56250 tri 40
+all done
