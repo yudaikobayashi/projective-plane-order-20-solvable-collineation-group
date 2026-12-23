@@ -1,0 +1,5 @@
+[runs/b2b_z10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 4577250  labeled rows: 64301400000  set partitions per r with self<=lam: 69380
+|Aut K| = 4
+row representatives (canonical forms): 5761  self-vector classes 603  [131.8s]
+FINAL reps 2880..5761 (this run, skipping done) same 775043 cross 134800 solutions 0 partial_by_rows [2881, 22, 0, 0, 0, 0, 0, 0, 0, 0] [3776.0s]

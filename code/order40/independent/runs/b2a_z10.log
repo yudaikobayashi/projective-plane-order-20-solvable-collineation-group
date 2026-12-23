@@ -1,0 +1,12 @@
+[runs/b2a_z10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 4577250  labeled rows: 64301400000  set partitions per r with self<=lam: 69380
+|Aut K| = 4
+row representatives (canonical forms): 5761  [78.1s]
+[runs/b2a_z10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 4577250  labeled rows: 64301400000  set partitions per r with self<=lam: 69380
+|Aut K| = 4
+row representatives (canonical forms): 5761  self-vector classes 603  [187.2s]
+[runs/b2a_z10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 4577250  labeled rows: 64301400000  set partitions per r with self<=lam: 69380
+|Aut K| = 4
+row representatives (canonical forms): 5761  self-vector classes 603  [138.3s]

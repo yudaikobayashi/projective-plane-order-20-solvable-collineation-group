@@ -1,0 +1,14 @@
+0 (2,2): 00 form (1, 30, 1, 30, 3, 7, 5, 11) rows-1 (Z10-level) 221 rows 1 over H 2560
+0 (2,1,1): 01 form (1, 30, 1, 30, 3, 7, 5, 11) rows-1 (Z10-level) 221 rows 1 over H 2464
+1 (2,2): 00 form (1, 30, 1, 30, 3, 11, 3, 11) rows-1 (Z10-level) 212 rows 1 over H 4608
+1 (2,1,1): 01 form (1, 30, 1, 30, 3, 11, 3, 11) rows-1 (Z10-level) 212 rows 1 over H 4352
+2 (2,2): 00 form (1, 30, 1, 30, 3, 11, 5, 7) rows-1 (Z10-level) 221 rows 1 over H 5248
+2 (2,1,1): 01 form (1, 30, 1, 30, 3, 11, 5, 7) rows-1 (Z10-level) 221 rows 1 over H 3680
+3 (2,2): 00 form (1, 30, 1, 30, 5, 7, 5, 7) rows-1 (Z10-level) 212 rows 1 over H 4608
+3 (2,1,1): 01 form (1, 30, 1, 30, 5, 7, 5, 7) rows-1 (Z10-level) 212 rows 1 over H 4352
+4 (2,2): 00 form (1, 30, 3, 28, 1, 15, 5, 11) rows-1 (Z10-level) 221 rows 1 over H 2624
+4 (2,1,1): 01 form (1, 30, 3, 28, 1, 15, 5, 11) rows-1 (Z10-level) 221 rows 1 over H 2480
+5 (2,2): 00 form (1, 30, 5, 26, 1, 15, 3, 7) rows-1 (Z10-level) 221 rows 1 over H 2624
+5 (2,1,1): 01 form (1, 30, 5, 26, 1, 15, 3, 7) rows-1 (Z10-level) 221 rows 1 over H 2480
+6 (2,2): 00 form (3, 28, 5, 26, 1, 15, 1, 15) rows-1 (Z10-level) 221 rows 1 over H 768
+6 (2,1,1): 01 form (3, 28, 5, 26, 1, 15, 1, 15) rows-1 (Z10-level) 221 rows 1 over H 3104

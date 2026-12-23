@@ -1,0 +1,3 @@
+m 8 f-layers (orderly, stabilizer chain): 12 [0.0s]
+column conditions violated: 0
+  f-layer 0 done, solutions so far 3528, stage-2 nodes by rows [0, 128, 41472, 149720, 24604, 9904, 5562, 4294] [56.2s]

@@ -1,0 +1,13 @@
+ a=1 d=2 b0=1 orbit 0: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=1 d=2 b0=1 orbit 1: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=1 d=2 b0=1 orbit 2: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=1 d=2 b0=1 orbit 3: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=1 d=2 b0=3 orbit 0: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=1 d=2 b0=3 orbit 1: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=1 d=2 b0=3 orbit 2: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=1 d=2 b0=3 orbit 3: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=3 d=5 b0=1 orbit 0: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=3 d=5 b0=1 orbit 1: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=3 d=5 b0=1 orbit 2: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ a=3 d=5 b0=1 orbit 3: rows 3 found by row3.exe: 384; all 6 real rows 3 among them: True
+ALL OK: True

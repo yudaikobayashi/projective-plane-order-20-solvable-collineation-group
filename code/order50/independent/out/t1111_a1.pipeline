@@ -1,0 +1,5 @@
+ROW1 cfg\t1111_a1.cfg rows1(up to column translation) = 214016 (26.6s)
+ROW1SYM out\t1111_a1.rows1 syms=128 rows=214016 reps=1672 sum_orbit_sizes=214016 canon_not_in_list=0 sampled_full=215 (42.3s)
+ROW2 out\t1111_a1.reps rows 0..1672 new_done=1672 new_pairs=10 verify_fail=0 (159.4s)
+ROW3 out\t1111_a1.pairs new_done=10 new_sols=0 verify_fail=0 (176.0s)
+pipeline t1111_a1 finished

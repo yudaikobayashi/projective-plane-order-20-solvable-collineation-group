@@ -1,0 +1,12 @@
+block 0: col1 8 , blocks 28 , nodes 171 , 0.0s , sizes(|A|,|B|) [((0, 2), 8), ((1, 1), 12), ((2, 0), 8)]
+block 1: (same subgroup) 28 blocks
+block 2: (same subgroup) 28 blocks
+block 3: (same subgroup) 28 blocks
+right half: 472 combos (0.0s)
+left half: 472 combos (0.0s)
+row1 half-blocks: 5
+row1 half-blocks: 5
+row1 half-blocks: 5
+row1 half-blocks: 5
+right half: 17 combos (0.0s)
+left half: 17 combos (0.0s)

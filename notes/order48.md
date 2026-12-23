@@ -4,7 +4,7 @@
 
 **Corollary.** By Corollary 16.2a of [`charparity2.md`](charparity2.md), a {2, 3}-subgroup of Aut Π has order ≤ 36. (Later: there is no group of order 36 either, Theorem 36 of [`order36.md`](order36.md), so the order is ≤ 27.)
 
-**Proposition 40a** (§5, by hand). If H ≤ Aut Π has order 40 and τ ∈ H has order 5, then a_τ ∈ {0, 4} (τ fixes 1 + 5a_τ points; [`order4.md`](order4.md) §4 gives a_τ ∈ {0, 2, 4}). This removes one of the three cases of order 40; the other two are not settled here.
+**Proposition 40a** (§5, by hand). If H ≤ Aut Π has order 40 and τ ∈ H has order 5, then a_τ ∈ {0, 4} (τ fixes 1 + 5a_τ points; [`order4.md`](order4.md) §4 gives a_τ ∈ {0, 2, 4}). This removes one of the three cases of order 40; the other two are not settled here. (Later: they are, Theorem 40 of [`order40.md`](order40.md).)
 
 | part | method | confidence |
 |---|---|---|

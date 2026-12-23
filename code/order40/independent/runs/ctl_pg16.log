@@ -1,0 +1,4 @@
+[runs/ctl_pg16] group n=4 P=4 Q=4 q=4 lam=4 Pused=4
+rows (unlabeled = tuples of set partitions, one per r): 1036  labeled rows: 148525056  set partitions per r with self<=lam: 15
+|Aut K| = 6
+row representatives (canonical forms): 5  [0.0s]

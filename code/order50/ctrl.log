@@ -1,0 +1,113 @@
+== PG(2,8), Hbar = Z4
+q 8 |H| 8 u 2 |Hbar| 4 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [2, 0, 1, 1, 2, 0, 1, 1]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 32 nodes [1, 4, 24, 16, 16, 32, 32, 32, 32] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,8), Hbar = Z2 x Z2
+q 8 |H| 8 u 2 |Hbar| 4 rows 8 cols 8 Hbar exponent 2
+ cell sizes row 0: [2, 0, 1, 1, 2, 0, 1, 1]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 16 nodes [1, 2, 6, 8, 8, 16, 16, 16, 16] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=1 a=(1,2) U=[0, 1, 2, 3] z=4
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 64768 nodes [1, 192, 18368, 38016, 57152, 48448, 58112, 64768, 64768] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=1 a=(1,2) U=[0, 1, 4, 5] z=2
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 2
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 256000 nodes [1, 36, 1988, 22272, 98624, 104512, 140288, 190464, 256000] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=1 a=(1,2) U=[0, 1, 6, 7] z=2
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 64768 nodes [1, 192, 18368, 38016, 57152, 48448, 58112, 64768, 64768] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=1 a=(1,2) U=[0, 2, 4, 6] z=1
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 64768 nodes [1, 192, 18368, 38656, 58368, 57408, 58112, 64768, 64768] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=2 a=(1,2) U=[0, 1, 2, 3] z=8
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [3, 1, 3, 1, 3, 1, 3, 1]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 45984 nodes [1, 96, 11568, 31744, 42208, 41680, 44256, 45984, 45984] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=2 a=(1,2) U=[0, 1, 8, 9] z=2
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [3, 1, 3, 1, 3, 1, 3, 1]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 45984 nodes [1, 96, 11568, 31744, 42208, 41680, 44256, 45984, 45984] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=2 a=(1,2) U=[0, 1, 10, 11] z=2
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [3, 1, 3, 1, 3, 1, 3, 1]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 45984 nodes [1, 96, 11568, 31744, 42208, 41680, 44256, 45984, 45984] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=2 a=(1,2) U=[0, 2, 8, 10] z=1
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 2
+ cell sizes row 0: [3, 1, 3, 1, 3, 1, 3, 1]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 64800 nodes [1, 24, 2304, 11424, 46752, 50832, 64800, 64800, 64800] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=3 a=(2,5) U=[0, 1, 6, 7] z=10
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 64768 nodes [1, 192, 18368, 38656, 58368, 57408, 58112, 64768, 64768] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=3 a=(2,5) U=[0, 1, 10, 11] z=6
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 64768 nodes [1, 192, 18368, 38016, 57152, 48448, 58112, 64768, 64768] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=3 a=(2,5) U=[0, 1, 12, 13] z=6
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 4
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 64768 nodes [1, 192, 18368, 38656, 58368, 57408, 58112, 64768, 64768] real array found: True
+ all listed solutions pass the full check: True
+== PG(2,16), lam=3 a=(2,5) U=[0, 6, 10, 12] z=1
+q 16 |H| 32 u 4 |Hbar| 8 rows 8 cols 8 Hbar exponent 2
+ cell sizes row 0: [4, 0, 2, 2, 2, 2, 2, 2]
+ model equations in Z[Hbar] hold for the real array: True
+ cells are partial transversals of Wbar: True
+ supports satisfy the even part: True
+ stage 2 on the real supports: solutions 256000 nodes [1, 36, 1988, 22272, 98624, 104512, 140288, 190464, 256000] real array found: True
+ all listed solutions pass the full check: True
+ALL CONTROLS OK: True [True, True, True, True, True, True, True, True, True, True, True, True, True, True]

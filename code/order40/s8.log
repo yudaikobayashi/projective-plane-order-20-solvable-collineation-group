@@ -1,0 +1,37 @@
+automorphisms 8, reps 0 2
+shift orbits on cells: 2
+rows compatible with row 1 (first cell normalised): 27659576
+classes of row 2: 551
+class 20/551, max rows so far 6
+class 40/551, max rows so far 6
+class 60/551, max rows so far 6
+class 80/551, max rows so far 6
+class 100/551, max rows so far 6
+class 120/551, max rows so far 6
+class 140/551, max rows so far 6
+class 160/551, max rows so far 6
+class 180/551, max rows so far 6
+class 200/551, max rows so far 6
+class 220/551, max rows so far 6
+class 240/551, max rows so far 6
+class 260/551, max rows so far 6
+class 280/551, max rows so far 6
+class 300/551, max rows so far 6
+class 320/551, max rows so far 6
+class 340/551, max rows so far 6
+class 360/551, max rows so far 6
+class 380/551, max rows so far 6
+class 400/551, max rows so far 6
+class 420/551, max rows so far 6
+class 440/551, max rows so far 6
+class 460/551, max rows so far 6
+class 480/551, max rows so far 6
+class 500/551, max rows so far 6
+class 520/551, max rows so far 6
+class 540/551, max rows so far 6
+FINAL: classes 551, max number of mutually compatible rows 6 (10 needed), classes reaching 10: 0
+  max rows 2 : 139 classes
+  max rows 3 : 6 classes
+  max rows 4 : 35 classes
+  max rows 5 : 194 classes
+  max rows 6 : 177 classes

@@ -1,0 +1,17 @@
+ a=1 d=2 b0=1 y0=0: rows 2 found: 3072, real row 2 among them: True
+ a=1 d=2 b0=1 y0=1: rows 2 found: 3072, real row 2 among them: True
+ a=1 d=2 b0=1 y0=4: rows 2 found: 3072, real row 2 among them: True
+ a=1 d=2 b0=1 y0=5: rows 2 found: 3072, real row 2 among them: True
+ a=1 d=2 b0=3 y0=0: rows 2 found: 3072, real row 2 among them: True
+ a=1 d=2 b0=3 y0=1: rows 2 found: 3072, real row 2 among them: True
+ a=1 d=2 b0=3 y0=4: rows 2 found: 3072, real row 2 among them: True
+ a=1 d=2 b0=3 y0=5: rows 2 found: 3072, real row 2 among them: True
+ a=3 d=5 b0=1 y0=0: rows 2 found: 3072, real row 2 among them: True
+ a=3 d=5 b0=1 y0=1: rows 2 found: 3072, real row 2 among them: True
+ a=3 d=5 b0=1 y0=2: rows 2 found: 3072, real row 2 among them: True
+ a=3 d=5 b0=1 y0=3: rows 2 found: 3072, real row 2 among them: True
+ a=2 d=6 b0=3 y0=0: rows 2 found: 3072, real row 2 among them: True
+ a=2 d=6 b0=3 y0=1: rows 2 found: 3072, real row 2 among them: True
+ a=2 d=6 b0=3 y0=2: rows 2 found: 3072, real row 2 among them: True
+ a=2 d=6 b0=3 y0=3: rows 2 found: 3072, real row 2 among them: True
+ALL OK: True

@@ -1,0 +1,19 @@
+structure 0 [1, 15, 20, 19, 3, 21, 29, 8, 5, 24, 15, 27] nodes by depth [1, 221, 3979, 42, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 1 [1, 15, 21, 24, 3, 20, 29, 15, 5, 19, 8, 27] nodes by depth [1, 221, 3979, 42, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 2 [1, 23, 20, 25, 3, 26, 29, 4, 5, 24, 15, 27] nodes by depth [1, 221, 3979, 38, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 3 [1, 23, 26, 24, 3, 20, 29, 15, 5, 25, 4, 27] nodes by depth [1, 221, 3979, 38, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 4 [1, 27, 13, 24, 3, 20, 29, 15, 5, 28, 2, 27] nodes by depth [1, 221, 3979, 38, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 5 [1, 27, 20, 28, 3, 13, 29, 2, 5, 24, 15, 27] nodes by depth [1, 221, 3979, 38, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 6 [1, 29, 20, 14, 3, 22, 29, 1, 5, 24, 15, 27] nodes by depth [1, 221, 3979, 42, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 7 [1, 29, 22, 24, 3, 20, 29, 15, 5, 14, 1, 27] nodes by depth [1, 221, 3979, 42, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 8 [1, 30, 5, 25, 3, 9, 29, 30, 5, 14, 27, 2] nodes by depth [1, 221, 3950, 51, 2, 0, 0, 0, 0] max rows 4 solutions 0
+structure 9 [1, 30, 9, 14, 3, 5, 29, 27, 5, 25, 30, 2] nodes by depth [1, 221, 3950, 53, 2, 0, 0, 0, 0] max rows 4 solutions 0
+structure 10 [1, 30, 10, 19, 3, 18, 29, 29, 5, 28, 23, 8] nodes by depth [1, 221, 3950, 53, 2, 0, 0, 0, 0] max rows 4 solutions 0
+structure 11 [1, 30, 11, 24, 3, 20, 29, 15, 5, 7, 16, 27] nodes by depth [1, 221, 4276, 44, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 12 [1, 30, 13, 3, 3, 22, 16, 29, 5, 17, 30, 27] nodes by depth [1, 221, 3950, 51, 2, 0, 0, 0, 0] max rows 4 solutions 0
+structure 13 [1, 30, 18, 28, 3, 10, 29, 23, 5, 19, 29, 8] nodes by depth [1, 221, 3950, 51, 2, 0, 0, 0, 0] max rows 4 solutions 0
+structure 14 [1, 30, 20, 7, 3, 11, 29, 16, 5, 24, 15, 27] nodes by depth [1, 221, 4276, 44, 0, 0, 0, 0, 0] max rows 3 solutions 0
+structure 15 [1, 30, 21, 12, 3, 26, 8, 23, 5, 6, 27, 27] nodes by depth [1, 221, 3950, 53, 2, 0, 0, 0, 0] max rows 4 solutions 0
+structure 16 [1, 30, 22, 17, 3, 13, 16, 30, 5, 3, 29, 27] nodes by depth [1, 221, 3950, 53, 2, 0, 0, 0, 0] max rows 4 solutions 0
+structure 17 [1, 30, 26, 6, 3, 21, 8, 27, 5, 12, 23, 27] nodes by depth [1, 221, 3950, 51, 2, 0, 0, 0, 0] max rows 4 solutions 0
+TOTAL solutions 0

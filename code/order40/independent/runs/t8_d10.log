@@ -1,0 +1,5 @@
+[runs/t8_d10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 707250  labeled rows: 10056600000  set partitions per r with self<=lam: 57340
+|Aut K| = 20
+row representatives (canonical forms): 198  self-vector classes 1273  [90.5s]
+FINAL reps 190..198 (this run, skipping done) same 304 cross 1160 solutions 0 partial_by_rows [8, 4, 0, 0, 0, 0, 0, 0, 0, 0] [92.0s]

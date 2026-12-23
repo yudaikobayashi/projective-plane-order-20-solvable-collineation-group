@@ -1,0 +1,15 @@
+PG(2,8) Z4 column pairs (ii): True  row pairs (i): True
+PG(2,8) Z2^2 column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=1 U=[0, 1, 2, 3] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=1 U=[0, 1, 2, 3] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=1 U=[0, 1, 4, 5] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=2 U=[0, 1, 2, 3] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=2 U=[0, 1, 2, 3] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=2 U=[0, 1, 8, 9] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=3 U=[0, 1, 6, 7] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=3 U=[0, 1, 6, 7] column pairs (ii): True  row pairs (i): True
+PG(2,16) lam=3 U=[0, 1, 10, 11] column pairs (ii): True  row pairs (i): True
+general (ii), PG(2,8), |H| = 16: True
+general (ii), PG(2,4), |H| = 8: True
+general (ii), PG(2,16), |H| = 32: True
+ALL OK: True

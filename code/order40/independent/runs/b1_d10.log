@@ -1,0 +1,13 @@
+[runs/b1_d10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 707250  labeled rows: 10056600000  set partitions per r with self<=lam: 57340
+|Aut K| = 20
+row representatives (canonical forms): 198  [55.6s]
+[runs/b1_d10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 707250  labeled rows: 10056600000  set partitions per r with self<=lam: 57340
+|Aut K| = 20
+row representatives (canonical forms): 198  [29.8s]
+[runs/b1_d10] group n=10 P=2 Q=2 q=5 lam=4 Pused=2
+rows (unlabeled = tuples of set partitions, one per r): 707250  labeled rows: 10056600000  set partitions per r with self<=lam: 57340
+|Aut K| = 20
+row representatives (canonical forms): 198  [85.3s]
+FINAL reps 0..198 (this run, skipping done) same 14619 cross 115160 solutions 0 partial_by_rows [182, 4, 0, 0, 0, 0, 0, 0, 0, 0] [1574.8s]

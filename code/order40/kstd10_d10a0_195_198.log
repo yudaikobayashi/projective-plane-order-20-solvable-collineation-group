@@ -1,0 +1,6 @@
+automorphisms used 20, BB=1
+case d10a0: |K|=10, half-2 configurations 57340, partitions(self<=4) 57340, canonical with a match 168, rows before symmetry (half 2 reduced) 4260, row-1 representatives 200
+done 198/198 rows2=787 rows3=100 rows4=0 rows5=0 nodes=93726158
+FINAL d10a0 range 195..198 rows2=787 rows3=100 rows4=0 rows5(arrays)=0
+rejected by the dual condition: 1068
+FINAL10 (this run only, not resumed counts) rows6=0 rows7=0 rows8=0 rows9=0 rows10(full arrays)=0

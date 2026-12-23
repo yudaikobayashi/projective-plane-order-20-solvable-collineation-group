@@ -1,0 +1,3 @@
+ROW1 cfg\t22_a2.cfg rows1(up to column translation) = 757760 (82.4s)
+ROW1SYM out\t22_a2.rows1 syms=1024 rows=757760 reps=746 sum_orbit_sizes=757760 canon_not_in_list=0 sampled_full=758 (414.3s)
+ROW2 out\t22_a2.reps rows 0..746 new_done=746 new_pairs=134 verify_fail=0 (2062.8s)
