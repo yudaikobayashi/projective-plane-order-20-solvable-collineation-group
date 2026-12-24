@@ -1,0 +1,8 @@
+partitions of 5 with square sum 13: [(3, 2)]
+cycle type (3, 3, 4) min eigenvalue of G = -10.000
+cycle type (3, 7) min eigenvalue of G = -10.000
+cycle type (4, 6) min eigenvalue of G = -10.000
+cycle type (5, 5) min eigenvalue of G = -10.000
+cycle type (10,) min eigenvalue of G = -5.416
+min of e1.e3 given e1.e2 = e2.e3 = -11: 7
+partitions of 5 with square sum 21: []

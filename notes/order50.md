@@ -72,7 +72,7 @@ Sizes: each block b has |D_(1,(b,1))| + |D_(1,(b,2))| = 5 and Σ_j |D_(1,j)|² =
    - (1, 4): splitting the 4-cell by the U-coordinate λ, the number of ordered pairs with difference in V × ⟨z⟩ is 12, 6, 4, 2 or 0, never 8.
    - (2, 3): there are exactly 2 + 6 = 8 ordered pairs, so all differences lie in V × ⟨z⟩ (equal λ in each cell). The v-supports of A and B are a 2-subset of Z₅ and its complement; their v-differences are ±1 six times and ±2 twice (adjacent pair) or ±1 twice and ±2 six times. But each v ≠ 0 must occur exactly twice. Contradiction. ∎
 
-Both programs of §3.3 confirm that there is no row 1 for this type.
+Both programs of §3.3 confirm that there is no row 1 for this type. *Note (2026-12-24):* Theorem N1 of [`n1.md`](n1.md) gives another proof by hand: V (a_V = 3) commutes with the involution z.
 
 ### 3.3 The searches
 
