@@ -6,6 +6,8 @@
 
 With Proposition 100a of [`order4.md`](order4.md) and Theorem Z10 of [`z10.md`](z10.md), the groups of order 100 that remain are Z₅ × Z₂₀, Z₅² ⋊ Z₄ (s ↦ −I) and Z₅ × Dic₅, each with P ≅ Z₅² and no subgroup of order 5 consisting of elations. **The bound |Aut Π| ≤ 100 is unchanged here.** Theorem H100c of [`h100c.md`](h100c.md) has since removed the rest of order 100, so the bound is now 50.
 
+*Second proof (Theorem E25).* Proposition 100b also follows from Theorem E25 of [`e25.md`](e25.md): U lies in the Sylow 5-subgroup of H, which has order 25, and no subgroup of order 25 contains a non-identity elation. That proof uses only the Sylow 5-subgroup (an array over P/U ≅ Z₅) and different programs. The same applies to Proposition 100a of [`order4.md`](order4.md).
+
 | part | method | confidence |
 |---|---|---|
 | which groups (§1) | by hand | 96% |

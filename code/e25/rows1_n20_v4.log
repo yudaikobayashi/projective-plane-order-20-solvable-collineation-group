@@ -1,0 +1,6 @@
+h=5 lam=5 states=331776 keys=65254
+key classes=786
+probes=753091984 key-quadruples(restricted)=33159
+rows1 normalised (s_b(0)=id, ordered blocks): 17715045000
+canonical rows1: 30292, sum of orbit sizes: 40628880000  MISMATCH
+PART v0 4..4 Nnorm_part 17715045000

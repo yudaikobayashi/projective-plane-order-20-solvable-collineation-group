@@ -42,6 +42,8 @@ The image under z̄ ↦ 1 (the "support", a subset S of Z₅ per cell) gives a H
 
 **Controls.** Fourteen real configurations of the same shape (E(c, l) ∩ H = U × ⟨z⟩, H/(U⟨z⟩) free on the lines through c, two z̄-orbits on each such line) in PG(2, 8) (H̄ = Z₄, Z₂²) and PG(2, 16) (four abelian groups of order 8): the real arrays satisfy (i)–(iii), the supports satisfy the stage-1 equations, and the same search finds the real array (after gauge fixing) among its solutions.
 
+*Second proof (Theorem E25).* Theorem E also follows from Theorem E25 of [`e25.md`](e25.md): U lies in the Sylow 5-subgroup P of H, which has order 25, and no subgroup of order 25 contains a non-identity elation. That proof uses only P (an array over P/U ≅ Z₅ instead of H/U ≅ Z₁₀) and different programs.
+
 ## 3. Z₅ × Z₁₀ without an elation subgroup
 
 ### 3.1 Model HQ

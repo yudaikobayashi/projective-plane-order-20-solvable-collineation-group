@@ -1,0 +1,4 @@
+array 4094 python f0 = 1 self-ok = 0 | log (1, 0, 0) OK
+array 2367 python f0 = 1 self-ok = 0 | log (1, 0, 0) OK
+array 2724 python f0 = 1 self-ok = 0 | log (1, 0, 0) OK
+arrays compared: 80  with a class: 3  ALL OK

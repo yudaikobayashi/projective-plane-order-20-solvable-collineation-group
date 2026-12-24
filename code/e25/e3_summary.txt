@@ -1,0 +1,2 @@
+   4235 f0=0 f0self=0 g=0 rows=0
+     80 f0=1 f0self=0 g=0 rows=0

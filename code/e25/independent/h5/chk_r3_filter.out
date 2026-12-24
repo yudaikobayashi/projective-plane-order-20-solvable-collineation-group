@@ -1,0 +1,3 @@
+dumped functions 520878 violations vs row 1: 0
+classes whose per-v counts differ from e2.log: 0
+2-row arrays 4315 per-v survivor counts {(0, 0, 0, 0): 4235, (1, 1, 1, 1): 80} differ from e3.log: 0 autocorrelated survivors: 0

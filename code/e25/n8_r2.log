@@ -1,0 +1,8 @@
+item 0 f=328 fself=200 rows=610
+item 1 f=320 fself=160 rows=128
+item 2 f=112 fself=56 rows=2
+item 3 f=320 fself=160 rows=128
+item 4 f=328 fself=176 rows=352
+item 5 f=24 fself=8 rows=2
+item 6 f=124 fself=32 rows=48
+RANGE 0..7 finished this run: f=1556 rows=1270

@@ -1,0 +1,8 @@
+v2 items 491 covered 491 missing 0
+v4 items 30292 covered 30292 missing 0
+v5 items 10505 covered 10505 missing 0
+rest items 10777 covered 10777 missing 0
+distinct rows 1 tested: 50483 of 50483 | all tested: True
+rows 1 with a class f0: 50477  with a self-ok f0: 15079  with g>0: 2855  with a row 2: 109
+total rows 2 (4-sets of classes, over distinct rows 1): 4315  distribution of rows= : [(0, 50374), (5, 48), (10, 20), (15, 6), (20, 4), (25, 1), (30, 3), (35, 1), (40, 2), (45, 3), (50, 3), (55, 1), (60, 5), (65, 2), (75, 1), (80, 2), (90, 1), (95, 2), (155, 1), (540, 1), (545, 1), (950, 1)]
+sum f0: 2490571  max f0: 5015

@@ -1,0 +1,20 @@
+ctrl_pg8_s1 rows given 1 | item 0 f=328 fself=200 rows=610 | real next row found: True
+ctrl_pg8_s1 rows given 2 | item 1 f=32 fself=32 rows=16 | real next row found: True
+ctrl_pg8_s1 rows given 3 | item 2 f=8 fself=8 rows=2 | real next row found: True
+ctrl_pg8_s2 rows given 1 | item 0 f=328 fself=200 rows=610 | real next row found: True
+ctrl_pg8_s2 rows given 2 | item 1 f=32 fself=32 rows=16 | real next row found: True
+ctrl_pg8_s2 rows given 3 | item 2 f=8 fself=8 rows=2 | real next row found: True
+ctrl_pg16_s1 rows given 3 | item 2 f=2232 fself=1048 rows=9394 | real next row found: True
+ctrl_pg16_s1 rows given 4 | item 3 f=288 fself=160 rows=416 | real next row found: True
+ctrl_pg16_s1 rows given 5 | item 4 f=88 fself=56 rows=82 | real next row found: True
+ctrl_pg16_s2 rows given 3 | item 2 f=2384 fself=1200 rows=8348 | real next row found: True
+ctrl_pg16_s2 rows given 4 | item 3 f=320 fself=192 rows=480 | real next row found: True
+ctrl_pg16_s2 rows given 5 | item 4 f=96 fself=96 rows=104 | real next row found: True
+ctrl_pg16b_s1 rows given 3 | item 2 f=2384 fself=1200 rows=8348 | real next row found: True
+ctrl_pg16b_s1 rows given 4 | item 3 f=320 fself=320 rows=3328 | real next row found: True
+ctrl_pg16b_s1 rows given 5 | item 4 f=96 fself=96 rows=104 | real next row found: True
+ctrl_pg16b_s2 rows given 3 | item 2 f=2232 fself=1048 rows=9394 | real next row found: True
+ctrl_pg16b_s2 rows given 4 | item 3 f=320 fself=192 rows=480 | real next row found: True
+ctrl_pg16b_s2 rows given 5 | item 4 f=88 fself=56 rows=82 | real next row found: True
+ALL OK
+done

@@ -1,0 +1,26 @@
+item 2828 self-ok classes 50 rows 2 (python) 5 | log rows 5 OK
+item 3377 self-ok classes 80 rows 2 (python) 10 | log rows 10 OK
+item 9560 self-ok classes 340 rows 2 (python) 20 | log rows 20 OK
+item 3392 self-ok classes 600 rows 2 (python) 30 | log rows 30 OK
+item 3384 self-ok classes 80 rows 2 (python) 10 | log rows 10 OK
+item 3395 self-ok classes 30 rows 2 (python) 5 | log rows 5 OK
+item 9653 self-ok classes 20 rows 2 (python) 0 | log rows 0 OK
+item 3484 self-ok classes 20 rows 2 (python) 0 | log rows 0 OK
+item 3403 self-ok classes 20 rows 2 (python) 0 | log rows 0 OK
+item 7648 self-ok classes 40 rows 2 (python) 0 | log rows 0 OK
+item 3190 self-ok classes 20 rows 2 (python) 0 | log rows 0 OK
+item 7651 self-ok classes 20 rows 2 (python) 0 | log rows 0 OK
+ALL OK
+item 1536 self-ok classes 50 rows 2 (python) 5 | log rows 5 OK
+item 1719 self-ok classes 540 rows 2 (python) 50 | log rows 50 OK
+item 1718 self-ok classes 640 rows 2 (python) 40 | log rows 40 OK
+item 3435 self-ok classes 180 rows 2 (python) 10 | log rows 10 OK
+item 2264 self-ok classes 70 rows 2 (python) 5 | log rows 5 OK
+item 19626 self-ok classes 80 rows 2 (python) 10 | log rows 10 OK
+item 3416 self-ok classes 50 rows 2 (python) 0 | log rows 0 OK
+item 2739 self-ok classes 30 rows 2 (python) 0 | log rows 0 OK
+item 18550 self-ok classes 20 rows 2 (python) 0 | log rows 0 OK
+item 2369 self-ok classes 40 rows 2 (python) 0 | log rows 0 OK
+item 18783 self-ok classes 10 rows 2 (python) 0 | log rows 0 OK
+item 414 self-ok classes 20 rows 2 (python) 0 | log rows 0 OK
+ALL OK

@@ -1,0 +1,26 @@
+rows 1: 30292  self-condition violations: 0
+item 13043 python f0 = 7 f0self = 0 | log (7, 0, 0) OK
+item 28342 python f0 = 6 f0self = 0 | log (6, 0, 0) OK
+item 7777 python f0 = 12 f0self = 0 | log (12, 0, 0) OK
+item 19851 python f0 = 16 f0self = 0 | log (16, 0, 0) OK
+item 24904 python f0 = 24 f0self = 0 | log (24, 0, 0) OK
+item 2147 python f0 = 251 f0self = 5 | log (251, 5, 0) OK
+item 431 python f0 = 22 f0self = 0 | log (22, 0, 0) OK
+item 24746 python f0 = 13 f0self = 0 | log (13, 0, 0) OK
+item 13744 python f0 = 117 f0self = 2 | log (117, 2, 0) OK
+item 28557 python f0 = 23 f0self = 2 | log (23, 2, 0) OK
+ALL OK
+rows 1: 10777  self-condition violations: 0
+item 10320 python f0 = 20 f0self = 1 | log (20, 1, 0) OK
+item 4300 python f0 = 9 f0self = 0 | log (9, 0, 0) OK
+item 5989 python f0 = 17 f0self = 0 | log (17, 0, 0) OK
+item 8799 python f0 = 14 f0self = 0 | log (14, 0, 0) OK
+item 475 python f0 = 18 f0self = 1 | log (18, 1, 0) OK
+item 7743 python f0 = 13 f0self = 0 | log (13, 0, 0) OK
+ALL OK
+rows 1: 491  self-condition violations: 0
+item 318 python f0 = 11 f0self = 0 | log (11, 0, 0) OK
+item 130 python f0 = 32 f0self = 10 | log (32, 10, 0) OK
+item 379 python f0 = 14 f0self = 0 | log (14, 0, 0) OK
+item 183 python f0 = 25 f0self = 0 | log (25, 0, 0) OK
+ALL OK
