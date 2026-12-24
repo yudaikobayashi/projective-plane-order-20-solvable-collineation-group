@@ -1,0 +1,6 @@
+walks 6680
+orbit representatives of walks 4
+rep (0, 0, 1, 3, 1) compatible 2610 cliques so far 837000 normal forms 65160
+rep (0, 0, 1, 5, 1) compatible 1923 cliques so far 1083700 normal forms 90852
+rep (0, 0, 5, 1, 5) compatible 1376 cliques so far 1298900 normal forms 109412
+rep (0, 0, 5, 10, 5) compatible 902 cliques so far 1473520 normal forms 155536

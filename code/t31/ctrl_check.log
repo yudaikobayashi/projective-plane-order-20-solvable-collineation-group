@@ -1,0 +1,7 @@
+ctrl3.txt line 0 twists [0, 0, 4]  completions in c2.sol : 1  equal to the known row: 1
+ctrl3.txt line 1 twists [0, 0, 4]  completions in c2.sol : 1  equal to the known row: 1
+ctrl4.txt line 0 twists [4, 0, 0]  completions in run31c/ctrl4_0.sol : 2  equal to the known row: 1
+ctrl4.txt line 1 twists [0, 4, 1]  completions in run31c/ctrl4_1.sol : 4  equal to the known row: 2
+ctrl4.txt line 2 twists [0, 4, 2]  completions in run31c/ctrl4_2.sol : 1  equal to the known row: 1
+ctrl4.txt line 3 twists [0, 4, 3]  completions in run31c/ctrl4_3.sol : 1  equal to the known row: 1
+ctrl4.txt line 4 twists [0, 4, 0]  completions in run31c/ctrl4_4.sol : 1  equal to the known row: 1

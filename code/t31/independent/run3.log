@@ -1,0 +1,9 @@
+pass1 start 12/25/2026 02:56:00
+classes 3178 finished itself 2740 settled (itself or transpose) 2779 unsettled 399 stageA>0 []
+wrote 367
+pass2 start 12/25/2026 04:32:07 classes 367
+classes 3178 finished itself 3091 settled (itself or transpose) 3157 unsettled 21 stageA>0 []
+wrote 16
+pass3 start 12/25/2026 07:20:17 classes 16
+classes 3178 finished itself 3107 settled (itself or transpose) 3178 unsettled 0 stageA>0 []
+all done 12/25/2026 07:46:42

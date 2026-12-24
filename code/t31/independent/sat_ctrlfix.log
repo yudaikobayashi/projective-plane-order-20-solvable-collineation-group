@@ -1,0 +1,6 @@
+CTRLFIX row1#7751 2 (2,1,1):001 twists [0, 0, 4] fixed blocks 2: SAT conflicts 0 check None t 24.9
+CTRLFIX row1#7863 2 (2,1,1):010 twists [0, 4, 0] fixed blocks 2: SAT conflicts 0 check None t 11.8
+CTRLFIX row1#8181 2 (2,1,1):100 twists [4, 0, 0] fixed blocks 2: SAT conflicts 36 check None t 10.0
+CTRLFIX row1#9605 2 (1,1,1,1):012 twists [0, 4, 3] fixed blocks 2: SAT conflicts 0 check None t 0.4
+CTRLFIX row1#9967 2 (1,1,1,1):013 twists [0, 4, 2] fixed blocks 2: SAT conflicts 124 check None t 0.4
+CTRLFIX row1#10385 2 (1,1,1,1):014 twists [0, 4, 1] fixed blocks 2: SAT conflicts 52 check None t 0.4

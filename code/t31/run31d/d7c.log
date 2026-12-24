@@ -1,0 +1,14 @@
+seed 302 cand 3200 nodes 489156 stageA 0 full 0 ms -1 split 0/1
+seed 303 cand 3680 nodes 1478283 stageA 0 full 0 ms -1 split 0/1
+seed 308 cand 3350 nodes 1092962 stageA 0 full 0 ms -1 split 0/1
+seed 304 cand 3200 nodes 486075 stageA 0 full 0 ms -1 split 0/1
+seed 309 cand 3380 nodes 1233757 stageA 0 full 0 ms -1 split 0/1
+seed 310 cand 3360 nodes 1213996 stageA 0 full 0 ms -1 split 0/1
+seed 305 cand 3350 nodes 1098177 stageA 0 full 0 ms -1 split 0/1
+seed 311 cand 3350 nodes 1090714 stageA 0 full 0 ms -1 split 0/1
+seed 312 cand 3180 nodes 485032 stageA 0 full 0 ms -1 split 0/1
+seed 313 cand 3660 nodes 1395168 stageA 0 full 0 ms -1 split 0/1
+RANGE 308..314 done: nodes 6511629 stageA 0 full 0
+seed 306 cand 3380 nodes 1233757 stageA 0 full 0 ms -1 split 0/1
+seed 307 cand 3680 nodes 1411450 stageA 0 full 0 ms -1 split 0/1
+RANGE 302..308 done: nodes 6196898 stageA 0 full 0

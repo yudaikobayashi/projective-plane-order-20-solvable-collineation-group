@@ -1,0 +1,5 @@
+seed 596 cand 3760 nodes 1771833 stageA 0 full 0 ms -1 split 0/1
+seed 597 cand 3300 nodes 1252741 stageA 0 full 0 ms -1 split 0/1
+seed 598 cand 3120 nodes 553517 stageA 0 full 0 ms -1 split 0/1
+seed 599 cand 3480 nodes 1498139 stageA 0 full 0 ms -1 split 0/1
+RANGE 596..600 done: nodes 5076230 stageA 0 full 0

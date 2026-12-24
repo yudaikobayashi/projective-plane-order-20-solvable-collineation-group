@@ -1,0 +1,8 @@
+twist sign 1: 320 of 960 pass; failures {"(M) block 1": 400, "(M) block 3": 80, "(M) block 2": 160}
+twist sign -1: 960 of 960 pass; failures {}
+seed row1#7751 2 (2,1,1):001 twists [0, 0, 4]: cand 4646 stageA 1 full 2 nodes 2301737 known-row-found 2 t 326.7s | mode B: full 1 nodes 2100752 maxstates 65 known-row-found 1 t 316.3s
+seed row1#7863 2 (2,1,1):010 twists [0, 4, 0]: cand 4646 stageA 1 full 2 nodes 2296056 known-row-found 2 t 336.3s | mode B: full 1 nodes 2099457 maxstates 65 known-row-found 1 t 281.4s
+seed row1#8181 2 (2,1,1):100 twists [4, 0, 0]: cand 4440 stageA 36 full 4 nodes 2825482 known-row-found 2 t 307.8s | mode B: full 2 nodes 2651798 maxstates 65 known-row-found 1 t 280.3s
+seed row1#9605 2 (1,1,1,1):012 twists [0, 4, 3]: cand 5278 stageA 1 full 1 nodes 15688544 known-row-found 1 t 1598.5s | mode B: full 1 nodes 12519879 maxstates 110 known-row-found 1 t 1654.3s
+seed row1#9967 2 (1,1,1,1):013 twists [0, 4, 2]: cand 5278 stageA 1 full 1 nodes 15599815 known-row-found 1 t 2175.2s | mode B: full 1 nodes 12463207 maxstates 108 known-row-found 1 t 1827.3s
+seed row1#10385 2 (1,1,1,1):014 twists [0, 4, 1]: cand 4924 stageA 36 full 4 nodes 7729499 known-row-found 2 t 1113.9s | mode B: full 2 nodes 6679104 maxstates 93 known-row-found 1 t 738.8s

@@ -1,0 +1,13 @@
+classes 3178  Lemma A holds for all: True  self-transpose 2126  block-diagonal 808  others 2370
+run31        seeds  4061  finished   174  with stage A > 0 or full > 0: 0  classes   126  nodes 88064608  (max 12999858)
+             classes of the finished seeds = done_first.txt: True
+work31       seeds  1732  finished  1732  with stage A > 0 or full > 0: 0  classes  1732  nodes 3329813282  (max 48198988)
+workdead     seeds   808  finished   808  with stage A > 0 or full > 0: 0  classes   808  nodes 1817370889  (max 15355819)
+             classes of workdead.txt = the block-diagonal classes: True
+dead_sample  seeds    40  finished    40  with stage A > 0 or full > 0: 0  classes    40  nodes 68857761  (max 12520976)
+finished searches 2754  nodes 5304106540
+classes settled (itself or transpose finished with stage A = 0): 3178 of 3178  itself: 2666
+   block-diagonal: settled 808 of 808  others: settled 2370 of 2370
+d00x_classes.txt 5692  contains classes.txt: True  the others violate Lemma A: True  Lemma A classes of d00x = classes.txt: True
+independent/classes.txt 5692  distinct classes 5692  = d00x_classes.txt: True  Lemma A flag = 1 exactly for classes.txt: True  transpose column agrees: True  disconnected flag agrees: True
+numbers of candidates: classes in the logs here 2666  in independent/ 3178  common 2666  equal: 2666  range 1632 4824

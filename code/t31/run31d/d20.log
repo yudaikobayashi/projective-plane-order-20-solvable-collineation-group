@@ -1,0 +1,9 @@
+seed 800 cand 2560 nodes 188547 stageA 0 full 0 ms -1 split 0/1
+seed 801 cand 2560 nodes 188547 stageA 0 full 0 ms -1 split 0/1
+seed 802 cand 2400 nodes 82460 stageA 0 full 0 ms -1 split 0/1
+seed 803 cand 2400 nodes 72612 stageA 0 full 0 ms -1 split 0/1
+seed 804 cand 2400 nodes 82460 stageA 0 full 0 ms -1 split 0/1
+seed 805 cand 2400 nodes 82460 stageA 0 full 0 ms -1 split 0/1
+seed 806 cand 2400 nodes 72612 stageA 0 full 0 ms -1 split 0/1
+seed 807 cand 2400 nodes 82460 stageA 0 full 0 ms -1 split 0/1
+RANGE 800..840 done: nodes 852158 stageA 0 full 0
