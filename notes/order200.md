@@ -14,7 +14,7 @@ The consequences for |Aut Π| are in Theorem B of [`solvable.md`](solvable.md) a
 
 **Method.** By hand (§1, §2): if |H| = 200, then H = P ⋊ S with |P| = 25, |S| = 8, H has two regular orbits on the points off l, and a choice of base points and base lines gives four subsets D_ij of H (i, j = 1, 2) with four equations in Z[H]. By computer (§3): the images of the equations in Z[S] have solutions only for S ≅ Z₄ × Z₂. By computer (§4): for S ≅ Z₄ × Z₂, an exhaustive search for one line orbit (D₁₁, D₂₁), over all 28 group cases and 361 inputs up to symmetry, gives a **contradiction in every case**. Both computations were repeated by an independent program (§5).
 
-**Known and new.** For |H| = 400 the configuration is a (20, 20, 20, 1) relative difference set ([`order400.md`](order400.md)); for |H| = 200 it is a pair of such "half" sets, with two point orbits. We have not found Theorem 12.5 in the literature.
+**Relation to the literature.** For |H| = 400 the configuration is a (20, 20, 20, 1) relative difference set ([`order400.md`](order400.md)); for |H| = 200 it is a pair of such "half" sets, with two point orbits. We did not find Theorem 12.5 in the literature we searched.
 
 **Confidence** (our own estimates after an independent re-derivation and an independent re-computation; not peer reviewed): Theorem 12.5 **95%** (the hand part 97%, the computation 97%; the 95% includes Lemma 12.1, Lemma 4.1, Proposition 2 and Lemma P on which it depends).
 

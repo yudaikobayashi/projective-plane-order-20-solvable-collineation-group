@@ -21,7 +21,7 @@ For a linear character of order d, (b) says: p^j ≡ −1 (mod d) for some j. Fo
 - 11.3: a {2, 3}-subgroup of Aut Π has order ≤ 48, and order > 36 only if it is 2O (binary octahedral) or (Z₄ × Z₄) ⋊ Z₃ (both of order 48). (Later: 2O does not occur, Theorem 16.2 of [`charparity2.md`](charparity2.md); so order 48 only for (Z₄ × Z₄) ⋊ Z₃.)
 - 11.4: if 7 divides |Aut Π| (so |Aut Π| divides 126), then |Aut Π| = 126 only for **(Z₇ × Z₃) ⋊ Z₆**, where a generator of Z₆ acts with order 6 on Z₇ and inverts Z₃. (This one does not use Lemma Q\*.) (Later: this group contains D₄₂ and does not occur, Theorem D′ in §8 of [`solvable.md`](solvable.md); so if 7 divides |Aut Π|, then |Aut Π| ≤ 63; with Theorem Z of [`z3xf21.md`](z3xf21.md), ≤ 42 (an earlier version added "≤ 21 with Janko–van Trung 1980"; that was a misreading, their group of order 42 is D₄₂).)
 
-**Known and new.** The tool, the lattice of G-maps from an irreducible lattice into the permutation lattices of points and lines, and the determinant of the incidence map on it, is in the spirit of Hughes (1957) and Lander (1983, orbit matrices); for the trivial character it is Lemma P. We have not found the general form of Lemma Q\* (split by Frobenius–Schur type and p-adic self-conjugacy) in the literature, and do not claim it is new.
+**Relation to the literature.** The tool, the lattice of G-maps from an irreducible lattice into the permutation lattices of points and lines, and the determinant of the incidence map on it, is in the spirit of Hughes (1957) and Lander (1983, orbit matrices); for the trivial character it is Lemma P. For a group of odd prime order Lemma Q\* is known: it is a theorem of Lander (1981; we have read only the abstract) that an automorphism of odd prime order q of a symmetric design fixes an odd number of points if a prime dividing the squarefree part of k − λ has even order modulo q. We did not find the general form of Lemma Q\* (split by Frobenius–Schur type and p-adic self-conjugacy) in the literature we searched.
 
 **Confidence** (our own estimates after an independent re-derivation; not peer reviewed): Lemma Q\* 95%; Theorem 11 95%; Corollaries 11.1–11.4 93%. By hand; the computations in §1 are controls only.
 
@@ -120,5 +120,6 @@ Later results remove some of these: Z₈ × Z₂, M₁₆ and Z₂ × Q₈ (Prop
 ## References
 
 - D. R. Hughes, Collineations and generalized incidence matrices, Trans. Amer. Math. Soc. 86 (1957) 284–296.
+- E. S. Lander, Symmetric designs and self-dual codes, J. London Math. Soc. (2) 24 (1981) 193–204 (abstract only).
 - E. S. Lander, Symmetric Designs: An Algebraic Approach, Cambridge University Press, 1983.
 - R. Baer, Projectivities with fixed points on every line of the plane, Bull. Amer. Math. Soc. 52 (1946) 273–286.

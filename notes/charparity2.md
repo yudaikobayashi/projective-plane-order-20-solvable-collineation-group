@@ -26,7 +26,7 @@ The same holds for the lines.
 - 16.2b: the shapes of the remaining small groups on ℓ ∖ {C} (§6): for Z₄ × Z₄ and Z₄ ⋊ Z₄ five orbits of length 4; (Z₄ × Z₄) ⋊ Z₃ a single shape; SL(2, 3) a single shape (f₄ = 5); Z₃ ⋊ Z₄ (with ρ of Fano type) f₄ ∈ {1, 5}.
 - **Proposition 16.3** (order 80): if H = ⟨τ⟩ ⋊ S ≤ Aut Π with τ of order 5 and |S| = 16, then τ is of flag type (a = 0) or an elation with the centre and axis of the involutions of S.
 
-**Known and new.** As for Lemma Q\*: the tools (lattices of G-maps into the permutation lattices, and the incidence map) are in the spirit of Hughes (1957) and Lander (1983); Q2 and Q3 add the discriminant, via Springer's theorem on the Witt group of Q_p. We have not found Lemmas Q2, Q3, 16.1 or Theorem 16.2 in the literature, and do not claim the lemmas are new.
+**Relation to the literature.** As for Lemma Q\*: the tools (lattices of G-maps into the permutation lattices, and the incidence map) are in the spirit of Hughes (1957) and Lander (1983); Q2 and Q3 add the discriminant, via Springer's theorem on the Witt group of Q_p. We did not find Lemmas Q2, Q3, 16.1 or Theorem 16.2 in the literature we searched.
 
 **Confidence** (our own estimates after an independent re-derivation and, where stated, re-computation; not peer reviewed):
 

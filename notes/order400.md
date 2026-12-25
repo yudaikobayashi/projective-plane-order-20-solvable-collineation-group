@@ -14,7 +14,7 @@ Kramer 1985 states, by computer, that a plane of order 20 has no homology of ord
 
 **Method.** Lemma 12.1 and the reduction of Theorem 12 (§2, §3) are by hand. If |H| = 400, H is regular on the points off l, and Π gives a (20, 20, 20, 1) relative difference set in H relative to the stabiliser N of a line through c (the case (b) of Dembowski–Piper, with a non-abelian group allowed). Its image in H/P leaves only H/P ≅ Z₄ × Z₄ (computer, by two programs), and an exhaustive search over the 396 cases that remain, up to automorphisms, gives a **contradiction in every case** (computer, by two independent programs; §4).
 
-**Known and new.** For **abelian** groups, an (n, n, n, 1) relative difference set exists only if n is a prime power (Blokhuis–Jungnickel–Schmidt 2002); that excludes the abelian groups of order 400 here. We know that paper only by its title and statement and do not use it. The groups of order 400 that occur in Theorem 12 are mostly non-abelian. We have not found Theorem 12 in the literature.
+**Relation to the literature.** For **abelian** groups, an (n, n, n, 1) relative difference set exists only if n is a prime power (Blokhuis–Jungnickel–Schmidt 2002); that excludes the abelian groups of order 400 here. We know that paper only by its title and statement and do not use it. The groups of order 400 that occur in Theorem 12 are mostly non-abelian. We did not find Theorem 12 in the literature we searched.
 
 **Confidence** (our own estimates after an independent re-derivation and an independent re-computation; not peer reviewed): Lemma 12.1 95%; Theorem 12 95%. The remaining doubt is in the list of groups of order 16 (standard) and in a misunderstanding that both implementations might share; the controls in §5 make the latter unlikely.
 

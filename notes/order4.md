@@ -24,7 +24,7 @@
 
 **Method.** Lemma A, Lemma B and Theorem C are by hand. Theorem 80 splits by Proposition 16.3 of [`charparity2.md`](charparity2.md) into a_τ = 4 and a_τ = 0; in each case the hand part reduces H to an array of subsets of a group of order 16 or 20 with equations in the group ring, and the computer shows that the array cannot be completed (for S = Z₄ ⋊ Z₄, a_τ = 4, also by hand). Proposition 100a is the same method for order 100.
 
-**Known and new.** Lemma B is of the type of the known results on autotopisms of Latin squares (the three permutations of an autotopism cannot all have all cycle lengths divisible by the 2-part of n); here it is proved directly. We have not found Theorem C, Theorem 80 or Proposition 100a in the literature.
+**Relation to the literature.** Lemma B is of the type of the known results on autotopisms of Latin squares (the three permutations of an autotopism cannot all have all cycle lengths divisible by the 2-part of n); here it is proved directly. We did not find Theorem C, Theorem 80 or Proposition 100a in the literature we searched.
 
 **Confidence** (our own estimates after an independent re-derivation and an independent re-computation; not peer reviewed):
 

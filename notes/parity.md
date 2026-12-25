@@ -15,7 +15,7 @@
 - 9.3: Aut Π has no subgroup S₄.
 - 9.4: a {2, 3}-subgroup of Aut Π has order ≤ 36, or is one of two groups of order 48 or one group of order 108 (§4). The group of order 108 is removed in [`charparity.md`](charparity.md) (Theorem 11, no Z₃ × Z₂²), so the order is ≤ 48; 2O is removed in [`charparity2.md`](charparity2.md) (Theorem 16.2), so order 48 only for (Z₄ × Z₄) ⋊ Z₃.
 
-**Known and new.** The tool of Lemma P, the orbit-matrix identity A U Aᵀ = nW + wwᵀ and its determinant, is standard (Hughes; Lander, *Symmetric Designs: An Algebraic Approach*, 1983, orbit matrices). What is new here is its use for groups of a given isomorphism type. We have not checked whether the type-level statement of Theorem 9 is in the literature.
+**Relation to the literature.** Lemma P is known: it is Dembowski 1958, Satz 9(d) (p. 81), stated for tactical decompositions, and Block 1967, Corollary 5.2 (p. 43), for designs (both read). Corollary P1 is close to the consequence Dembowski draws on p. 82 (if the decomposition is symmetric and the number of classes is even, n is a square). The orbit-matrix identity A U Aᵀ = nW + wwᵀ behind it is standard (Hughes 1957; Lander 1983, not obtained). We did not find Theorem 9 for general n in the literature we searched. For n = 12 it is contained in the result of Janko and Tran van Trung (1982) that a plane of order 12 has no four-group (known to us by title only).
 
 **Confidence** (our own estimates after an independent re-derivation; not peer reviewed): Lemma P and P1 98%; Theorem 9 for n = 20 96%, for general n ≡ 4 (mod 8) 95%; Corollaries 9.1–9.3 95%; Corollary 9.4 90%. By hand; the computations below are controls only. Corollary 9.4 also depends on Theorem 9 of [`sylow.md`](sylow.md) (shape of Syl₃) and Theorem 14 there.
 
@@ -91,5 +91,8 @@ Not yet excluded at this point, and no contradiction found from P1 or the local 
 ## References
 
 - D. R. Hughes, Collineations and generalized incidence matrices, Trans. Amer. Math. Soc. 86 (1957) 284–296.
-- E. S. Lander, Symmetric Designs: An Algebraic Approach, Cambridge University Press, 1983.
+- P. Dembowski, Verallgemeinerungen von Transitivitätsklassen endlicher projektiver Ebenen, Math. Z. 69 (1958) 59–89.
+- R. E. Block, On the orbits of collineation groups, Math. Z. 96 (1967) 33–49.
+- E. S. Lander, Symmetric Designs: An Algebraic Approach, Cambridge University Press, 1983 (not obtained).
+- Z. Janko, Tran van Trung, Projective planes of order 12 do not have a four group as a collineation group, J. Combin. Theory Ser. A 32 (1982) 401–404 (title only).
 - R. Baer, Projectivities with fixed points on every line of the plane, Bull. Amer. Math. Soc. 52 (1946) 273–286.
