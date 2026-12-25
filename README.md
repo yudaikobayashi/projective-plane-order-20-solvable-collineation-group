@@ -67,7 +67,7 @@ The results on collineations of order 19 (the normaliser of a collineation of or
 **Sylow structure** ([`notes/sylow.md`](notes/sylow.md), by hand, Theorem S). For every projective plane Π of order 20:
 
 - |Aut Π| divides 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400;
-- there is no collineation of order 17 (known: Cigić 1985; proved here by hand);
+- there is no collineation of order 17 (known: Cigić 1985; the proof here is essentially his);
 - the Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+, and there is no element of order 27;
 - the Sylow 7-subgroup has order ≤ 7, and the centraliser of an element of order 7 has no element of order 2 or 5.
 
@@ -99,7 +99,7 @@ None of these uses Kramer 1985; "CFSG" means the list of simple groups relies on
 |---|---|
 | 421 | excluded: no cyclic difference set (Gordon 1994); also by hand from Hall's multiplier theorem (Proposition 3 of [`sylow.md`](notes/sylow.md)) |
 | 23 and larger, 11, 13 | excluded: elementary (Lemma 1) |
-| 17 | excluded: Cigić 1985; also by hand (Theorem 4 of [`sylow.md`](notes/sylow.md)) |
+| 17 | excluded: Cigić 1985, by hand; essentially the same proof is in Theorem 4 of [`sylow.md`](notes/sylow.md) |
 | 19, homology | excluded: Kramer 1985. Without it: Aut Π ≅ Z₁₉ ([`homology19_group.md`](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19/blob/main/notes/homology19_group.md)) |
 | 19, triangle type | Aut Π ≅ Z₁₉; see [projective-plane-order-20-collineation-19](https://github.com/yudaikobayashi/projective-plane-order-20-collineation-19) (D19, B, A1, A7 removed) |
 | 7 | open; if present, ⟨τ⟩ ⊴ Aut Π and Aut Π is Z₇, D₁₄, Z₂₁ or F₂₁ ([`order7.md`](notes/order7.md), Theorem D′ in [`solvable.md`](notes/solvable.md), Theorem Z in [`z3xf21.md`](notes/z3xf21.md), Theorem F42 in [`f42.md`](notes/f42.md)) |
@@ -118,7 +118,7 @@ Groups that are known not to occur:
 - [`notes/nonsolvable.md`](notes/nonsolvable.md): no non-abelian simple subgroups; a non-solvable Aut Π contains SL(2,5).
 - [`notes/sl25.md`](notes/sl25.md): no SL(2,5) (Theorem SL, a mod 3 argument on orbit matrices), with computer checks and controls PG(2,5), (2,9), (2,11), (2,19), (2,29). *Correction (2026-12-25):* the general form SL′ stated there is **not proved** (its proof contains an error; Theorem SL is not affected).
 - [`notes/solvable.md`](notes/solvable.md): Aut Π is solvable (Theorem A), the orders that remain (Theorem B), Z₅² (Proposition 2) and its general form G3.
-- [`notes/parity.md`](notes/parity.md): Lemma P (the orbit-matrix determinant, known: Dembowski 1958, Satz 9(d), and Block 1967, Corollary 5.2; if a prime dividing n to an odd power does not divide |G|, the number of orbits is odd), Theorem 9 (no D₈ when n ≡ 4 mod 8 is not a square), corollaries for n = 20 and the {2,3}-groups.
+- [`notes/parity.md`](notes/parity.md): Lemma P (the orbit-matrix determinant, known: Dembowski 1958, Satz 9(d); Block 1967, Corollary 5.2; Lander 1983, Theorem 3.21; the companion condition modulo a prime p that divides n to an odd power and divides no orbit length is Lander 1983, Theorem 3.23; if a prime dividing n to an odd power does not divide |G|, the number of orbits is odd), Theorem 9 (no D₈ when n ≡ 4 mod 8 is not a square), corollaries for n = 20 and the {2,3}-groups.
 - [`notes/order400.md`](notes/order400.md): Lemma 12.1 (if 25 divides the order of a {2,5}-group, its involutions are elations with the fixed centre and axis, and it is semiregular off the axis) and Theorem 12 (no subgroup of order 400), with the computation, an independent re-computation and controls.
 - [`notes/charparity.md`](notes/charparity.md): Lemma Q\* (if a prime p divides n to an odd power and p ∤ |G|, an irreducible character of orthogonal type, or complex and p-adically self-conjugate, has even multiplicity in the point permutation character), Theorem 11 (no Z₃ × Z₂² for n = 20), corollaries ({2,3}-groups of order ≤ 48, the group of order 126), with controls.
 - [`notes/order200.md`](notes/order200.md): Theorem 12.5 (no {2,5}-subgroup of order 200, so {2,5}-subgroups have order ≤ 100): the four equations for the two point orbits, the image in the Sylow 2-subgroup (only Z₄ × Z₂), the search over one line orbit, an independent re-computation, the history of the computation and controls.
@@ -161,11 +161,12 @@ Groups that are known not to occur:
 - P. Dembowski, Verallgemeinerungen von Transitivitätsklassen endlicher projektiver Ebenen, Math. Z. 69 (1958) 59–89.
 - R. E. Block, On the orbits of collineation groups, Math. Z. 96 (1967) 33–49.
 - E. S. Lander, Symmetric designs and self-dual codes, J. London Math. Soc. (2) 24 (1981) 193–204 (abstract only).
+- E. S. Lander, Symmetric Designs: An Algebraic Approach, Cambridge University Press, 1983 (read in part: pp. 95–99 and 102–103 of Chapter 3).
 - R. Roth, Collineation groups of finite projective planes, Math. Z. 83 (1964) 409–421.
-- E. Kramer, On projective planes of order 20, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007; no group of order 19²·18).
+- E. Kramer, On projective planes of order 20, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007; read; no group of order 19²·18).
 - E. Kramer, A new result about projective planes of order 20, Rad Jugoslav. Akad. Znan. Umjet. 413, Mat. Znan. 4 (1985) 31–37 (zbMATH 0591.51005; no group of order 19²·2).
 - E. Kramer, doctoral dissertation, Priština 1983 (not obtained; by the previous paper it excludes groups of order 19²·18 and 19²·6).
-- V. Cigić, Einige Möglichkeiten einer Kollineation der Primzahlordnung p auf projektiven Ebenen der Ordnung p+2 und p+3, Rad. 78, Odjeljenje Prir. Mat. Nauka 24 (1985) 45–51 (zbMATH 0576.51006; known to us from the review).
+- V. Cigić, Neke mogućnosti operiranja kolineacije prim reda p na projektivnim ravninama reda p+2 i p+3 (German summary: Einige Möglichkeiten einer Kollineation der Primzahlordnung p auf projektiven Ebenen der Ordnung p+2 und p+3), Rad. ANUBiH 78, Odjeljenje Prir. Mat. Nauka 24 (1985) 45–51 (zbMATH 0576.51006; read).
 - Z. Janko, Tran van Trung, On projective planes of order twelve and twenty, Math. Z. 173 (1980) 199–201.
 - M. Hall Jr., Cyclic projective planes, Duke Math. J. 14 (1947) 1079–1090.
 - R. H. Bruck, Difference sets in a finite group, Trans. Amer. Math. Soc. 78 (1955) 464–481.
