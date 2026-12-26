@@ -3,7 +3,9 @@
 Programs and logs for Theorem Z in [`../../notes/z3xf21.md`](../../notes/z3xf21.md). A projective plane of order 20 has no collineation group Z₃ × F₂₁ (order 63).
 
 - §4 of the note: the search over the 31 row-0 classes other than class 28 (`zpsi.c`, `logs/`).
-- §5–§6: class 28 (a subplane of order 4), by hand plus the enumeration in `subplane/`.
+- §5–§6: class 28 (a subplane of order 4), by hand plus the enumeration in `subplane/`; the direct search of class 28 in `logs/t28/`.
+- §7: the second proof (orbit matrices and a unitary condition), in `orbit_matrices/`.
+- `audit/`: programs written separately for the line-by-line check of the note (row 0, expansion of the solutions of problem F, condition T(g) on all of them).
 
 The comments were written in English. Comments that cite "LOG.md section k" or "direct LOG" refer to the working logs, which are not included. The same material is in §1–§6 of the note.
 
@@ -34,10 +36,10 @@ and `ZX=5` in addition for the second normalisation (`logs/check21_x5_*.txt`). E
 | `verify_sol.py` | `verify_sol.py N file m f`: rebuilds each SOL line as a plane and checks that it is a plane, that Z_N and ψ are collineations, and the fixed points of ψ |
 | `run28.py`, `run28b.py` | resumable runners for class 28 in 64 pieces (`logs/t28/piece_k.txt`, finished when the file has a `task 28 nodes` line) |
 | `logs/full21z_*.txt` | the runs of the 31 classes (class 20 appears twice, from two overlapping runs; both give 0) |
-| `logs/check21_x5_*.txt` | the second normalisation ZX = 5 on the 20 easy classes 0, 1, 10–27 |
+| `logs/check21_x5_*.txt` | the second normalisation ZX = 5 on 20 of the 22 easy classes (0, 1, 10–27) |
 | `logs/rerun_31.txt` | the rerun of the 31 classes from the shipped source (`task k nodes … sols …` lines; the times are wall-clock under load) |
 | `logs/knuth28.txt` | Knuth estimates for class 28 with 100 choices of (ZX, ZL) |
-| `logs/t28/` | the finished pieces of the direct search of class 28 (in progress: 2 of 64 at the time of writing, both 0 solutions) |
+| `logs/t28/` | the direct search of class 28 in 64 pieces, all finished: 15,479,977,564 nodes in total, 0 solutions |
 | `controls/n9.txt` | N = 9 (order 8), `FANO=1 VSYM=1 ZCOL=1 zpsi 9 4 1`: 6 solutions; `verify_sol.py 9 controls/n9.txt 4 1` prints OK for each |
 | `controls/n13.txt` | N = 13 (order 12), `zpsi 13 3 5`: 0 solutions, 3990038 nodes |
 
@@ -75,3 +77,15 @@ python expand.py                      # no arguments: writes raw_all.txt (30420 
 ```
 
 This sequence was rerun from the shipped files. It reproduces `famg_p*.txt` (the same solution and node counts), `filt_out.txt`, `filt2_out.txt` and the totals of `critt_d_*.txt`.
+
+## Audit programs (`audit/`)
+
+| file | content |
+|---|---|
+| `row0_own.py` | `python row0_own.py ../logs/row0_21.txt`: own enumeration of row 0 (101 partitions, 32 classes, block sizes) and comparison with the 32 rows of zpsi |
+| `expand_own.py` | run in `audit/`: checks each of the 2554 representatives in `../subplane/famg_p*.txt` against the definition of problem F, expands them under the 12 multipliers and writes `raw_own.txt` (30420 solutions) |
+| `tcheck_own.cpp`, `tcheck_out.txt` | `tcheck_own raw_own.txt`: condition T(g) for every solution and every g ∈ {0} ∪ U, for D' = D and D' = −D, by exact cover. The log is the run in 8 chunks of 3803 solutions |
+
+## Second proof (`orbit_matrices/`)
+
+See `orbit_matrices/README.md`.

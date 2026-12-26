@@ -1,0 +1,25 @@
+tchunk_aa
+D'=D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 22; any g: 22
+D'=-D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 20; any g: 20
+tchunk_ab
+D'=D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 25; any g: 25
+D'=-D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 25; any g: 25
+tchunk_ac
+D'=D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 19; any g: 19
+D'=-D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 36; any g: 36
+tchunk_ad
+D'=D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 23; any g: 23
+D'=-D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 31; any g: 31
+tchunk_ae
+D'=D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 40; any g: 40
+D'=-D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 23; any g: 23
+tchunk_af
+D'=D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 21; any g: 21
+D'=-D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 23; any g: 23
+tchunk_ag
+D'=D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 21; any g: 21
+D'=-D: F 3803; T(g) holds for some g in U: 0; T(0) holds: 16; any g: 16
+tchunk_ah
+D'=D: F 3799; T(g) holds for some g in U: 0; T(0) holds: 21; any g: 21
+D'=-D: F 3799; T(g) holds for some g in U: 0; T(0) holds: 18; any g: 18
+finished

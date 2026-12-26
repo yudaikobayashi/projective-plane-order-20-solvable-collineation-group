@@ -1,0 +1,241 @@
+priority class = 0x40 (pid 45652)
+  canonical rows per row [564, 2001, 1752, 735, 750, 2814], gauge row 0, first rows after 6-fold reduction 96
+  half sizes {1: (3240, 17496), 2: (18711, 2916), 3: (14580, 4860), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/96 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+500 M500_cand38: contradiction {'counts': [564, 2001, 1752, 735, 750, 2814], 'g': 0, 'n0': 96, 'nodes': 188, 'nsol': 0, 'kills': [0, 2, 0, 1, 0, 1]} 1.6s
+  canonical rows per row [645, 1752, 1752, 609, 750, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (5832, 9720), 1: (3240, 17496), 2: (18711, 2916), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 3, 1: 0, 2: 1, 4: 0, 5: 0} 2s
+501 M501_cand38: contradiction {'counts': [645, 1752, 1752, 609, 750, 2814], 'g': 3, 'n0': 103, 'nodes': 202, 'nsol': 0, 'kills': [3, 0, 1, 0, 0, 0]} 1.6s
+  canonical rows per row [609, 2430, 2166, 609, 708, 4362], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (9720, 5832), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 3, 2: 2, 3: 1, 4: 3, 5: 0} 2s
+502 M502_cand38: contradiction {'counts': [609, 2430, 2166, 609, 708, 4362], 'g': 0, 'n0': 103, 'nodes': 197, 'nsol': 0, 'kills': [0, 3, 2, 1, 3, 0]} 1.6s
+  canonical rows per row [735, 1752, 2430, 1272, 798, 2814], gauge row 0, first rows after 6-fold reduction 123
+  half sizes {1: (3240, 17496), 2: (22113, 2916), 3: (8748, 8748), 4: (8748, 7371), 5: (49572, 1944)}
+  first row 0/123 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/123 kills {1: 1, 2: 0, 3: 0, 4: 0, 5: 0} 2s
+503 M503_cand38: contradiction {'counts': [735, 1752, 2430, 1272, 798, 2814], 'g': 0, 'n0': 123, 'nodes': 243, 'nsol': 0, 'kills': [0, 1, 2, 0, 0, 0]} 2.1s
+  canonical rows per row [735, 1488, 1752, 609, 708, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (3888, 11664), 2: (3240, 17496), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 0, 1: 4, 2: 2, 4: 1, 5: 2} 2s
+504 M504_cand38: contradiction {'counts': [735, 1488, 1752, 609, 708, 2814], 'g': 3, 'n0': 103, 'nodes': 195, 'nsol': 0, 'kills': [0, 4, 4, 0, 1, 2]} 1.7s
+  canonical rows per row [735, 1752, 1752, 564, 708, 2814], gauge row 3, first rows after 6-fold reduction 96
+  half sizes {0: (14580, 4860), 1: (18711, 2916), 2: (3240, 17496), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/96 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+505 M505_cand38: contradiction {'counts': [735, 1752, 1752, 564, 708, 2814], 'g': 3, 'n0': 96, 'nodes': 190, 'nsol': 0, 'kills': [0, 2, 0, 0, 0, 0]} 1.6s
+  canonical rows per row [735, 1752, 1752, 621, 750, 4362], gauge row 3, first rows after 6-fold reduction 104
+  half sizes {0: (14580, 4860), 1: (3240, 17496), 2: (3240, 17496), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/104 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {0: 5, 1: 1, 2: 1, 4: 3, 5: 1} 1s
+506 M506_cand38: contradiction {'counts': [735, 1752, 1752, 621, 750, 4362], 'g': 3, 'n0': 104, 'nodes': 197, 'nsol': 0, 'kills': [5, 1, 1, 0, 3, 1]} 1.6s
+  canonical rows per row [870, 1488, 1752, 645, 825, 2814], gauge row 3, first rows after 6-fold reduction 109
+  half sizes {0: (7371, 8748), 1: (3888, 11664), 2: (18711, 2916), 4: (8748, 6237), 5: (49572, 1944)}
+  first row 0/109 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {0: 0, 1: 6, 2: 11, 4: 0, 5: 0} 1s
+507 M507_cand38: contradiction {'counts': [870, 1488, 1752, 645, 825, 2814], 'g': 3, 'n0': 109, 'nodes': 200, 'nsol': 0, 'kills': [0, 6, 12, 0, 0, 0]} 1.5s
+  canonical rows per row [645, 1752, 1488, 870, 825, 2814], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (18711, 2916), 2: (3888, 11664), 3: (7371, 8748), 4: (8748, 6237), 5: (49572, 1944)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 12, 2: 4, 3: 0, 4: 0, 5: 0} 1s
+508 M508_cand38: contradiction {'counts': [645, 1752, 1488, 870, 825, 2814], 'g': 0, 'n0': 109, 'nodes': 200, 'nsol': 0, 'kills': [0, 12, 6, 0, 0, 0]} 1.4s
+  canonical rows per row [609, 1650, 1752, 645, 708, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (5832, 9720), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 1, 2: 1, 3: 0, 4: 0, 5: 1} 2s
+509 M509_cand38: contradiction {'counts': [609, 1650, 1752, 645, 708, 2814], 'g': 0, 'n0': 103, 'nodes': 203, 'nsol': 0, 'kills': [0, 1, 1, 0, 0, 1]} 1.7s
+  canonical rows per row [645, 2430, 2001, 870, 798, 4362], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (7371, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 2, 2: 0, 3: 0, 4: 1, 5: 3} 2s
+510 M510_cand38: contradiction {'counts': [645, 2430, 2001, 870, 798, 4362], 'g': 0, 'n0': 109, 'nodes': 212, 'nsol': 0, 'kills': [0, 2, 0, 0, 1, 3]} 1.7s
+  canonical rows per row [735, 2430, 2001, 609, 711, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (22113, 2916), 2: (3240, 17496), 4: (9720, 5832), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 3, 1: 0, 2: 2, 4: 0, 5: 0} 2s
+511 M511_cand38: contradiction {'counts': [735, 2430, 2001, 609, 711, 2814], 'g': 3, 'n0': 103, 'nodes': 201, 'nsol': 0, 'kills': [3, 0, 2, 0, 0, 0]} 1.7s
+  canonical rows per row [609, 1650, 1752, 609, 711, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (9720, 5832), 4: (9720, 5832), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 4, 2: 0, 3: 2, 4: 1, 5: 1} 2s
+512 M512_cand38: contradiction {'counts': [609, 1650, 1752, 609, 711, 2814], 'g': 0, 'n0': 103, 'nodes': 198, 'nsol': 0, 'kills': [0, 4, 0, 2, 1, 1]} 1.6s
+  canonical rows per row [645, 2430, 2001, 870, 798, 4362], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (7371, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 2, 2: 2, 3: 0, 4: 0, 5: 3} 2s
+513 M513_cand38: contradiction {'counts': [645, 2430, 2001, 870, 798, 4362], 'g': 0, 'n0': 109, 'nodes': 211, 'nsol': 0, 'kills': [0, 2, 2, 0, 0, 3]} 2.0s
+  canonical rows per row [735, 2430, 2001, 609, 711, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (22113, 2916), 2: (3240, 17496), 4: (9720, 5832), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 3, 1: 0, 2: 0, 4: 0, 5: 0} 2s
+514 M514_cand38: contradiction {'counts': [735, 2430, 2001, 609, 711, 2814], 'g': 3, 'n0': 103, 'nodes': 203, 'nsol': 0, 'kills': [3, 0, 0, 0, 0, 0]} 1.7s
+  canonical rows per row [564, 2166, 1752, 735, 825, 4362], gauge row 0, first rows after 6-fold reduction 96
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (14580, 4860), 4: (8748, 6237), 5: (2916, 44226)}
+  first row 0/96 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+515 M515_cand38: contradiction {'counts': [564, 2166, 1752, 735, 825, 4362], 'g': 0, 'n0': 96, 'nodes': 188, 'nsol': 0, 'kills': [0, 2, 1, 0, 1, 0]} 1.5s
+  canonical rows per row [645, 2430, 2001, 870, 798, 4362], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (7371, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 2, 2: 0, 3: 0, 4: 0, 5: 3} 2s
+516 M516_cand38: contradiction {'counts': [645, 2430, 2001, 870, 798, 4362], 'g': 0, 'n0': 109, 'nodes': 212, 'nsol': 0, 'kills': [0, 2, 0, 0, 1, 3]} 1.8s
+  canonical rows per row [621, 1752, 2106, 735, 972, 2814], gauge row 0, first rows after 6-fold reduction 104
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (14580, 4860), 4: (14580, 4860), 5: (49572, 1944)}
+  first row 0/104 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {1: 2, 2: 2, 3: 4, 4: 0, 5: 0} 2s
+517 M517_cand38: contradiction {'counts': [621, 1752, 2106, 735, 972, 2814], 'g': 0, 'n0': 104, 'nodes': 200, 'nsol': 0, 'kills': [0, 2, 2, 4, 0, 0]} 1.8s
+  canonical rows per row [564, 1752, 1752, 735, 708, 2814], gauge row 0, first rows after 6-fold reduction 96
+  half sizes {1: (18711, 2916), 2: (3240, 17496), 3: (14580, 4860), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/96 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+518 M518_cand38: contradiction {'counts': [564, 1752, 1752, 735, 708, 2814], 'g': 0, 'n0': 96, 'nodes': 185, 'nsol': 0, 'kills': [0, 2, 3, 0, 2, 0]} 1.5s
+  canonical rows per row [735, 1650, 1752, 609, 708, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (3240, 17496), 2: (3240, 17496), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 0, 1: 2, 2: 0, 4: 1, 5: 0} 2s
+519 M519_cand38: contradiction {'counts': [735, 1650, 1752, 609, 708, 2814], 'g': 3, 'n0': 103, 'nodes': 201, 'nsol': 0, 'kills': [0, 2, 2, 0, 1, 0]} 1.8s
+  canonical rows per row [609, 2166, 2430, 609, 708, 4362], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (22113, 2916), 3: (9720, 5832), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 1, 2: 0, 3: 1, 4: 1, 5: 0} 2s
+520 M520_cand38: contradiction {'counts': [609, 2166, 2430, 609, 708, 4362], 'g': 0, 'n0': 103, 'nodes': 203, 'nsol': 0, 'kills': [0, 1, 0, 1, 1, 0]} 1.8s
+  canonical rows per row [621, 1752, 2106, 735, 972, 2814], gauge row 0, first rows after 6-fold reduction 104
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (14580, 4860), 4: (14580, 4860), 5: (49572, 1944)}
+  first row 0/104 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {1: 7, 2: 2, 3: 3, 4: 0, 5: 0} 2s
+521 M521_cand38: contradiction {'counts': [621, 1752, 2106, 735, 972, 2814], 'g': 0, 'n0': 104, 'nodes': 195, 'nsol': 0, 'kills': [0, 7, 2, 4, 0, 0]} 1.7s
+  canonical rows per row [564, 2430, 1752, 1272, 798, 4362], gauge row 0, first rows after 6-fold reduction 96
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (8748, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/96 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+522 M522_cand38: contradiction {'counts': [564, 2430, 1752, 1272, 798, 4362], 'g': 0, 'n0': 96, 'nodes': 188, 'nsol': 0, 'kills': [0, 2, 0, 0, 2, 0]} 1.6s
+  canonical rows per row [609, 1752, 1752, 735, 798, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (18711, 2916), 3: (14580, 4860), 4: (8748, 7371), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 1, 2: 2, 3: 1, 4: 3, 5: 3} 2s
+523 M523_cand38: contradiction {'counts': [609, 1752, 1752, 735, 798, 2814], 'g': 0, 'n0': 103, 'nodes': 195, 'nsol': 0, 'kills': [0, 1, 3, 1, 3, 3]} 1.7s
+  canonical rows per row [735, 1752, 1752, 621, 750, 4362], gauge row 3, first rows after 6-fold reduction 104
+  half sizes {0: (14580, 4860), 1: (3240, 17496), 2: (3240, 17496), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/104 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {0: 5, 1: 1, 2: 1, 4: 3, 5: 0} 2s
+524 M524_cand38: contradiction {'counts': [735, 1752, 1752, 621, 750, 4362], 'g': 3, 'n0': 104, 'nodes': 197, 'nsol': 0, 'kills': [5, 1, 1, 0, 3, 1]} 1.6s
+  canonical rows per row [735, 1488, 1752, 609, 750, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (3888, 11664), 2: (3240, 17496), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 1, 1: 4, 2: 6, 4: 2, 5: 1} 1s
+525 M525_cand38: contradiction {'counts': [735, 1488, 1752, 609, 750, 2814], 'g': 3, 'n0': 103, 'nodes': 192, 'nsol': 0, 'kills': [1, 4, 6, 0, 2, 1]} 1.5s
+  canonical rows per row [609, 1752, 1488, 735, 750, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (3888, 11664), 3: (14580, 4860), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 6, 2: 4, 3: 1, 4: 2, 5: 1} 1s
+526 M526_cand38: contradiction {'counts': [609, 1752, 1488, 735, 750, 2814], 'g': 0, 'n0': 103, 'nodes': 192, 'nsol': 0, 'kills': [0, 6, 4, 1, 2, 1]} 1.5s
+  canonical rows per row [621, 1752, 1752, 735, 750, 4362], gauge row 0, first rows after 6-fold reduction 104
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (14580, 4860), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/104 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {1: 2, 2: 1, 3: 4, 4: 3, 5: 1} 2s
+527 M527_cand38: contradiction {'counts': [621, 1752, 1752, 735, 750, 4362], 'g': 0, 'n0': 104, 'nodes': 197, 'nsol': 0, 'kills': [0, 2, 1, 4, 3, 1]} 1.6s
+  canonical rows per row [735, 1752, 1752, 609, 798, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (18711, 2916), 2: (3240, 17496), 4: (8748, 7371), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 1, 1: 3, 2: 1, 4: 3, 5: 3} 2s
+528 M528_cand38: contradiction {'counts': [735, 1752, 1752, 609, 798, 2814], 'g': 3, 'n0': 103, 'nodes': 195, 'nsol': 0, 'kills': [1, 3, 1, 0, 3, 3]} 1.7s
+  canonical rows per row [1272, 1752, 2430, 564, 798, 4362], gauge row 3, first rows after 6-fold reduction 96
+  half sizes {0: (8748, 8748), 1: (3240, 17496), 2: (22113, 2916), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/96 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+529 M529_cand38: contradiction {'counts': [1272, 1752, 2430, 564, 798, 4362], 'g': 3, 'n0': 96, 'nodes': 188, 'nsol': 0, 'kills': [0, 0, 2, 0, 2, 0]} 1.6s
+  canonical rows per row [609, 1752, 1650, 735, 708, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (14580, 4860), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 2, 2: 1, 3: 0, 4: 1, 5: 0} 2s
+530 M530_cand38: contradiction {'counts': [609, 1752, 1650, 735, 708, 2814], 'g': 0, 'n0': 103, 'nodes': 201, 'nsol': 0, 'kills': [0, 2, 2, 0, 1, 0]} 1.7s
+  canonical rows per row [609, 2430, 2166, 609, 708, 4362], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (9720, 5832), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 3, 2: 2, 3: 1, 4: 3, 5: 0} 2s
+531 M531_cand38: contradiction {'counts': [609, 2430, 2166, 609, 708, 4362], 'g': 0, 'n0': 103, 'nodes': 197, 'nsol': 0, 'kills': [0, 3, 2, 1, 3, 0]} 1.6s
+  canonical rows per row [735, 2106, 1752, 621, 972, 2814], gauge row 3, first rows after 6-fold reduction 104
+  half sizes {0: (14580, 4860), 1: (3240, 17496), 2: (3240, 17496), 4: (14580, 4860), 5: (49572, 1944)}
+  first row 0/104 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {0: 4, 1: 2, 2: 6, 4: 0, 5: 0} 2s
+532 M532_cand38: contradiction {'counts': [735, 2106, 1752, 621, 972, 2814], 'g': 3, 'n0': 104, 'nodes': 195, 'nsol': 0, 'kills': [4, 2, 7, 0, 0, 0]} 1.6s
+  canonical rows per row [735, 1752, 1752, 564, 708, 2814], gauge row 3, first rows after 6-fold reduction 96
+  half sizes {0: (14580, 4860), 1: (3240, 17496), 2: (18711, 2916), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/96 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+533 M533_cand38: contradiction {'counts': [735, 1752, 1752, 564, 708, 2814], 'g': 3, 'n0': 96, 'nodes': 185, 'nsol': 0, 'kills': [0, 3, 2, 0, 2, 0]} 1.6s
+  canonical rows per row [735, 2106, 1752, 621, 972, 2814], gauge row 3, first rows after 6-fold reduction 104
+  half sizes {0: (14580, 4860), 1: (3240, 17496), 2: (3240, 17496), 4: (14580, 4860), 5: (49572, 1944)}
+  first row 0/104 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {0: 4, 1: 2, 2: 2, 4: 0, 5: 0} 2s
+534 M534_cand38: contradiction {'counts': [735, 2106, 1752, 621, 972, 2814], 'g': 3, 'n0': 104, 'nodes': 200, 'nsol': 0, 'kills': [4, 2, 2, 0, 0, 0]} 1.7s
+  canonical rows per row [609, 1752, 1488, 735, 708, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (3888, 11664), 3: (14580, 4860), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 4, 2: 4, 3: 0, 4: 1, 5: 2} 2s
+535 M535_cand38: contradiction {'counts': [609, 1752, 1488, 735, 708, 2814], 'g': 0, 'n0': 103, 'nodes': 195, 'nsol': 0, 'kills': [0, 4, 4, 0, 1, 2]} 1.6s
+  canonical rows per row [564, 1752, 1752, 735, 708, 2814], gauge row 0, first rows after 6-fold reduction 96
+  half sizes {1: (3240, 17496), 2: (18711, 2916), 3: (14580, 4860), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/96 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+536 M536_cand38: contradiction {'counts': [564, 1752, 1752, 735, 708, 2814], 'g': 0, 'n0': 96, 'nodes': 190, 'nsol': 0, 'kills': [0, 0, 2, 0, 0, 0]} 1.7s
+  canonical rows per row [621, 1752, 1752, 735, 750, 4362], gauge row 0, first rows after 6-fold reduction 104
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (14580, 4860), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/104 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {1: 1, 2: 1, 3: 5, 4: 3, 5: 1} 2s
+537 M537_cand38: contradiction {'counts': [621, 1752, 1752, 735, 750, 4362], 'g': 0, 'n0': 104, 'nodes': 197, 'nsol': 0, 'kills': [0, 1, 1, 5, 3, 1]} 1.6s
+  canonical rows per row [645, 2430, 2001, 870, 798, 4362], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (7371, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 2, 2: 0, 3: 0, 4: 1, 5: 3} 2s
+538 M538_cand38: contradiction {'counts': [645, 2430, 2001, 870, 798, 4362], 'g': 0, 'n0': 109, 'nodes': 212, 'nsol': 0, 'kills': [0, 2, 0, 0, 1, 3]} 1.8s
+  canonical rows per row [564, 2166, 1752, 735, 825, 4362], gauge row 0, first rows after 6-fold reduction 96
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (14580, 4860), 4: (8748, 6237), 5: (2916, 44226)}
+  first row 0/96 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+539 M539_cand38: contradiction {'counts': [564, 2166, 1752, 735, 825, 4362], 'g': 0, 'n0': 96, 'nodes': 188, 'nsol': 0, 'kills': [0, 2, 1, 0, 1, 0]} 1.5s
+  canonical rows per row [870, 1488, 1752, 645, 825, 2814], gauge row 3, first rows after 6-fold reduction 109
+  half sizes {0: (7371, 8748), 1: (3888, 11664), 2: (18711, 2916), 4: (8748, 6237), 5: (49572, 1944)}
+  first row 0/109 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {0: 0, 1: 6, 2: 11, 4: 0, 5: 0} 1s
+540 M540_cand38: contradiction {'counts': [870, 1488, 1752, 645, 825, 2814], 'g': 3, 'n0': 109, 'nodes': 200, 'nsol': 0, 'kills': [0, 6, 12, 0, 0, 0]} 1.5s
+  canonical rows per row [645, 1752, 1488, 870, 825, 2814], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (18711, 2916), 2: (3888, 11664), 3: (7371, 8748), 4: (8748, 6237), 5: (49572, 1944)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 12, 2: 6, 3: 0, 4: 0, 5: 0} 1s
+541 M541_cand38: contradiction {'counts': [645, 1752, 1488, 870, 825, 2814], 'g': 0, 'n0': 109, 'nodes': 200, 'nsol': 0, 'kills': [0, 12, 6, 0, 0, 0]} 1.6s
+  canonical rows per row [645, 2430, 2001, 870, 798, 4362], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (7371, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 2, 2: 2, 3: 0, 4: 0, 5: 3} 2s
+542 M542_cand38: contradiction {'counts': [645, 2430, 2001, 870, 798, 4362], 'g': 0, 'n0': 109, 'nodes': 211, 'nsol': 0, 'kills': [0, 2, 2, 0, 0, 3]} 1.8s
+  canonical rows per row [735, 2430, 2001, 609, 711, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (22113, 2916), 2: (3240, 17496), 4: (9720, 5832), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 3, 1: 0, 2: 0, 4: 0, 5: 0} 2s
+543 M543_cand38: contradiction {'counts': [735, 2430, 2001, 609, 711, 2814], 'g': 3, 'n0': 103, 'nodes': 203, 'nsol': 0, 'kills': [3, 0, 0, 0, 0, 0]} 1.8s
+  canonical rows per row [645, 2430, 2001, 870, 798, 4362], gauge row 0, first rows after 6-fold reduction 109
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (7371, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/109 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/109 kills {1: 2, 2: 0, 3: 0, 4: 0, 5: 3} 2s
+544 M544_cand38: contradiction {'counts': [645, 2430, 2001, 870, 798, 4362], 'g': 0, 'n0': 109, 'nodes': 212, 'nsol': 0, 'kills': [0, 2, 0, 0, 1, 3]} 1.8s
+  canonical rows per row [609, 1650, 1752, 645, 708, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (5832, 9720), 4: (5832, 9720), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 1, 2: 0, 3: 0, 4: 0, 5: 1} 2s
+545 M545_cand38: contradiction {'counts': [609, 1650, 1752, 645, 708, 2814], 'g': 0, 'n0': 103, 'nodes': 203, 'nsol': 0, 'kills': [0, 1, 1, 0, 0, 1]} 1.6s
+  canonical rows per row [735, 2430, 2001, 609, 711, 2814], gauge row 3, first rows after 6-fold reduction 103
+  half sizes {0: (14580, 4860), 1: (22113, 2916), 2: (3240, 17496), 4: (9720, 5832), 5: (49572, 1944)}
+  first row 0/103 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {0: 3, 1: 0, 2: 2, 4: 0, 5: 0} 2s
+546 M546_cand38: contradiction {'counts': [735, 2430, 2001, 609, 711, 2814], 'g': 3, 'n0': 103, 'nodes': 201, 'nsol': 0, 'kills': [3, 0, 2, 0, 0, 0]} 1.7s
+  canonical rows per row [609, 1650, 1752, 609, 711, 2814], gauge row 0, first rows after 6-fold reduction 103
+  half sizes {1: (3240, 17496), 2: (3240, 17496), 3: (9720, 5832), 4: (9720, 5832), 5: (49572, 1944)}
+  first row 0/103 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+  first row 100/103 kills {1: 4, 2: 0, 3: 2, 4: 1, 5: 1} 2s
+547 M547_cand38: contradiction {'counts': [609, 1650, 1752, 609, 711, 2814], 'g': 0, 'n0': 103, 'nodes': 198, 'nsol': 0, 'kills': [0, 4, 0, 2, 1, 1]} 1.7s
+  canonical rows per row [564, 2430, 1752, 1272, 798, 4362], gauge row 0, first rows after 6-fold reduction 96
+  half sizes {1: (22113, 2916), 2: (3240, 17496), 3: (8748, 8748), 4: (8748, 7371), 5: (2916, 44226)}
+  first row 0/96 kills {1: 0, 2: 0, 3: 0, 4: 0, 5: 0} 0s
+548 M548_cand38: contradiction {'counts': [564, 2430, 1752, 1272, 798, 4362], 'g': 0, 'n0': 96, 'nodes': 188, 'nsol': 0, 'kills': [0, 2, 0, 0, 2, 0]} 1.6s
+  canonical rows per row [735, 1752, 1752, 621, 750, 4362], gauge row 3, first rows after 6-fold reduction 104
+  half sizes {0: (14580, 4860), 1: (3240, 17496), 2: (3240, 17496), 4: (5832, 9720), 5: (2916, 44226)}
+  first row 0/104 kills {0: 0, 1: 0, 2: 0, 4: 0, 5: 0} 0s
+  first row 100/104 kills {0: 5, 1: 1, 2: 1, 4: 3, 5: 1} 2s
+549 M549_cand38: contradiction {'counts': [735, 1752, 1752, 621, 750, 4362], 'g': 3, 'n0': 104, 'nodes': 197, 'nsol': 0, 'kills': [5, 1, 1, 0, 3, 1]} 1.7s

@@ -1,0 +1,2 @@
+task 28 nodes 252430429 sols 0 19820.6s
+done N=21 m=4 f=1 sym=1 fano=1 nodes=268057544 sols=0 19973.4s stages: 32 1 0 0 0 0 0

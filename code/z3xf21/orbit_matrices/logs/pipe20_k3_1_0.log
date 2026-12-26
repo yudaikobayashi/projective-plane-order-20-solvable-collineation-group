@@ -1,0 +1,426 @@
+priority class = 0x40 (pid 27364), n = 20, already done 0
+0 cand0_cls0: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.04s kills 54 55 0 0 0 0
+priority class = 0x40 (pid 36288), n = 20, already done 1
+1 cand0_cls1: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 51 0 0 0 0 52
+priority class = 0x40 (pid 39180), n = 20, already done 2
+2 cand0_cls2: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.04s kills 53 2 0 0 0 54
+priority class = 0x40 (pid 48928), n = 20, already done 3
+3 cand0_cls3: contradiction nsol 0 nodes 123 firstrows 123 check -1 0.05s kills 62 0 0 0 0 61
+priority class = 0x40 (pid 20600), n = 20, already done 4
+4 cand0_cls4: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.04s kills 48 0 0 0 1 47
+priority class = 0x40 (pid 46756), n = 20, already done 5
+5 cand0_cls5: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.04s kills 48 0 0 0 0 48
+priority class = 0x40 (pid 42076), n = 20, already done 0
+0 cand1_cls0: contradiction nsol 0 nodes 123 firstrows 123 check -1 0.04s kills 61 62 0 0 0 0
+priority class = 0x40 (pid 47144), n = 20, already done 1
+1 cand1_cls1: contradiction nsol 0 nodes 123 firstrows 123 check -1 0.04s kills 62 61 0 0 0 0
+priority class = 0x40 (pid 41812), n = 20, already done 2
+2 cand1_cls2: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.06s kills 51 51 0 0 0 1
+priority class = 0x40 (pid 18992), n = 20, already done 3
+3 cand1_cls3: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 54 55 0 0 0 0
+priority class = 0x40 (pid 48788), n = 20, already done 4
+4 cand1_cls4: contradiction nsol 0 nodes 97 firstrows 97 check -1 0.03s kills 0 48 0 0 0 49
+priority class = 0x40 (pid 33540), n = 20, already done 5
+5 cand1_cls5: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 54 54 0 0 0 1
+priority class = 0x40 (pid 20948), n = 20, already done 6
+6 cand1_cls6: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 52 0 0 0 51
+priority class = 0x40 (pid 15048), n = 20, already done 0
+0 cand2_cls0: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 59 0 0 60 0 0
+priority class = 0x40 (pid 43844), n = 20, already done 1
+1 cand2_cls1: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.04s kills 59 0 0 60 0 0
+priority class = 0x40 (pid 38668), n = 20, already done 2
+2 cand2_cls2: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 59 0 0 60 0 0
+priority class = 0x40 (pid 46056), n = 20, already done 3
+3 cand2_cls3: contradiction nsol 0 nodes 127 firstrows 127 check -1 0.04s kills 64 0 62 0 1 0
+priority class = 0x40 (pid 43256), n = 20, already done 4
+4 cand2_cls4: contradiction nsol 0 nodes 127 firstrows 127 check -1 0.04s kills 63 0 0 63 1 0
+priority class = 0x40 (pid 22456), n = 20, already done 5
+5 cand2_cls5: contradiction nsol 0 nodes 127 firstrows 127 check -1 0.04s kills 63 0 0 63 1 0
+priority class = 0x40 (pid 43260), n = 20, already done 6
+6 cand2_cls6: contradiction nsol 0 nodes 100 firstrows 100 check -1 0.03s kills 0 0 50 50 0 0
+priority class = 0x40 (pid 39624), n = 20, already done 0
+0 cand3_cls0: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 31376), n = 20, already done 1
+1 cand3_cls1: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.04s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 18124), n = 20, already done 2
+2 cand3_cls2: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 40896), n = 20, already done 3
+3 cand3_cls3: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 52 0 0
+priority class = 0x40 (pid 45360), n = 20, already done 4
+4 cand3_cls4: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 52 0 0
+priority class = 0x40 (pid 45436), n = 20, already done 5
+5 cand3_cls5: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 52 0 0
+priority class = 0x40 (pid 47668), n = 20, already done 6
+6 cand3_cls6: contradiction nsol 0 nodes 97 firstrows 97 check -1 0.02s kills 0 48 49 0 0 0
+priority class = 0x40 (pid 25456), n = 20, already done 7
+7 cand3_cls7: contradiction nsol 0 nodes 97 firstrows 97 check -1 0.03s kills 0 49 0 48 0 0
+priority class = 0x40 (pid 12384), n = 20, already done 8
+8 cand3_cls8: contradiction nsol 0 nodes 97 firstrows 97 check -1 0.03s kills 0 49 0 48 0 0
+priority class = 0x40 (pid 48380), n = 20, already done 9
+9 cand3_cls9: contradiction nsol 0 nodes 100 firstrows 100 check -1 0.03s kills 1 0 50 49 0 0
+priority class = 0x40 (pid 21656), n = 20, already done 0
+0 cand4_cls0: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 60 0 0 59 0 0
+priority class = 0x40 (pid 48852), n = 20, already done 1
+1 cand4_cls1: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 59 0 59 0 0 1
+priority class = 0x40 (pid 8208), n = 20, already done 2
+2 cand4_cls2: contradiction nsol 0 nodes 121 firstrows 121 check -1 0.03s kills 61 0 60 0 0 0
+priority class = 0x40 (pid 46680), n = 20, already done 3
+3 cand4_cls3: contradiction nsol 0 nodes 133 firstrows 133 check -1 0.04s kills 66 0 66 0 1 0
+priority class = 0x40 (pid 1728), n = 20, already done 4
+4 cand4_cls4: contradiction nsol 0 nodes 121 firstrows 121 check -1 0.03s kills 60 0 61 0 0 0
+priority class = 0x40 (pid 4032), n = 20, already done 5
+5 cand4_cls5: contradiction nsol 0 nodes 121 firstrows 121 check -1 0.03s kills 60 0 0 60 1 0
+priority class = 0x40 (pid 7712), n = 20, already done 6
+6 cand4_cls6: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 59 0 0 58 2 0
+priority class = 0x40 (pid 38680), n = 20, already done 7
+7 cand4_cls7: contradiction nsol 0 nodes 121 firstrows 121 check -1 0.03s kills 60 0 0 61 0 0
+priority class = 0x40 (pid 41016), n = 20, already done 8
+8 cand4_cls8: contradiction nsol 0 nodes 121 firstrows 121 check -1 0.03s kills 60 0 0 61 0 0
+priority class = 0x40 (pid 5112), n = 20, already done 0
+0 cand6_cls0: contradiction nsol 0 nodes 127 firstrows 127 check -1 0.04s kills 64 0 63 0 0 0
+priority class = 0x40 (pid 8848), n = 20, already done 1
+1 cand6_cls1: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 52 51 0
+priority class = 0x40 (pid 24440), n = 20, already done 2
+2 cand6_cls2: contradiction nsol 0 nodes 102 firstrows 102 check -1 0.02s kills 51 0 0 51 0 0
+priority class = 0x40 (pid 23472), n = 20, already done 3
+3 cand6_cls3: contradiction nsol 0 nodes 146 firstrows 146 check -1 0.04s kills 73 0 0 73 0 0
+priority class = 0x40 (pid 48428), n = 20, already done 4
+4 cand6_cls4: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 33220), n = 20, already done 5
+5 cand6_cls5: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.02s kills 51 0 0 53 0 0
+priority class = 0x40 (pid 11860), n = 20, already done 6
+6 cand6_cls6: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.02s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 37032), n = 20, already done 7
+7 cand6_cls7: contradiction nsol 0 nodes 102 firstrows 102 check -1 0.02s kills 51 0 0 51 0 0
+priority class = 0x40 (pid 47984), n = 20, already done 8
+8 cand6_cls8: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 11196), n = 20, already done 9
+9 cand6_cls9: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.02s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 4396), n = 20, already done 0
+0 cand7_cls0: contradiction nsol 0 nodes 127 firstrows 127 check -1 0.04s kills 64 0 63 0 0 0
+priority class = 0x40 (pid 20400), n = 20, already done 1
+1 cand7_cls1: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 52 51 0
+priority class = 0x40 (pid 46812), n = 20, already done 2
+2 cand7_cls2: contradiction nsol 0 nodes 102 firstrows 102 check -1 0.02s kills 51 0 0 51 0 0
+priority class = 0x40 (pid 12692), n = 20, already done 3
+3 cand7_cls3: contradiction nsol 0 nodes 146 firstrows 146 check -1 0.04s kills 73 0 0 73 0 0
+priority class = 0x40 (pid 4064), n = 20, already done 4
+4 cand7_cls4: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 48996), n = 20, already done 5
+5 cand7_cls5: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 51 0 0 53 0 0
+priority class = 0x40 (pid 47024), n = 20, already done 6
+6 cand7_cls6: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 17960), n = 20, already done 7
+7 cand7_cls7: contradiction nsol 0 nodes 102 firstrows 102 check -1 0.03s kills 51 0 0 51 0 0
+priority class = 0x40 (pid 48772), n = 20, already done 8
+8 cand7_cls8: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.17s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 11664), n = 20, already done 9
+9 cand7_cls9: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.04s kills 52 0 0 51 0 0
+priority class = 0x40 (pid 46072), n = 20, already done 0
+0 cand8_cls0: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 0 35 0 0 34
+priority class = 0x40 (pid 30228), n = 20, already done 1
+1 cand8_cls1: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 0 34 0 0 35
+priority class = 0x40 (pid 38092), n = 20, already done 2
+2 cand8_cls2: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 34 0 33 0 2 0
+priority class = 0x40 (pid 19952), n = 20, already done 3
+3 cand8_cls3: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.02s kills 39 0 0 0 0 39
+priority class = 0x40 (pid 21076), n = 20, already done 4
+4 cand8_cls4: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.03s kills 0 0 0 0 33 33
+priority class = 0x40 (pid 10264), n = 20, already done 5
+5 cand8_cls5: contradiction nsol 0 nodes 72 firstrows 72 check -1 0.03s kills 0 0 36 0 0 36
+priority class = 0x40 (pid 3656), n = 20, already done 6
+6 cand8_cls6: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.02s kills 0 0 39 0 39 0
+priority class = 0x40 (pid 35432), n = 20, already done 0
+0 cand9_cls0: contradiction nsol 0 nodes 53 firstrows 53 check -1 0.02s kills 0 26 0 0 26 1
+priority class = 0x40 (pid 37924), n = 20, already done 1
+1 cand9_cls1: contradiction nsol 0 nodes 53 firstrows 53 check -1 0.02s kills 0 26 0 0 27 0
+priority class = 0x40 (pid 45176), n = 20, already done 2
+2 cand9_cls2: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.03s kills 0 35 0 0 0 34
+priority class = 0x40 (pid 11656), n = 20, already done 3
+3 cand9_cls3: contradiction nsol 0 nodes 72 firstrows 72 check -1 0.03s kills 0 36 0 0 0 36
+priority class = 0x40 (pid 7160), n = 20, already done 4
+4 cand9_cls4: contradiction nsol 0 nodes 83 firstrows 83 check -1 0.03s kills 0 42 0 0 41 0
+priority class = 0x40 (pid 43764), n = 20, already done 5
+5 cand9_cls5: contradiction nsol 0 nodes 83 firstrows 83 check -1 0.02s kills 0 41 0 0 2 40
+priority class = 0x40 (pid 35992), n = 20, already done 6
+6 cand9_cls6: contradiction nsol 0 nodes 83 firstrows 83 check -1 0.03s kills 0 41 41 0 0 1
+priority class = 0x40 (pid 13332), n = 20, already done 7
+7 cand9_cls7: contradiction nsol 0 nodes 83 firstrows 83 check -1 0.02s kills 0 41 41 0 1 0
+priority class = 0x40 (pid 16448), n = 20, already done 8
+8 cand9_cls8: contradiction nsol 0 nodes 83 firstrows 83 check -1 0.03s kills 0 41 41 0 1 0
+priority class = 0x40 (pid 8660), n = 20, already done 0
+0 cand11_cls0: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.02s kills 0 39 0 0 0 39
+priority class = 0x40 (pid 20476), n = 20, already done 1
+1 cand11_cls1: contradiction nsol 0 nodes 90 firstrows 90 check -1 0.03s kills 0 46 0 44 0 0
+priority class = 0x40 (pid 29308), n = 20, already done 2
+2 cand11_cls2: contradiction nsol 0 nodes 73 firstrows 73 check -1 0.02s kills 0 36 0 0 0 37
+priority class = 0x40 (pid 5184), n = 20, already done 3
+3 cand11_cls3: contradiction nsol 0 nodes 73 firstrows 73 check -1 0.02s kills 0 36 0 0 0 37
+priority class = 0x40 (pid 48088), n = 20, already done 4
+4 cand11_cls4: contradiction nsol 0 nodes 73 firstrows 73 check -1 0.02s kills 0 36 0 0 0 37
+priority class = 0x40 (pid 33484), n = 20, already done 5
+5 cand11_cls5: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.02s kills 39 0 0 0 0 39
+priority class = 0x40 (pid 26504), n = 20, already done 6
+6 cand11_cls6: contradiction nsol 0 nodes 75 firstrows 75 check -1 0.02s kills 0 38 1 0 0 36
+priority class = 0x40 (pid 47764), n = 20, already done 7
+7 cand11_cls7: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 1 0 34 0 34
+priority class = 0x40 (pid 48964), n = 20, already done 8
+8 cand11_cls8: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.03s kills 0 0 0 35 0 34
+priority class = 0x40 (pid 592), n = 20, already done 9
+9 cand11_cls9: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 0 34 0 0 35
+priority class = 0x40 (pid 21812), n = 20, already done 0
+0 cand12_cls0: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 32 0 33 1 0 0
+priority class = 0x40 (pid 11232), n = 20, already done 1
+1 cand12_cls1: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 33 0 32 1 0 0
+priority class = 0x40 (pid 46400), n = 20, already done 2
+2 cand12_cls2: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 33 0 32 1 0 0
+priority class = 0x40 (pid 49080), n = 20, already done 3
+3 cand12_cls3: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 32 0 33 1 0 0
+priority class = 0x40 (pid 43856), n = 20, already done 4
+4 cand12_cls4: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 32 0 33 1 0 0
+priority class = 0x40 (pid 33560), n = 20, already done 5
+5 cand12_cls5: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 33 0 32 1 0 0
+priority class = 0x40 (pid 32444), n = 20, already done 6
+6 cand12_cls6: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 0 35 34 0 0
+priority class = 0x40 (pid 47824), n = 20, already done 0
+0 cand13_cls0: contradiction nsol 0 nodes 55 firstrows 55 check -1 0.01s kills 28 0 0 27 0 0
+priority class = 0x40 (pid 11980), n = 20, already done 1
+1 cand13_cls1: contradiction nsol 0 nodes 55 firstrows 55 check -1 0.02s kills 28 0 0 27 0 0
+priority class = 0x40 (pid 41040), n = 20, already done 2
+2 cand13_cls2: contradiction nsol 0 nodes 63 firstrows 63 check -1 0.02s kills 32 0 0 31 0 0
+priority class = 0x40 (pid 21032), n = 20, already done 3
+3 cand13_cls3: contradiction nsol 0 nodes 63 firstrows 63 check -1 0.02s kills 30 0 31 2 0 0
+priority class = 0x40 (pid 42968), n = 20, already done 4
+4 cand13_cls4: contradiction nsol 0 nodes 63 firstrows 63 check -1 0.02s kills 30 0 31 2 0 0
+priority class = 0x40 (pid 48816), n = 20, already done 5
+5 cand13_cls5: contradiction nsol 0 nodes 63 firstrows 63 check -1 0.02s kills 30 0 31 2 0 0
+priority class = 0x40 (pid 552), n = 20, already done 6
+6 cand13_cls6: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 0 34 35 0 0
+priority class = 0x40 (pid 37424), n = 20, already done 7
+7 cand13_cls7: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 0 35 34 0 0
+priority class = 0x40 (pid 28628), n = 20, already done 8
+8 cand13_cls8: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 0 0 35 34 0 0
+priority class = 0x40 (pid 24456), n = 20, already done 9
+9 cand13_cls9: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 34 0 35 0 0 0
+priority class = 0x40 (pid 3992), n = 20, already done 0
+0 cand14_cls0: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.03s kills 0 39 0 0 0 39
+priority class = 0x40 (pid 47836), n = 20, already done 1
+1 cand14_cls1: contradiction nsol 0 nodes 90 firstrows 90 check -1 0.03s kills 0 46 0 44 0 0
+priority class = 0x40 (pid 10396), n = 20, already done 2
+2 cand14_cls2: contradiction nsol 0 nodes 73 firstrows 73 check -1 0.03s kills 0 36 0 0 0 37
+priority class = 0x40 (pid 44092), n = 20, already done 3
+3 cand14_cls3: contradiction nsol 0 nodes 73 firstrows 73 check -1 0.03s kills 0 36 0 0 0 37
+priority class = 0x40 (pid 3832), n = 20, already done 4
+4 cand14_cls4: contradiction nsol 0 nodes 73 firstrows 73 check -1 0.03s kills 0 36 0 0 0 37
+priority class = 0x40 (pid 20348), n = 20, already done 5
+5 cand14_cls5: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.02s kills 39 0 0 0 0 39
+priority class = 0x40 (pid 21912), n = 20, already done 6
+6 cand14_cls6: contradiction nsol 0 nodes 75 firstrows 75 check -1 0.02s kills 0 38 1 0 0 36
+priority class = 0x40 (pid 48664), n = 20, already done 7
+7 cand14_cls7: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.03s kills 0 1 0 34 0 34
+priority class = 0x40 (pid 22896), n = 20, already done 8
+8 cand14_cls8: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.03s kills 0 0 0 35 0 34
+priority class = 0x40 (pid 26320), n = 20, already done 9
+9 cand14_cls9: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.03s kills 0 0 34 0 0 35
+priority class = 0x40 (pid 35092), n = 20, already done 0
+0 cand17_cls0: contradiction nsol 0 nodes 60 firstrows 60 check -1 0.02s kills 0 30 0 0 30 0
+priority class = 0x40 (pid 40564), n = 20, already done 1
+1 cand17_cls1: contradiction nsol 0 nodes 63 firstrows 63 check -1 0.02s kills 0 0 31 32 0 0
+priority class = 0x40 (pid 48940), n = 20, already done 2
+2 cand17_cls2: contradiction nsol 0 nodes 63 firstrows 63 check -1 0.02s kills 0 0 31 0 0 32
+priority class = 0x40 (pid 39216), n = 20, already done 0
+0 cand18_cls0: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 0 33 32 0 1 0
+priority class = 0x40 (pid 33860), n = 20, already done 1
+1 cand18_cls1: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.03s kills 33 0 2 0 0 34
+priority class = 0x40 (pid 5712), n = 20, already done 0
+0 cand22_cls0: contradiction nsol 0 nodes 75 firstrows 75 check -1 0.02s kills 38 37 0 0 0 0
+priority class = 0x40 (pid 46540), n = 20, already done 1
+1 cand22_cls1: contradiction nsol 0 nodes 75 firstrows 75 check -1 0.02s kills 37 37 0 1 0 0
+priority class = 0x40 (pid 48464), n = 20, already done 0
+0 cand23_cls0: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 34 0 0 0 1 34
+priority class = 0x40 (pid 31504), n = 20, already done 0
+0 cand24_cls0: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.02s kills 39 39 0 0 0 0
+priority class = 0x40 (pid 35324), n = 20, already done 0
+0 cand25_cls0: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.02s kills 34 0 0 0 1 34
+priority class = 0x40 (pid 32208), n = 20, already done 0
+0 cand26_cls0: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 0 0 33 0 33 0
+priority class = 0x40 (pid 45804), n = 20, already done 0
+0 cand27_cls0: contradiction nsol 0 nodes 178 firstrows 178 check -1 0.04s kills 0 0 96 82 0 0
+priority class = 0x40 (pid 9700), n = 20, already done 1
+1 cand27_cls1: contradiction nsol 0 nodes 182 firstrows 182 check -1 0.03s kills 0 89 93 0 0 0
+priority class = 0x40 (pid 27024), n = 20, already done 0
+0 cand30_cls0: contradiction nsol 0 nodes 75 firstrows 75 check -1 0.03s kills 38 37 0 0 0 0
+priority class = 0x40 (pid 45580), n = 20, already done 1
+1 cand30_cls1: contradiction nsol 0 nodes 75 firstrows 75 check -1 0.02s kills 37 37 0 1 0 0
+priority class = 0x40 (pid 40184), n = 20, already done 0
+0 cand31_cls0: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.03s kills 0 33 32 0 1 0
+priority class = 0x40 (pid 30608), n = 20, already done 1
+1 cand31_cls1: contradiction nsol 0 nodes 69 firstrows 69 check -1 0.03s kills 33 0 2 0 0 34
+priority class = 0x40 (pid 5864), n = 20, already done 0
+0 cand33_cls0: contradiction nsol 0 nodes 66 firstrows 66 check -1 0.02s kills 0 0 33 0 33 0
+priority class = 0x40 (pid 34296), n = 20, already done 0
+0 cand35_cls0: contradiction nsol 0 nodes 78 firstrows 78 check -1 0.02s kills 39 39 0 0 0 0
+priority class = 0x40 (pid 5604), n = 20, already done 0
+0 cand37_cls0: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 8), n = 20, already done 1
+1 cand37_cls1: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 16556), n = 20, already done 2
+2 cand37_cls2: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 48 0 0 0 48 0
+priority class = 0x40 (pid 19856), n = 20, already done 3
+3 cand37_cls3: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 42640), n = 20, already done 4
+4 cand37_cls4: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 52 51 0
+priority class = 0x40 (pid 17520), n = 20, already done 5
+5 cand37_cls5: contradiction nsol 0 nodes 123 firstrows 123 check -1 0.04s kills 0 0 0 61 62 0
+priority class = 0x40 (pid 8356), n = 20, already done 6
+6 cand37_cls6: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 48656), n = 20, already done 7
+7 cand37_cls7: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 48 0 0 0 48 0
+priority class = 0x40 (pid 18940), n = 20, already done 8
+8 cand37_cls8: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 20268), n = 20, already done 9
+9 cand37_cls9: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 0 52 0
+priority class = 0x40 (pid 29664), n = 20, already done 10
+10 cand37_cls10: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 0 52 0
+priority class = 0x40 (pid 10132), n = 20, already done 11
+11 cand37_cls11: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 55 0 0 0 54 0
+priority class = 0x40 (pid 5804), n = 20, already done 12
+12 cand37_cls12: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 1 0 51 51 0
+priority class = 0x40 (pid 28508), n = 20, already done 13
+13 cand37_cls13: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.04s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 35244), n = 20, already done 14
+14 cand37_cls14: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.04s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 11360), n = 20, already done 15
+15 cand37_cls15: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 5324), n = 20, already done 16
+16 cand37_cls16: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 51 0 1 0 51 0
+priority class = 0x40 (pid 19088), n = 20, already done 17
+17 cand37_cls17: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 46232), n = 20, already done 18
+18 cand37_cls18: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.02s kills 0 1 0 51 51 0
+priority class = 0x40 (pid 25820), n = 20, already done 19
+19 cand37_cls19: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 46424), n = 20, already done 20
+20 cand37_cls20: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 0 1 0 52 51 0
+priority class = 0x40 (pid 15544), n = 20, already done 21
+21 cand37_cls21: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 0 1 0 51 52 0
+priority class = 0x40 (pid 47708), n = 20, already done 22
+22 cand37_cls22: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 19768), n = 20, already done 23
+23 cand37_cls23: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.04s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 14776), n = 20, already done 24
+24 cand37_cls24: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 6604), n = 20, already done 25
+25 cand37_cls25: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 12424), n = 20, already done 0
+0 cand38_cls0: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.02s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 31388), n = 20, already done 1
+1 cand38_cls1: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 30632), n = 20, already done 2
+2 cand38_cls2: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 48 0 0 0 48 0
+priority class = 0x40 (pid 48060), n = 20, already done 3
+3 cand38_cls3: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 46020), n = 20, already done 4
+4 cand38_cls4: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 52 51 0
+priority class = 0x40 (pid 8276), n = 20, already done 5
+5 cand38_cls5: contradiction nsol 0 nodes 123 firstrows 123 check -1 0.04s kills 0 0 0 61 62 0
+priority class = 0x40 (pid 27836), n = 20, already done 6
+6 cand38_cls6: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 13256), n = 20, already done 7
+7 cand38_cls7: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 48 0 0 0 48 0
+priority class = 0x40 (pid 26440), n = 20, already done 8
+8 cand38_cls8: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.02s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 48248), n = 20, already done 9
+9 cand38_cls9: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 0 52 0
+priority class = 0x40 (pid 14668), n = 20, already done 10
+10 cand38_cls10: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 0 52 0
+priority class = 0x40 (pid 25972), n = 20, already done 11
+11 cand38_cls11: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 55 0 0 0 54 0
+priority class = 0x40 (pid 43712), n = 20, already done 12
+12 cand38_cls12: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 1 0 51 51 0
+priority class = 0x40 (pid 13000), n = 20, already done 13
+13 cand38_cls13: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 6340), n = 20, already done 14
+14 cand38_cls14: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 41000), n = 20, already done 15
+15 cand38_cls15: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 36812), n = 20, already done 16
+16 cand38_cls16: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 51 0 1 0 51 0
+priority class = 0x40 (pid 37580), n = 20, already done 17
+17 cand38_cls17: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 11200), n = 20, already done 18
+18 cand38_cls18: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 1 0 51 51 0
+priority class = 0x40 (pid 46708), n = 20, already done 19
+19 cand38_cls19: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 42860), n = 20, already done 20
+20 cand38_cls20: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 0 1 0 52 51 0
+priority class = 0x40 (pid 2804), n = 20, already done 21
+21 cand38_cls21: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.04s kills 0 1 0 51 52 0
+priority class = 0x40 (pid 49116), n = 20, already done 22
+22 cand38_cls22: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 1816), n = 20, already done 23
+23 cand38_cls23: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 31452), n = 20, already done 24
+24 cand38_cls24: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 7924), n = 20, already done 25
+25 cand38_cls25: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 30304), n = 20, already done 0
+0 cand39_cls0: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 0 0 0 59 60 0
+priority class = 0x40 (pid 37876), n = 20, already done 1
+1 cand39_cls1: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 0 0 60 0 59 0
+priority class = 0x40 (pid 2672), n = 20, already done 2
+2 cand39_cls2: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.03s kills 60 0 0 59 0 0
+priority class = 0x40 (pid 18096), n = 20, already done 3
+3 cand39_cls3: contradiction nsol 0 nodes 119 firstrows 119 check -1 0.04s kills 58 0 0 59 2 0
+priority class = 0x40 (pid 34676), n = 20, already done 0
+0 cand40_cls0: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.02s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 36024), n = 20, already done 1
+1 cand40_cls1: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 23284), n = 20, already done 2
+2 cand40_cls2: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 48 0 0 0 48 0
+priority class = 0x40 (pid 6732), n = 20, already done 3
+3 cand40_cls3: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 33500), n = 20, already done 4
+4 cand40_cls4: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.02s kills 0 0 0 52 51 0
+priority class = 0x40 (pid 48556), n = 20, already done 5
+5 cand40_cls5: contradiction nsol 0 nodes 123 firstrows 123 check -1 0.04s kills 0 0 0 61 62 0
+priority class = 0x40 (pid 15248), n = 20, already done 6
+6 cand40_cls6: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 28724), n = 20, already done 7
+7 cand40_cls7: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 48 0 0 0 48 0
+priority class = 0x40 (pid 15836), n = 20, already done 8
+8 cand40_cls8: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.02s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 6408), n = 20, already done 9
+9 cand40_cls9: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 52 0 0 0 52 0
+priority class = 0x40 (pid 6816), n = 20, already done 10
+10 cand40_cls10: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.04s kills 52 0 0 0 52 0
+priority class = 0x40 (pid 49104), n = 20, already done 11
+11 cand40_cls11: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.04s kills 55 0 0 0 54 0
+priority class = 0x40 (pid 45392), n = 20, already done 12
+12 cand40_cls12: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 1 0 51 51 0
+priority class = 0x40 (pid 48676), n = 20, already done 13
+13 cand40_cls13: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.04s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 48844), n = 20, already done 14
+14 cand40_cls14: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.03s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 7184), n = 20, already done 15
+15 cand40_cls15: contradiction nsol 0 nodes 109 firstrows 109 check -1 0.04s kills 0 0 1 54 54 0
+priority class = 0x40 (pid 29012), n = 20, already done 16
+16 cand40_cls16: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 51 0 1 0 51 0
+priority class = 0x40 (pid 6156), n = 20, already done 17
+17 cand40_cls17: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 25312), n = 20, already done 18
+18 cand40_cls18: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 1 0 51 51 0
+priority class = 0x40 (pid 48324), n = 20, already done 19
+19 cand40_cls19: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 45556), n = 20, already done 20
+20 cand40_cls20: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 0 1 0 52 51 0
+priority class = 0x40 (pid 1576), n = 20, already done 21
+21 cand40_cls21: contradiction nsol 0 nodes 104 firstrows 104 check -1 0.03s kills 0 1 0 51 52 0
+priority class = 0x40 (pid 48588), n = 20, already done 22
+22 cand40_cls22: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
+priority class = 0x40 (pid 40200), n = 20, already done 23
+23 cand40_cls23: contradiction nsol 0 nodes 96 firstrows 96 check -1 0.03s kills 0 0 0 48 48 0
+priority class = 0x40 (pid 18816), n = 20, already done 24
+24 cand40_cls24: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 0 0 0 51 52 0
+priority class = 0x40 (pid 17844), n = 20, already done 25
+25 cand40_cls25: contradiction nsol 0 nodes 103 firstrows 103 check -1 0.03s kills 52 0 0 0 51 0
