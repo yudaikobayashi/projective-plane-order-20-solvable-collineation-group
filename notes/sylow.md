@@ -183,7 +183,7 @@ Consequences (Lemma 2 gives the moved counts: 420 or 414 for order 3, 420 for or
   - the 8 elements of T ∖ {1}: 3 each (L₀ ∩ F only), total 24;
   - an element g ∉ T fixes no point of L₀ ∩ F. If g has order 9, then g³ ∈ T ∖ {1} fixes none of the 18 points, so g fixes 0. If g has order 3 and Fano type, it fixes 3 points of its fixed line L₀. If antiflag type, 0.
   - So 81 = 21 + 24 + 3a, where a is the number of Fano-type elements outside T: **a = 12**.
-- S has at least 8 + 12 = 20 elements of order 3. Z₉ ⋊ Z₃ has only 8. So **S ≅ 3^{1+2}_+** (exponent 3), T ≅ Z₃², and the other 6 elements outside T have order 3, fix no point of L₀, hence are of antiflag type (P₀, L₀).
+- S has at least 12 elements of order 3 (those outside T of Fano type). The other non-abelian group of order 27, Z₉ ⋊ Z₃, has only 8. So **S ≅ 3^{1+2}_+** (exponent 3), T ≅ Z₃², and the other 6 elements outside T have order 3, fix no point of L₀, hence are of antiflag type (P₀, L₀).
 - Each element of T ∖ {1} fixes F pointwise and has f ∈ {1, 7}, so its fixed structure is exactly F.
 
 In particular there is no abelian Sylow 3-subgroup of order 27, and Syl₃ ∈ {1, Z₃, Z₉, Z₃², 3^{1+2}_+}. ∎

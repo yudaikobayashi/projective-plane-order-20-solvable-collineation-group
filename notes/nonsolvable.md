@@ -51,10 +51,12 @@
   - 2² · 3² · 5 · 7 · 19 if X/R ≅ A₅ (60 = 2² · 3 · 5);
   - 2 · 3² · 5² · 19 if X/R ≅ PSL(2, 7) (168 = 2³ · 3 · 7);
   - 2 · 3 · 5² · 19 if X/R ≅ PSL(2, 8) (504 = 2³ · 3² · 7).
-- So each chief factor is Z_p (p ∈ {2, 3, 5, 7, 19}), Z₂², Z₃² or Z₅². Their automorphism groups GL(1, p), GL(2, 2), GL(2, 3), GL(2, 5) are solvable.
-- X is perfect, so its image in a solvable group is trivial: X acts trivially on every chief factor in R.
+- So each chief factor is Z_p (p ∈ {2, 3, 5, 7, 19}), Z₂², Z₃² or Z₅², and Z₅² can occur only if X/R is PSL(2, 7) or PSL(2, 8) (for X/R ≅ A₅ the 5-part of |R| is at most 5).
+- **X acts trivially on every chief factor in R.** Let N be the kernel of the action of X on a chief factor, and suppose N ≠ X. Then N ≤ R: otherwise NR = X (X/R is simple), and X/N ≅ R/(R ∩ N) would be solvable and perfect, hence trivial. So X/N has the quotient X/R, and |X/R| divides |X/N|.
+  - Z_p, Z₂², Z₃²: the automorphism groups GL(1, p), GL(2, 2), GL(2, 3) are solvable, but X/N is perfect and non-trivial. Contradiction.
+  - Z₅²: GL(2, 5) is not solvable (it contains SL(2, 5)), so this case needs the order: |GL(2, 5)| = 480 is not divisible by 7, but |X/R| ∈ {168, 504} is. Contradiction.
 - So X, acting on R by conjugation, stabilises a normal series of R with trivial action on the factors. By the stability-group theorem (Kaloujnine; P. Hall) the image of X in Aut(R) is nilpotent. It is also perfect, so it is trivial. So **X centralises R**.
-- (Here the Sylow bounds matter: with a 5-part 5³, GL(3, 5) ⊇ A₅ would allow a non-trivial action; with a 19-part 19², GL(2, 19) ⊇ SL(2, 5) would.)
+- (Here the Sylow bounds matter: with a 5-part 5³, GL(3, 5) ⊇ A₅ would allow a non-trivial action; with a 19-part 19², GL(2, 19) ⊇ SL(2, 5) would. For X/R ≅ A₅ a chief factor Z₅² would also allow one, through SL(2, 5) ≤ GL(2, 5); it is excluded because 5³ ∤ |G|.)
 
 **Step 3: the possible X.** X is a perfect central extension of X/R, hence a quotient of its Schur cover. The Schur multipliers of A₅, PSL(2, 7), PSL(2, 8) are Z₂, Z₂, 1. So X ∈ {A₅, SL(2, 5), PSL(2, 7), SL(2, 7), PSL(2, 8)}.
 - A₅, PSL(2, 7), PSL(2, 8): Theorem N1.
