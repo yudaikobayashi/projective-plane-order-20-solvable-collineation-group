@@ -1,0 +1,5 @@
+40a: compositions 126 solutions of (sum p^2+q^2=26, sum pq=5): 0
+D10 partitions with self<=4: 57340 rows (pairs, sum = 4): 707250 labelled rows: 10056600000
+Z10 partitions with self<=4: 69380 rows (pairs, sum = 4): 4577250 labelled rows: 64301400000
+40c m=8: rows compatible with row 1: 1777864  (/8 = 222233.0)
+40c m=10: rows compatible with row 1: 221276608  (/8 = 27659576.0)

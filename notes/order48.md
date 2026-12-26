@@ -6,20 +6,21 @@
 
 **Proposition 40a** (§5, by hand). If H ≤ Aut Π has order 40 and τ ∈ H has order 5, then a_τ ∈ {0, 4} (τ fixes 1 + 5a_τ points; [`order4.md`](order4.md) §4 gives a_τ ∈ {0, 2, 4}). This removes one of the three cases of order 40; the other two are not settled here. (Later: they are, Theorem 40 of [`order40.md`](order40.md).)
 
-| part | method | confidence |
-|---|---|---|
-| the model (§1, §2) | by hand, derived twice independently; checked on PG(2, 16) | 93% |
-| no array (§3) | computer, two independent programs (C++ and Rust, different normal forms and splits); the number of rows also in Python | 97% |
-| Theorem 48 (with Theorem C of [`order4.md`](order4.md) and §6 of [`charparity2.md`](charparity2.md)) | | 90% |
-| Proposition 40a | by hand, derived twice; exhaustive check of the last step | 95% |
+| part | method |
+|---|---|
+| the model (§1, §2) | by hand; checked on PG(2, 16) |
+| no array (§3) | computer, two independent programs (C++ and Rust, different normal forms and splits); the number of rows also in Python |
+| Theorem 48 | the two parts above, with Theorem C of [`order4.md`](order4.md) and Lemma 16.1 of [`charparity2.md`](charparity2.md) |
+| Proposition 40a | by hand; exhaustive check of the last step |
 
 ## 1. Setting
 
 Let G = S ⋊ ⟨ρ⟩ with S ≅ Z₄ × Z₄ and ρ of order 3 acting without fixed points on S. Put Ω = Ω₁(S) ≅ Z₂² and K = G/Ω ≅ A₄ (ρ acts non-trivially on Ω ≅ S/2S, since the kernel of GL(2, Z/4) → GL(2, 2) is a 2-group).
 
 - By Theorem C6 of [`order4.md`](order4.md), all involutions are (C, ℓ)-elations with one centre C and axis ℓ, Ω ≤ E(C, ℓ), and G fixes the flag (C, ℓ).
-- By §6 of [`charparity2.md`](charparity2.md) (Lemma 16.1), ℓ ∖ {C} is one orbit of length 12 (stabiliser Ω) and two of length 4 (stabiliser Ω ⋊ Z₃ ≅ A₄); dually for the lines ≠ ℓ through C.
-- Off ℓ: 7 regular point orbits and 4 orbits of length 16 (stabiliser Z₃); dually for lines not through C.
+- By Lemma 16.1 of [`charparity2.md`](charparity2.md), the stabiliser in S of a point R ∈ ℓ ∖ {C} has order ≤ 4; it contains Ω, so it is Ω. Hence the stabiliser of R in K has order 1 or 3, the K-orbits on ℓ ∖ {C} have length 12 or 4, and 20 = 12 + 4 + 4 or 4 · 5. An orbit of length 4 contains exactly one fixed point of ρ (the stabilisers of its points are the four Sylow 3-subgroups of K), an orbit of length 12 none; so ρ fixes f = 2 or f = 5 points of ℓ ∖ {C}.
+- **f = 2.** ρ fixes at least 2 of the 20 lines ≠ ℓ through C (20 ≡ 2 mod 3), and on such a line m at least 2 of the 20 points ≠ C. Two of these points and two fixed points of ℓ ∖ {C} form a quadrangle, so the fixed points and lines of ρ form a subplane, of order q with q + 1 = f + 1 (the fixed points on ℓ). By Bruck's bound (q² = 20 or q² + q ≤ 20), q = 5 is impossible. So **q = 2: ρ fixes a Fano subplane**, ℓ ∖ {C} is one orbit of length 12 (stabiliser Ω) and two of length 4 (stabiliser Ω ⋊ Z₃ ≅ A₄), and dually for the lines ≠ ℓ through C. (This is the shape of §6 of [`charparity2.md`](charparity2.md).)
+- Off ℓ: 7 regular point orbits and 4 orbits of length 16 (stabiliser Z₃); dually for lines not through C. (Not used below.)
 
 **Classes.** A point class is an Ω-orbit of points off ℓ (4 points on one line through C, 5 classes on each such line); a line class is an Ω-orbit of lines not through C (4 lines through one point of ℓ, 5 classes through each point R ≠ C of ℓ).
 - For a line m ≠ ℓ through C and R ∈ ℓ ∖ {C}, joining with R gives a bijection β_{m,R} from the 5 point classes on m to the 5 line classes through R.
@@ -27,7 +28,7 @@ Let G = S ⋊ ⟨ρ⟩ with S ≅ Z₄ × Z₄ and ρ of order 3 acting without 
 
 So the classes form a symmetric transversal design STD₄[20; 5] on which K acts.
 
-**Line classes through a point of a short orbit.** Let R_a be a point of a short orbit on ℓ, fixed by ρ. ρ fixes C and two points of ℓ ∖ {C}, and dually two lines ≠ ℓ through C. On a short line through C fixed by ρ it fixes 2 or 5 points off ℓ, and dually. Two such lines with 2 fixed points each would give a quadrangle, so the fixed structure of ρ is a subplane of order q with q + 1 ∈ {3, 6}. By Bruck's bound q² ≤ 20, q = 2 (Fano). Hence **ρ acts on the 5 line classes through R_a as 3 + 1 + 1**: three classes in one regular K-orbit, and two fixed ones.
+**Line classes through a point of a short orbit.** Let R_a be a point of a short orbit on ℓ, fixed by ρ. As Fix(ρ) is a Fano subplane, ρ fixes exactly 2 of the 20 lines ≠ ℓ through R_a. The stabiliser Ω ⋊ ⟨ρ⟩ ≅ A₄ of R_a permutes the 5 line classes through R_a through ⟨ρ⟩. If ρ fixes a class, Ω ⋊ ⟨ρ⟩ acts on its 4 lines as A₄ on 4 points and ρ fixes exactly one of them; if not, ρ fixes none of its lines. So ρ fixes exactly 2 classes: **ρ acts on the 5 line classes through R_a as 3 + 1 + 1**: three classes in one regular K-orbit, and two fixed ones.
 
 The K-orbits of line classes are: 5 regular ones through the long orbit of ℓ; for each short orbit, one regular orbit and two of length 4. That gives 7 · 12 + 4 · 4 = 100.
 
@@ -89,16 +90,16 @@ The {2, 3}-groups of order 36 (Corollary 11.3 of [`charparity.md`](charparity.md
 Let H ≤ Aut Π have order 40. By Theorem C of [`order4.md`](order4.md) the Sylow 2-subgroup is S ≅ Z₄ × Z₂; Ω = Ω₁(S) ≅ Z₂² consists of (c, l)-elations, H is semiregular off l (Corollary A2), and S/Ω is semiregular on l ∖ {c} and on the lines ≠ l through c (§4 there, which also gives a_τ ∈ {0, 2, 4}). Let τ have order 5 and suppose a_τ = 2, i.e. τ fixes c and exactly 10 points of l ∖ {c}.
 
 Put T = ⟨τ⟩Ω (order 20, index 2) and take s ∈ H ∖ T (order 4, s² ∈ Ω).
-1. The 10 points of l ∖ {c} not fixed by τ form two T-orbits of length 5, exchanged by s (s cannot preserve an orbit of length 5 of τ, since S/Ω is semiregular on l ∖ {c}). Dually for lines through c.
+1. The 10 points of l ∖ {c} not fixed by τ form two T-orbits of length 5, exchanged by s (s cannot preserve an orbit of length 5 of τ, since S/Ω is semiregular on l ∖ {c}). Dually, τ fixes 10 lines ≠ l through c, and the other 10 form two T-orbits of length 5, exchanged by s.
 2. For R ∈ l fixed by τ, T is regular on the 20 lines ≠ l through R (H is semiregular on lines not through c). So **a line through R meets each T-orbit of points off l in exactly one point**.
 3. Let m₀ be a line through c not fixed by τ, x ∈ m₀ ∖ {c}, X = Tx (20 points, 4 on each of 5 lines through c). Let R₀ be a point of l ∖ {c} not fixed by τ, L̄₁, …, L̄₅ the Ω-classes of lines through R₀, p_j the number of points of X on a line of L̄_j and q_j that on a line of s⁻¹L̄_j. Then Σ p_j = Σ q_j = 5.
 4. The 320 ordered pairs (y, y′) in X on different lines through c are joined by lines not through c, which by 2 pass through a point of l ∖ {c} not fixed by τ. Counting over the two orbits: 20 Σ p_j(p_j − 1) + 20 Σ q_j(q_j − 1) = 320, so **Σ p_j² + Σ q_j² = 26**.
-5. The 400 ordered pairs between X and sX: 200 of them are joined through the 10 points fixed by τ (by 2), the other 200 through the points not fixed. With s² ∈ Ω this gives 40 Σ p_j q_j = 200, so **Σ p_j q_j = 5**.
-6. With a_j = p_j + q_j and d_j = p_j − q_j: Σ a_j = 10, Σ a_j² = 36, Σ d_j = 0, Σ d_j² = 16, d_j ≡ a_j (mod 2). The only solutions of Σ a = 10, Σ a² = 36 are (4, 4, 2, 0, 0) and (5, 3, 1, 1, 0) up to order. In the first, the d_j are even with d_j² ∈ {0, 4, 16}, so Σ d² = 16 forces one d = ±4 and Σ d ≠ 0. In the second, four d_j are odd, so Σ d² ≡ 4 (mod 8). Contradiction. ∎
+5. sX is a T-orbit on the other five lines (by 1), so the 400 ordered pairs between X and sX are joined by lines not through c. 200 of them are joined through the 10 points fixed by τ (by 2: 20 lines through each, one pair on each), the other 200 through the points not fixed. A line of L̄_j has p_j points of X and q_j points of sX; a line of s⁻¹L̄_j has q_j points of X and, as s² ∈ Ω, p_j points of sX. This gives 40 Σ p_j q_j = 200, so **Σ p_j q_j = 5**.
+6. With a_j = p_j + q_j and d_j = p_j − q_j: Σ a_j = 10, Σ a_j² = 36, Σ d_j = 0, Σ d_j² = 16, d_j ≡ a_j (mod 2). The only solutions of Σ a = 10, Σ a² = 36 are (4, 4, 2, 0, 0) and (5, 3, 1, 1, 0) up to order. In the first, the d_j are even with d_j² ∈ {0, 4, 16} and d_j = 0 where a_j = 0 (|d_j| ≤ a_j), so at most three d_j are non-zero and Σ d² = 16 forces one d = ±4, the others 0, and Σ d ≠ 0. In the second, four d_j are odd, so Σ d² ≡ 4 (mod 8). Contradiction. ∎
 
-An exhaustive check over all pairs of compositions (p, q) of 5 into 5 parts finds no solution of Σ p² + Σ q² = 26, Σ pq = 5.
+An exhaustive check over all 126² pairs of compositions (p, q) of 5 into 5 parts finds no solution of Σ p² + Σ q² = 26, Σ pq = 5 ([`code/order40/audit_checks.py`](../code/order40/audit_checks.py)).
 
 ## References
 
 - [`order4.md`](order4.md) (Corollary A2, Theorem C, §4), [`charparity.md`](charparity.md) (Corollary 11.3), [`charparity2.md`](charparity2.md) (Lemma 16.1, Corollary 16.2a, §6), [`h100c.md`](h100c.md).
-- R. H. Bruck, Difference sets in a finite group, Trans. Amer. Math. Soc. 78 (1955) 464–481 (the bound m² ≤ n for subplanes).
+- R. H. Bruck, Difference sets in a finite group, Trans. Amer. Math. Soc. 78 (1955) 464–481 (a proper subplane of order m of a plane of order n has m² = n or m² + m ≤ n).

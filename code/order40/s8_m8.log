@@ -1,0 +1,17 @@
+automorphisms 8, reps 0 2
+shift orbits on cells: 2
+rows compatible with row 1 (first cell normalised): 222233
+classes of row 2: 132
+class 20/132, max rows so far 8
+class 40/132, max rows so far 8
+class 60/132, max rows so far 8
+class 80/132, max rows so far 8
+class 100/132, max rows so far 8
+class 120/132, max rows so far 8
+FINAL: classes 132, max number of mutually compatible rows 8 (8 needed), classes reaching 8: 43
+  max rows 3 : 8 classes
+  max rows 4 : 12 classes
+  max rows 5 : 36 classes
+  max rows 6 : 18 classes
+  max rows 7 : 15 classes
+  max rows 8 : 43 classes
