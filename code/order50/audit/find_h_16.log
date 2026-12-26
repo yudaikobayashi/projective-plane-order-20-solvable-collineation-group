@@ -1,0 +1,75 @@
+perms built 2s
+c ('d', 1) good 1567 hist fixed c-lines [(0, 1008), (2, 256), (4, 288), (16, 15)]
+  round 0 subgroups 208 -> 328 found32 0 3s
+  round 1 subgroups 328 -> 192 found32 192 3s
+  round 2 subgroups 192 -> 0 found32 384 3s
+c ('d', 1) abelian order-32 semiregular: 192 of HQ shape: 192 with >1 distinct stabiliser: 192
+c ('d', 2) good 159 hist fixed c-lines [(4, 144), (16, 15)]
+  round 0 subgroups 72 -> 84 found32 0 4s
+  round 1 subgroups 84 -> 48 found32 48 4s
+  round 2 subgroups 48 -> 0 found32 96 4s
+c ('d', 2) abelian order-32 semiregular: 48 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('d', 3) good 159 hist fixed c-lines [(4, 144), (16, 15)]
+  round 0 subgroups 72 -> 84 found32 0 4s
+  round 1 subgroups 84 -> 48 found32 48 4s
+  round 2 subgroups 48 -> 0 found32 96 4s
+c ('d', 3) abelian order-32 semiregular: 48 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('d', 4) good 159 hist fixed c-lines [(4, 144), (16, 15)]
+  round 0 subgroups 72 -> 84 found32 0 4s
+  round 1 subgroups 84 -> 48 found32 48 4s
+  round 2 subgroups 48 -> 0 found32 96 4s
+c ('d', 4) abelian order-32 semiregular: 48 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('d', 5) good 159 hist fixed c-lines [(4, 144), (16, 15)]
+  round 0 subgroups 72 -> 84 found32 0 4s
+  round 1 subgroups 84 -> 48 found32 48 4s
+  round 2 subgroups 48 -> 0 found32 96 4s
+c ('d', 5) abelian order-32 semiregular: 48 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 2) good 191 hist fixed c-lines [(2, 128), (4, 48), (16, 15)]
+  round 0 subgroups 56 -> 44 found32 0 4s
+  round 1 subgroups 44 -> 0 found32 0 4s
+c ('m', 2) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 3) good 191 hist fixed c-lines [(2, 128), (4, 48), (16, 15)]
+  round 0 subgroups 56 -> 44 found32 0 4s
+  round 1 subgroups 44 -> 0 found32 0 4s
+c ('m', 3) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 4) good 191 hist fixed c-lines [(2, 128), (4, 48), (16, 15)]
+  round 0 subgroups 56 -> 44 found32 0 4s
+  round 1 subgroups 44 -> 0 found32 0 4s
+c ('m', 4) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 5) good 191 hist fixed c-lines [(2, 128), (4, 48), (16, 15)]
+  round 0 subgroups 56 -> 44 found32 0 4s
+  round 1 subgroups 44 -> 0 found32 0 4s
+c ('m', 5) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 8) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 8) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 9) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 9) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 10) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 10) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 11) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 11) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 12) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 12) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 13) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 13) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 14) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 14) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+c ('m', 15) good 63 hist fixed c-lines [(4, 48), (16, 15)]
+  round 0 subgroups 24 -> 12 found32 0 4s
+  round 1 subgroups 12 -> 0 found32 0 4s
+c ('m', 15) abelian order-32 semiregular: 0 of HQ shape: 0 with >1 distinct stabiliser: 0
+total HQ-shape groups 192 with distinct stabilisers 192

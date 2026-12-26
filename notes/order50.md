@@ -4,13 +4,12 @@
 
 With Theorem 40 of [`order40.md`](order40.md) (no subgroup of order 40), a {2, 5}-subgroup of Aut Π has order ≤ 25. **Hence either Aut Π ≅ Z₁₉, or |Aut Π| ≤ 27** (see the README for the other cases).
 
-| part | method | confidence |
+| part | method | checked by |
 |---|---|---|
-| the five groups and which hand result removes which (§1) | by hand | 96% |
-| Theorem E: no subgroup of order 50 containing an elation subgroup of order 5 (§2) | by hand (model) + computer: three implementations (two written separately, one without look-ahead) with identical node counts at every depth; controls PG(2, 8), PG(2, 16) | 92% |
-| Lemma 31: Z₅ × Z₁₀ is not of type (3, 1, 0, 0, 0, 0) (§3.2) | by hand; also by two computations | 95% |
-| types (2, 2), (2, 1, 1), (1, 1, 1, 1) of Z₅ × Z₁₀ (§3) | by hand (model HQ) + computer, two independent programs (Python/C++ over H/U and lifted; Rust directly over H, different normal forms and splits); controls PG(2, 8) | 90% |
-| Theorem 50 | | 88% |
+| the five groups and which hand result removes which (§1) | by hand | re-derived line by line (§5) |
+| Theorem E: no subgroup of order 50 containing an elation subgroup of order 5 (§2) | by hand (model) + computer | four implementations (three earlier ones, one written for the audit, §5); controls PG(2, 8), PG(2, 16); second proof by Theorem E25 |
+| Lemma 31: Z₅ × Z₁₀ is not of type (3, 1, 0, 0, 0, 0) (§3.2) | by hand | re-derived line by line; three programs also find no row 1 |
+| types (2, 2), (2, 1, 1), (1, 1, 1, 1) of Z₅ × Z₁₀ (§3) | by hand (model HQ) + computer | program 1, program 2 (written separately) and the audit programs of §5 (own count of the rows 1, which confirms the list of program 2; own searches for rows 2 and 3); the same classes of pairs (row 1, row 2) in all three; controls PG(2, 8) and, for the equations with W′_b ≠ W, the Hall plane of order 16 |
 
 ## 1. The groups of order 50
 
@@ -38,7 +37,7 @@ The list of groups is the standard one: P is Z₂₅ or Z₅², and an involutio
 
 The image under z̄ ↦ 1 (the "support", a subset S of Z₅ per cell) gives a Hadamard matrix of order 20 on which Z₅ acts freely (blocks [[S, Sᶜ], [Sᶜ, S]]); the image under z̄ ↦ −1 gives an 8 × 8 matrix F over Z[x]/(x⁵ − 1) with F F* = 20 I, whose entries have coefficients ±1 on the support and 0 off it.
 
-**Computation.** Stage 1 (supports): with row 1 normalised by column operations to ({0}, {0}, {0, 1}, {0, 2}), there are 120,000 rows, 46 rows orthogonal to row 1 up to translation and complement, and **18 four-row support arrays** (three implementations agree; ordered triples 108,000 = 18 · 6 · 10³). Stage 2 (signs): for each of the 18, a search over sign vectors row by row, with the gauge (z̄-translations of rows and columns) fixed by a spanning forest. **No array in any of the 18 cases.** A second implementation (cyclic correlations in Z[x]/(x⁵ − 1), another gauge, stage 1 recounted from the definition) and a version without look-ahead give **identical numbers of nodes at every depth** for all 18 cases (at most 4 mutually compatible rows; 8 are needed).
+**Computation.** Stage 1 (supports): with row 1 normalised by column operations to ({0}, {0}, {0, 1}, {0, 2}), there are 120,000 rows, 46 rows orthogonal to row 1 up to translation and complement, and **18 four-row support arrays** (three implementations agree; ordered triples 108,000 = 18 · 6 · 10³). Stage 2 (signs): for each of the 18, a search over sign vectors row by row, with the gauge (z̄-translations of rows and columns) fixed by a spanning forest. **No array in any of the 18 cases.** A second implementation (cyclic correlations in Z[x]/(x⁵ − 1), another gauge, stage 1 recounted from the definition) and a version without look-ahead give **identical numbers of nodes at every depth** for all 18 cases (the search without look-ahead never places more than 4 of the 8 rows). A fourth implementation, written for the audit of 2026-12-27 from the model alone (`code/order50/audit/thmE.py`), finds the same 120,000 rows, 46 rows and 18 support arrays, the same numbers of sign vectors per row (221 for the gauged first row, 28,288 for each other row) and no array (in the natural order of the rows it never places more than 4).
 
 **Controls.** Fourteen real configurations of the same shape (E(c, l) ∩ H = U × ⟨z⟩, H/(U⟨z⟩) free on the lines through c, two z̄-orbits on each such line) in PG(2, 8) (H̄ = Z₄, Z₂²) and PG(2, 16) (four abelian groups of order 8): the real arrays satisfy (i)–(iii), the supports satisfy the stage-1 equations, and the same search finds the real array (after gauge fixing) among its solutions.
 
@@ -48,7 +47,7 @@ The image under z̄ ↦ 1 (the "support", a subset S of Z₅ per cell) gives a H
 
 ### 3.1 Model HQ
 
-H = P × ⟨z⟩, P = Z₅², z a (c, l)-elation. Each U_j (j = 1..6) fixes 1 + 5a_j lines through c and 1 + 5a_j points of l (all fixed points of an element of order 5 lie on l, and the count of lines is the same by Proposition 2's argument), so the 20 lines ≠ l through c form 4 orbits of length 5 and U_j is the P-stabiliser of exactly a_j of them; **the same sequence occurs for the points of l ∖ {c}**.
+H = P × ⟨z⟩, P = Z₅², z a (c, l)-elation. Each U_j (j = 1..6) fixes 1 + 5a_j lines through c and 1 + 5a_j points of l (all fixed points of an element of order 5 lie on l and all its fixed lines pass through c, and a collineation fixes as many lines as points), so the 20 lines ≠ l through c form 4 orbits of length 5 and U_j is the P-stabiliser of exactly a_j of them; **the same sequence occurs for the points of l ∖ {c}**.
 
 Fix one orbit of lines through c, m₀ in it, W = H_{m₀} = U × ⟨z⟩ (a_U ≥ 1). Let x₁, x₂ represent the two W-orbits on m₀ ∖ {c}. Let R_b (b = 1..4) represent the orbits on l ∖ {c}, W′_b = H_{R_b}, and L_(b,1), L_(b,2) the two W′_b-orbits of lines ≠ l through R_b (these 8 lines represent the H-orbits of lines not through c). Put D_(ε,j) = {h ∈ H : h x_ε ∈ L_j}. Then
 
@@ -59,7 +58,7 @@ Fix one orbit of lines through c, m₀ in it, W = H_{m₀} = U × ⟨z⟩ (a_U �
 
 Sizes: each block b has |D_(1,(b,1))| + |D_(1,(b,2))| = 5 and Σ_j |D_(1,j)|² = 60, so two blocks have sizes (1, 4) and two (2, 3).
 
-**Symmetries used.** Translation of a column pair (L_(b,1) → hL_(b,1), L_(b,2) → hwL_(b,2), w ∈ W′_b); W-translation of row 2 alone; exchange of β inside a block; permutation of blocks with the same W′_b; automorphisms of H fixing U (they act on the other five subgroups of order 5 as AGL(1, 5), sharply 2-transitively). So the sequence of subgroups at the four blocks, seen from an orbit with a_U = α, is unique for each type: (3,1) from α = 1: U, V, V, V; (2,2) from α = 2: U, U, V, V; (2,1,1) from α = 1: U, V, V, V′; (1,1,1,1) from α = 1: U, V, V′, V″. Every type contains an orbit with the α used here.
+**Symmetries used.** Translation of a column pair (L_(b,1) → hL_(b,1), L_(b,2) → hwL_(b,2), w ∈ W′_b); W-translation of row 2 alone; exchange of β inside a block; permutation of blocks with the same W′_b; automorphisms of H fixing U (the equations involve only H, W, the W′_b and ⟨z⟩, and z is the only involution of H; these automorphisms act on the other five subgroups of order 5 as AGL(1, 5), sharply 2-transitively). So the sequence of subgroups at the four blocks, seen from an orbit with a_U = α, is unique for each type: (3,1) from α = 1: U, V, V, V; (2,2) from α = 2: U, U, V, V; (2,1,1) from α = 1: U, V, V, V′; (1,1,1,1) from α = 1: U, V, V′, V″. Every type contains an orbit with the α used here.
 
 ### 3.2 Lemma 31 (type (3, 1))
 
@@ -96,12 +95,35 @@ Both programs of §3.3 confirm that there is no row 1 for this type. *Note (2026
 | (2,1,1), α = 1 | 224,256 | 128 | 1,752 | 14 | 14 | **0** |
 | (1,1,1,1), α = 1 | 214,016 | 128 | 1,672 | 10 | 10 | **0** |
 
-Comparison: up to column translation, program 2 has 1,792 = 56 · 32 and 1,280 = 40 · 32 rows 1 with a row 2 for (2,1,1) and (1,1,1,1), the same ratio 32 for both types (program 1 divides by a further symmetry of order 32); each such row 1 has one W-class of rows 2 in both programs. The final count 0 agrees for every type.
+For (2,1,1) and (1,1,1,1) every orbit of rows 1 under the symmetry group is regular; for (2,2) there are 734 regular orbits and 12 orbits of length 512, so the 134 pairs of (2,2) form 126 classes under all symmetries of §3.1 (8 classes are listed twice).
 
-**Controls.** PG(2, 8): all 294 abelian groups of order 8 fixing a flag, semiregular off the axis, with stabilisers of order 4 on the lines through c and the points of l (the same 4 blocks × 2 rows shape); 100 real arrays were built from them. In all 100, the real rows 1, 2, 3 satisfy the equations and are found by program 2 along the same path as for n = 20 (after normalisation); there are 384 rows 3 in each case. Program 1 was checked on 16 + 12 PG(2, 8) configurations in the same way. *Limitation:* in a Desarguesian plane every stabiliser of a line through c equals H ∩ E(c, l), so the V-blocks (W′_b ≠ W) have no positive control; this part rests on the hand derivation and on the definition-based checking functions.
+**Comparison of the two programs** (audit of 2026-12-27, `code/order50/audit/canon.cpp`, `prep.py`). Every pair (row 1, row 2) of both programs was checked against (i), (ii), (iii) from the definition and brought to one normal form (the lexicographic minimum under column-pair translations, β-exchanges, block permutations, the automorphisms of §3.1 and the W-translation of row 2). The classes are the same in both programs:
+
+| type | pairs of program 1 (all W-translates) | pairs of program 2 | classes (equal sets) |
+|---|---|---|---|
+| (2,1,1) | 560 | 14 | 14 |
+| (1,1,1,1) | 400 | 10 | 10 |
+| (2,2) | 29,440 | 134 | 126 |
+
+The final count 0 of rows 3 agrees for every type.
+
+**Controls.** PG(2, 8): all 294 abelian groups of order 8 fixing a flag, semiregular off the axis, with stabilisers of order 4 on the lines through c and the points of l (the same 4 blocks × 2 rows shape); 100 real arrays were built from them. In all 100, the real rows 1, 2, 3 satisfy the equations and are found by program 2 along the same path as for n = 20 (after normalisation); there are 384 rows 3 in each case. Program 1 was checked on 16 + 12 PG(2, 8) configurations in the same way. In a Desarguesian plane every stabiliser of a line through c equals H ∩ E(c, l), so these controls contain no V-block (W′_b ≠ W). For the equations with W′_b ≠ W there is a control in the **Hall plane of order 16** (`code/order50/audit/hall16.py`, `find_h.py`, `ctrl_eq.py`): its 2-group of order 4096 contains 192 abelian groups H of order 16 fixing a flag (c, l), semiregular off l and on the lines not through c, generated from an element that fixes some but not all lines through c; the stabilisers of the lines through c and of the points of l have orders 4, 8, 16 and differ from each other. For all 192 the arrays D built from the plane satisfy (i), (ii), (iii) (in the general form: one row for each W_k-orbit on m_k ∖ {c}, one column for each W′_b-orbit of lines through R_b), 15,552 pairs (row, block) with W′_b ≠ W_k among them. That plane has no such group of order 32 with all stabilisers of order 8, so the searches themselves have no control of exactly the shape 4 blocks × 2 rows with a V-block; in program 2, in the audit programs and in the checking functions the group W′_b is an arbitrary subgroup read from the configuration, with no separate case for V-blocks.
 
 ## 4. Proof of Theorem 50
 
 By §1 the only groups not removed by hand are Z₅₀, Z₅ × D₁₀ and Z₅ × Z₁₀; Theorem E removes the first two and the type (4, 0, 0, 0, 0, 0) of the third; Lemma 31 removes type (3, 1); §3 removes (2, 2), (2, 1, 1), (1, 1, 1, 1). These are all the types allowed by Proposition 2. ∎
+
+## 5. Audit of 2026-12-27
+
+The note was re-derived line by line (the list of groups, the model of §2, the model HQ with its sizes and symmetries, Lemma 31), and the computations of §3 were repeated by a third set of programs written from §3.1 alone (`code/order50/audit/`, log `audit.log`):
+
+- `row1count.cpp` counts the rows 1 from the definition: 0 for (3,1), and 757,760, 224,256, 214,016 up to column-pair translation for (2,2), (2,1,1), (1,1,1,1), as in program 2. (A fourth and a fifth count, in Python and C#, made on 2026-12-24 for a re-computation that was not finished, give the same numbers.)
+- `orbits.cpp`: every row of the list of program 2 satisfies the equations, the rows are pairwise different modulo translation, and their number is the number above, so the list is complete; its orbits under the symmetries are 746, 1,752, 1,672, each containing exactly one representative of program 2.
+- `row2a.cpp` (plain depth-first search): rows 2 for all representatives; 52, 14, 10 representatives have a row 2, with 134, 14, 10 pairs; the classes are those of programs 1 and 2 (`canon.cpp`).
+- `row3a.cpp` (the five elements of a block chosen coset by coset of W′_b): no row 3 for any of the 134 + 14 + 10 pairs; on three PG(2, 8) controls it finds 384 rows 3, the real one among them.
+- `thmE.py`: the computation of Theorem E (§2).
+- `hall16.py`, `find_h.py`, `ctrl_eq.py`: the control with W′_b ≠ W (§3.3).
+
+Each run takes at most a few minutes. Theorem 50 uses, from the other notes, Theorem 4, Proposition 2 and Lemma 4.1 of [`solvable.md`](solvable.md), Lemma 12.1 of [`order400.md`](order400.md) and Corollary A3 of [`order4.md`](order4.md); these were not re-examined here.
 
 *Remark.* An earlier search over H/⟨z⟩ ("sub50u", without condition (ii)) did not finish for Z₅ × Z₁₀; it is not used. The 2,411 partial arrays it had produced all violate (ii).
