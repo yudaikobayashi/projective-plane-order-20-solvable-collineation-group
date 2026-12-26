@@ -17,7 +17,7 @@
 
 **Relation to the literature.** Lemma P is known: it is Dembowski 1958, Satz 9(d) (p. 81), stated for tactical decompositions, Block 1967, Corollary 5.2 (p. 43), for designs, and Lander 1983, Theorem 3.21 (p. 98), for an arbitrary automorphism group of a symmetric design (all read). Two companions there: for standard and semi-standard groups n is a square or the number of orbits is odd (Theorem 3.22, p. 98), and if a prime p divides n to an odd power and divides no orbit length, there is a square condition modulo p on the product of the orbit lengths (Theorem 3.23, p. 99). Corollary P1 is close to the consequence Dembowski draws on p. 82 (if the decomposition is symmetric and the number of classes is even, n is a square). The orbit-matrix identity A U Aᵀ = nW + wwᵀ behind it is standard (Hughes 1957; Lander 1983). We did not find Theorem 9 for general n in the literature we searched. For n = 12 it is contained in the result of Janko and Tran van Trung (1982) that a plane of order 12 has no four-group (Theorem A there, read; proved with a computer).
 
-**Confidence** (our own estimates after an independent re-derivation; not peer reviewed): Lemma P and P1 98%; Theorem 9 for n = 20 96%, for general n ≡ 4 (mod 8) 95%; Corollaries 9.1–9.3 95%; Corollary 9.4 90%. By hand; the computations below are controls only. Corollary 9.4 also depends on Theorem 9 of [`sylow.md`](sylow.md) (shape of Syl₃) and Theorem 14 there.
+**Method.** By hand, derived independently more than once (not peer reviewed); the computations below are controls only. Corollary 9.4 also depends on Theorem 9 of [`sylow.md`](sylow.md) (shape of Syl₃) and Theorem 14 there.
 
 ## 1. Lemma P
 
@@ -35,7 +35,7 @@ Let O_1, …, O_k be the point orbits (lengths w_i) and L_1, …, L_{k′} the l
 - By Burnside, k|G| = Σ_{g ∈ G} fix(g). So, for n = 20 and 5 ∤ |G|: **Σ_g fix(g) ≡ |G| (mod 2|G|)**.
 - P1 says nothing when |G| is odd (pairing g with g⁻¹ already gives k ≡ v ≡ 1 mod 2). It matters for groups of even order.
 - If r | |G|, the same argument gives (k − 1) v_r(n) + Σ v_r(w_i) + Σ v_r(u_j) ≡ 0 (mod 2).
-- Small consequences for n = 20 (Burnside mod 2|G|): an element of order 4 has f₄ ≡ 1 (mod 4) fixed points; if it is the square of an element of order 8, f₄ ≡ 5 (mod 8). Elements of prime order give nothing.
+- Small consequences for n = 20 (Burnside mod 2|G|): an element of order 4 has f₄ ≡ 1 (mod 4) fixed points (G = Z₄: 4k = 421 + 21 + 2f₄ with k odd). For G = Z₈ = ⟨g⟩, with f₄ = fix(g²) and f₈ = fix(g): 8k = 421 + 21 + 2f₄ + 4f₈ with k odd, that is, **f₄ + 2f₈ ≡ 7 (mod 8)**. Lemma P alone does not give f₈ mod 4; by Lemma 16.1 of [`charparity2.md`](charparity2.md) (elementary, and independent of this note) an element of order 8 fixes only the centre C of its involution, so f₈ = 1 and **f₄ ≡ 5 (mod 8)**. Elements of prime order give nothing. (Not used elsewhere.)
 
 ## 2. Theorem 9
 
@@ -47,7 +47,7 @@ Let O_1, …, O_k be the point orbits (lengths w_i) and L_1, …, L_{k′} the l
 - Burnside: k = (v + 5(n + 1) + 2 · 1)/8 = (n + 2)(n + 4)/8. For n = 8m + 4 this is (8m + 6)(m + 1), **even**. (n = 20: 528/8 = 66.)
 - n/4 is odd and not a square, so an odd prime r divides n to an odd power, and r ∤ 8. By P1, k is odd. Contradiction. ∎
 
-Orders covered: n = 12, 20, 28, 44, 52, 60, 76, … (36 is a square).
+Orders covered: n = 12, 20, 28, 44, 52, 60, 68, 76, … (36 is a square).
 
 *Controls (computer).* In PG(2, 4), PG(2, 8), PG(2, 16) every D₈ found has exactly the shape of the proof: involutions are elations, types mixed, fix(s) = 1, k = (n + 2)(n + 4)/8 = **6, 15, 45**. For n = 4 (k = 6 even) n is a square, so P1 does not apply; for n = 8, 16, 8 | n. In PG(2, 3), (2, 5), (2, 7) (involutions are homologies) k = 5, 9, 13 is odd, as P1 requires. Lemma P (the matrix identity, the square condition, the rational equivalence) and P1 held for all subgroups tested in PG(2, q), q = 3, 4, 5, 7, 8, 9, 16 (2-groups, D₈'s and groups of even order). No plane of order n ≡ 4 (mod 8), non-square, is known, so no example satisfies the hypothesis of Theorem 9 itself.
 
