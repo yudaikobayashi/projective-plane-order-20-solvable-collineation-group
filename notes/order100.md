@@ -8,13 +8,13 @@ With Proposition 100a of [`order4.md`](order4.md) and Theorem Z10 of [`z10.md`](
 
 *Second proof (Theorem E25).* Proposition 100b also follows from Theorem E25 of [`e25.md`](e25.md): U lies in the Sylow 5-subgroup of H, which has order 25, and no subgroup of order 25 contains a non-identity elation. That proof uses only the Sylow 5-subgroup (an array over P/U ≅ Z₅) and different programs. The same applies to Proposition 100a of [`order4.md`](order4.md).
 
-| part | method | confidence |
-|---|---|---|
-| which groups (§1) | by hand | 96% |
-| the model (§2) | by hand; checked on PG(2, 4) and PG(2, 8) | 97% |
-| H̄ = Dic₅ (§3) | by hand; two programs | 97% |
-| H̄ = Z₂₀ (§4) | computer, two independent programs with different models and splits | 97% |
-| Proposition 100b (with Corollary A2 and Theorem C of [`order4.md`](order4.md)) | | 93% |
+| part | method |
+|---|---|
+| which groups (§1) | by hand |
+| the model (§2) | by hand; checked on PG(2, 4) and PG(2, 8) |
+| H̄ = Dic₅ (§3) | by hand; two programs |
+| H̄ = Z₂₀ (§4) | computer, two independent programs with different models and splits |
+| other proofs of Proposition 100b | Theorem H100c of [`h100c.md`](h100c.md) (three programs, another model); Theorem E25 of [`e25.md`](e25.md) |
 
 ## 1. Which groups
 
@@ -23,11 +23,11 @@ As in [`order4.md`](order4.md): H fixes a flag (c, l), its involutions are (c, l
 - Z₅ × F₂₀: s² inverts a subgroup of order 5, which then consists of elations (Lemma 4.1 of [`solvable.md`](solvable.md)). The same holds for Z₅² ⋊ Z₄ with s ↦ diag(−1, 2), where s² = diag(1, −1).
 - Z₅ × Z₂₀, Z₅² ⋊ Z₄ (s ↦ −I), Z₅ × Dic₅: U may or may not exist.
 
-In each case E_H = E(c, l) ∩ H = U⟨s²⟩ has order 10 (E(c, l) has order dividing 20 and no element of order 4), H̄ = H/U has order 20 with the central involution z (the image of s²), Ω̄ = ⟨z⟩, so H̄ ≅ Z₂₀ or Dic₅. The quotient K = H̄/Ω̄ = H/E_H is Z₁₀ or D₁₀.
+In each case E_H = E(c, l) ∩ H = U⟨s²⟩ has order 10 (E(c, l) has order dividing 20 and no element of order 4, and a subgroup of order 20 of H contains an element of order 4). E_H and U are normal in H (U is the Sylow 5-subgroup of E_H), so E_H/U is a normal subgroup of order 2 of H̄ = H/U, hence central: H̄ has order 20, a cyclic Sylow 2-subgroup and the central involution z (the image of s²), Ω̄ = ⟨z⟩, so H̄ ≅ Z₂₀ or Dic₅ (not F₂₀). The quotient K = H̄/Ω̄ = H/E_H is Z₁₀ or D₁₀.
 
 ## 2. The model
 
-**Orbits.** K acts freely on the 20 lines through c other than l: an element of order 2 lifts to an element of order 4 (Theorem C6); an element of order 5 lifts to an element of order 5 outside U, which has a = 0 (its only fixed line is l), or to an element of order 25, which cannot fix a line m ≠ l through c (25 ∤ 20 on m ∖ {c}). So these lines form 2 orbits of length 10, each line with stabiliser E_H; dually for the 20 points of l ∖ {c}.
+**Orbits.** K acts freely on the 20 lines through c other than l. (In short: the stabiliser H_m of such a line contains E_H and is semiregular on the 20 points of m ∖ {c}, so |H_m| is 10 or 20; a subgroup of order 20 would contain an element of order 4 fixing m, against Theorem C1; so H_m = E_H.) In detail: an element of order 2 lifts to an element of order 4 (Theorem C6); an element of order 5 lifts to an element of order 5 outside U, which has a = 0 (its only fixed line is l), or to an element of order 25, which cannot fix a line m ≠ l through c (25 ∤ 20 on m ∖ {c}). So these lines form 2 orbits of length 10, each line with stabiliser E_H; dually for the 20 points of l ∖ {c}.
 
 **Classes.** A point class is a U-orbit of points off l (5 points on one line through c); a line class is a U-orbit of lines not through c (5 lines through one point of l). There are 80 of each. A point class X̄ and a line class 𝓛 are either incident (every point of X̄ on exactly one line of 𝓛) or not. Each point class is incident with 20 line classes, exactly one through each point of l ∖ {c}. Two point classes on one line through c have no common line class; two others have 5. Dually for line classes.
 
@@ -79,7 +79,7 @@ Computer: the number of such pairs on D₁₀ is 0 in two programs (`rkg.cpp`, `
 
 ## 5. Status of the Dic₅ case in Program 1
 
-Decomposition (A) does not use the column structure, so §3 does not apply to it directly. A run of Program 1 for Dic₅ (509 row classes) is in progress as a third check and will be added here.
+Decomposition (A) does not use the column structure, so §3 does not apply to it directly. A run of Program 1 for Dic₅ (509 row classes) was started as a third check and was not carried to the end; it is not needed, since §3 is a proof by hand, confirmed by two programs, and Theorem H100c of [`h100c.md`](h100c.md) covers the same groups by another model.
 
 ## References
 

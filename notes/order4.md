@@ -18,7 +18,7 @@
 5. A Sylow 2-subgroup of G is 1, Z₂, Z₄, Z₂², Z₄ × Z₂, Z₄ × Z₄ or Z₄ ⋊ Z₄.
 6. If a 2-subgroup S contains an element of order 4, all its involutions have the same centre C and the same axis ℓ, Ω = Ω₁(S) ≤ E(C, ℓ), and S/Ω is semiregular on ℓ ∖ {C} and on the lines ≠ ℓ through C.
 
-**Theorem 80.** G has no {2, 5}-subgroup of order 80. Hence a {2, 5}-subgroup has order 1, 2, 4, 5, 10, 20, 25, 40, 50 or 100 (with Corollary 12.6 of [`order200.md`](order200.md) and Theorem C5).
+**Theorem 80.** G has no {2, 5}-subgroup of order 80. Hence a {2, 5}-subgroup whose order is divisible by 5 has order 5, 10, 20, 25, 40, 50 or 100 (with Corollary 12.6 of [`order200.md`](order200.md)); the 2-subgroups are those of Theorem C5, of order at most 16.
 
 **Proposition 100a.** Let H ≤ G have order 100 with Sylow 2-subgroup Z₂², and suppose some subgroup of order 5 of H consists of elations. Then there is a contradiction. In particular Z₂ × Z₅₀ and Z₅ × D₂₀ do not occur, and in Z₁₀ × Z₁₀ no subgroup of order 5 consists of elations.
 
@@ -26,19 +26,19 @@
 
 **Relation to the literature.** Lemma B is of the type of the known results on autotopisms of Latin squares (the three permutations of an autotopism cannot all have all cycle lengths divisible by the 2-part of n); here it is proved directly. We did not find Theorem C, Theorem 80 or Proposition 100a in the literature we searched.
 
-**Confidence** (our own estimates after an independent re-derivation and an independent re-computation; not peer reviewed):
+**How each result is obtained** (not peer reviewed; the hand proofs were re-derived line by line in an audit on 2026-12-27):
 
-| result | confidence | method |
-|---|---|---|
-| Lemma A, Corollary A2 | 97%, 94% | by hand |
-| Lemma B | 97% | by hand; controls PG(2, 4), PG(2, 16) |
-| Theorem C1–C4, C6 | 96% (C6 95%) | by hand (uses Lemma P1, 98%) |
-| Theorem C5 | 93% | by hand (uses Corollary 9.1 and Proposition 14.1) |
-| Theorem 80, a_τ = 4 | 96% | Z₄ ⋊ Z₄ by hand and computer; Z₄ × Z₄ by computer (two independent programs) |
-| Theorem 80, a_τ = 0 | 95% | computer (D₂₀: three implementations; Z₂ × Z₁₀: two) |
-| Proposition 100a | 95% | computer (two independent programs) |
+| result | method |
+|---|---|
+| Lemma A, Corollary A2 | by hand |
+| Lemma B | by hand; controls PG(2, 4), PG(2, 16) |
+| Theorem C1–C4, C6 | by hand (uses Corollary P1 of [`parity.md`](parity.md); C6 uses only C1 and the list of C5) |
+| Theorem C5 | by hand (uses Corollary 9.1 of [`parity.md`](parity.md) and Proposition 14.1 of [`charparity2.md`](charparity2.md)) |
+| Theorem 80, a_τ = 4 | Z₄ ⋊ Z₄ by hand and computer; Z₄ × Z₄ by computer (three programs) |
+| Theorem 80, a_τ = 0 | computer (D₂₀: three implementations; Z₂ × Z₁₀: two) |
+| Proposition 100a | computer (three programs); a second proof by Theorem E25 of [`e25.md`](e25.md) |
 
-The percentages for Theorem 80 and Proposition 100a include the hand reductions (§4–§6).
+Theorem 80 also follows from Theorem 40 of [`order40.md`](order40.md) (a group ⟨τ⟩ ⋊ S of order 80 contains ⟨τ⟩ ⋊ S′ of order 40), which uses other models.
 
 ## 1. Lemma A and its corollaries
 
@@ -73,7 +73,7 @@ The percentages for Theorem 80 and Proposition 100a include the hand reductions 
 3. Let g have order 8 and t = g⁴ (centre C, axis ℓ). g² has order 4 with square t, so by 1 it fixes no point of ℓ ∖ {C}. The group ⟨g⟩/⟨t⟩ ≅ Z₄ acts on ℓ ∖ {C}; every non-trivial subgroup contains the image of g², so the action is semiregular: 5 orbits. Off ℓ, ⟨g⟩ is semiregular: 50 orbits. With {C}: 56 point orbits, an even number, against P1 (5 ∤ 8).
 4. In Q₈ the involution z (centre C, axis ℓ) is the square of all six elements of order 4, which by 1 fix no point of ℓ ∖ {C}. So Q₈/⟨z⟩ ≅ Z₂² is semiregular on ℓ ∖ {C}: 5 orbits; 50 orbits off ℓ; {C}. Again 56 orbits, against P1. SL(2, 3) and Q₁₆ contain Q₈.
 5. By Corollary 9.1 of [`parity.md`](parity.md) and Proposition 14.1 of [`charparity2.md`](charparity2.md) a 2-subgroup is one of Z₂, Z₄, Z₂², Z₈, Z₄ × Z₂, Q₈, Z₁₆, Z₄ × Z₄, Z₄ ⋊ Z₄, Q₁₆; 3 and 4 remove Z₈, Z₁₆, Q₈, Q₁₆. (Z₄ ⋊ Z₄ = ⟨x, y | yxy⁻¹ = x⁻¹⟩ has Φ = ⟨x², y²⟩, and its three maximal subgroups ⟨x, y²⟩, ⟨x², y⟩, ⟨xy, x²⟩ are all Z₄ × Z₂; so it contains no Z₈ and no Q₈.)
-6. In each group of the list containing an element of order 4 (Z₄, Z₄ × Z₂, Z₄ × Z₄, Z₄ ⋊ Z₄) the involutions lie in Ω = Ω₁(S) (of order 2 or 4), which is central, and every element outside Ω has order 4. Let u ∈ S have order 4 and t = u² (centre C, axis ℓ). By 9.1 the involutions share their axis or their centre. In the first case the common axis is ℓ; an involution t′ commutes with u, so u fixes its centre C′ ∈ ℓ, and by 1, C′ = C. The second case is dual. An element of S ∖ Ω has order 4, so by 1 it fixes no point of ℓ ∖ {C} and no line ≠ ℓ through C; Ω fixes all of them. ∎
+6. In each group of the list containing an element of order 4 (Z₄, Z₄ × Z₂, Z₄ × Z₄, Z₄ ⋊ Z₄) the involutions lie in Ω = Ω₁(S) (of order 2 or 4), which is central, and every element outside Ω has order 4. Let u ∈ S have order 4 and t = u² (centre C, axis ℓ). An involution t′ of S commutes with u (Ω is central), so u fixes the centre C′ and the axis ℓ′ of t′; by 1, C′ = C and ℓ′ = ℓ. An element of S ∖ Ω has order 4, so by 1 it fixes no point of ℓ ∖ {C} and no line ≠ ℓ through C; Ω fixes all of them. ∎
 
 *Remarks.* With f₄ = 1 the orbit counts of the remaining small groups are odd, as P1 requires: Z₁₂ and Z₃ ⋊ Z₄ 39, Z₃₆, Z₉ ⋊ Z₄, Z₃² × Z₄, Z₃² ⋊ Z₄ 15, Z₄ × Z₂ 61, Z₄ × Z₄ and Z₄ ⋊ Z₄ 31; for Z₁₂ and Z₃₆ the character parities of Lemma Q\* hold as well. So Theorem C removes no further {2, 3}-group by these counts.
 
@@ -112,7 +112,8 @@ So **a_τ = 0 is impossible too, and Theorem 80 follows** (Proposition 16.3 of [
 ## 7. Order 100 with Sylow 2-subgroup Z₂² and an elation subgroup (Proposition 100a)
 
 Let |H| = 100, S = Ω ≅ Z₂² (all (c, l)-elations), and U ≤ P of order 5 consisting of (c, l)-elations. Then E_H = E(c, l) ∩ H = UΩ has order 20 (it is regular on the 20 points ≠ c of each line ≠ l through c), U ⊴ H, and Π is (c, l)-transitive.
-- H/E_H ≅ Z₅ acts freely on the 20 lines ≠ l through c: if P ≅ Z₅², Σ_j a_j = 4 (Proposition 2 of [`solvable.md`](solvable.md)) forces type (4, 0, 0, 0, 0, 0), so the other elements of order 5 fix only the line l through c; if P ≅ Z₂₅, an element g of order 25 fixing a line m ≠ l through c would have orbits of length 1 or 5 on m ∖ {c}, so g⁵, an elation, would fix a point off l.
+- H/E_H ≅ Z₅ acts freely on the 20 lines ≠ l through c: the stabiliser H_m of such a line m contains E_H and is semiregular on the 20 points of m ∖ {c} (Corollary A2), so H_m = E_H. (Alternatively: if P ≅ Z₅², Σ_j a_j = 4 (Proposition 2 of [`solvable.md`](solvable.md)) forces type (4, 0, 0, 0, 0, 0), so the other elements of order 5 fix only the line l through c; if P ≅ Z₂₅, an element g of order 25 fixing a line m ≠ l through c would have orbits of length 1 or 5 on m ∖ {c}, so g⁵, an elation, would fix a point off l.)
+- H̄ = H/U ≅ Z₂ × Z₁₀. Indeed H̄ = (P/U) ⋊ Ω̄ has order 20 with Sylow 2-subgroup Z₂², so it is Z₂ × Z₁₀ or D₂₀, and it is D₂₀ only if an involution t ∈ Ω inverts P/U. If P ≅ Z₂₅, t would invert P, against Corollary A3. If P ≅ Z₅², t would invert a subgroup U′ ≠ U of order 5 (an eigenvector for −1 outside U, or all of P), and U′ would consist of elations (Lemma 4.1 of [`solvable.md`](solvable.md)), against Σ_j a_j = 4.
 - With H̄ = H/U ≅ Z₂ × Z₁₀ and Ω̄ the image of Ω, the argument of §5 gives a 4 × 4 array of transversals T_ij of Ω̄ in H̄ (5 elements, 1024 possibilities) with
   Σ_j T_ij⁻¹ T_i′j = 5H̄ (i ≠ i′),  Σ_j T_ij⁻¹ T_ij = 20 + 5(H̄ − Ω̄).
 - **Computer.** 52 classes of transversals, 20 classes of row 1 (under Aut and translations); each row 1 has 40 to 1920 compatible rows, but **no two rows compatible with row 1 are compatible with each other**: at most 2 mutually compatible rows (4 are needed).
@@ -120,7 +121,9 @@ Let |H| = 100, S = Ω ≅ Z₂² (all (c, l)-elations), and U ≤ P of order 5 c
 
 ## 8. What remains for order 100
 
-The groups of order 100 not yet excluded (from Theorem 4 of [`solvable.md`](solvable.md), Theorem C, Corollary A3 and Proposition 100a): with S ≅ Z₂², **Z₁₀ × Z₁₀** without an elation subgroup (since removed: Theorem Z10 of [`z10.md`](z10.md)); with S ≅ Z₄, **Z₁₀₀, Dic₂₅, Z₅ × Z₂₀, Z₅ × Dic₅, Z₅ × F₂₀, Z₅² ⋊ Z₄** (s acting as −I, or as diag(−1, 2)). For Z₅ × Z₂₀ and Z₅² ⋊ Z₄ with s ↦ −I the type of P is (4, 0, 0, 0, 0, 0) or (2, 2, 0, 0, 0, 0) (§4). An extension of the method of §7 to S ≅ Z₄ with an elation subgroup (Z₁₀₀, Dic₂₅, Z₅ × F₂₀, Z₅² ⋊ Z₄ with diag(−1, 2), and some cases of the others) is Proposition 100b of [`order100.md`](order100.md). **The bound |Aut Π| ≤ 100 is unchanged here** (Theorem H100c of [`h100c.md`](h100c.md) has since removed all groups of order 100 with S ≅ Z₄, so the bound is now 50); the {2, 5}-groups of order 80 are gone, as are Z₈, Q₈, SL(2, 3), Z₁₆, Q₁₆, D₅₀ and the faithful Z₂₅ ⋊ Z₄.
+The groups of order 100 not yet excluded (from Theorem 4, Lemma 4.1 and Proposition 2 of [`solvable.md`](solvable.md), Theorem C, Corollary A3 and Proposition 100a): with S ≅ Z₂², **Z₁₀ × Z₁₀** without an elation subgroup (since removed: Theorem Z10 of [`z10.md`](z10.md)); with S ≅ Z₄, **Z₁₀₀, Dic₂₅, Z₅ × Z₂₀, Z₅ × Dic₅, Z₅ × F₂₀, Z₅² ⋊ Z₄** (s acting as −I, or as diag(−1, 2)). For Z₅ × Z₂₀ and Z₅² ⋊ Z₄ with s ↦ −I the type of P is (4, 0, 0, 0, 0, 0) or (2, 2, 0, 0, 0, 0) (§4). An extension of the method of §7 to S ≅ Z₄ with an elation subgroup (Z₁₀₀, Dic₂₅, Z₅ × F₂₀, Z₅² ⋊ Z₄ with diag(−1, 2), and some cases of the others) is Proposition 100b of [`order100.md`](order100.md). **The bound |Aut Π| ≤ 100 is unchanged here** (Theorem H100c of [`h100c.md`](h100c.md) has since removed all groups of order 100 with S ≅ Z₄, so the bound is now 50); the {2, 5}-groups of order 80 are gone, as are Z₈, Q₈, SL(2, 3), Z₁₆, Q₁₆, D₅₀ and the faithful Z₂₅ ⋊ Z₄.
+
+*Groups of order 100 with Sylow 2-subgroup Z₂².* Let H = P ⋊ S have order 100 with S ≅ Z₂² (Theorem 4 of [`solvable.md`](solvable.md)). If P ≅ Z₂₅, an involution acts on P trivially or by inversion (Aut Z₂₅ is cyclic), and inversion is excluded by Corollary A3; so H ≅ Z₂ × Z₅₀, and its subgroup of order 5 consists of elations. If P ≅ Z₅², every involution of S acts on P as a diagonalisable matrix with eigenvalues ±1, and a subgroup of order 5 inverted by an involution consists of (c, l)-elations, so it has a = 4 (Lemma 4.1 of [`solvable.md`](solvable.md)). By Proposition 2 of [`solvable.md`](solvable.md) (Σ a_j = 4), at most one of the six subgroups of order 5 is inverted by some involution of S. So no involution acts as −I, and S does not act faithfully (a Klein four-group in GL(2, 5) is conjugate to {diag(±1, ±1)}, which contains −I). Hence S acts trivially (H ≅ Z₁₀ × Z₁₀) or through one reflection (H ≅ Z₁₀ × D₁₀ = Z₅ × D₂₀, and the inverted subgroup consists of elations). So the six groups of order 100 with S ≅ Z₂² are treated as follows: Z₂ × D₅₀ by Corollary A3; Z₂ × (Z₅² ⋊ Z₂) (inversion) and D₁₀ × D₁₀ by Lemma 4.1 and Proposition 2; Z₂ × Z₅₀ and Z₁₀ × D₁₀ by Proposition 100a; Z₁₀ × Z₁₀ by Proposition 100a (type (4, 0, 0, 0, 0, 0)) and Theorem Z10 (the other types).
 
 ## 9. Computations
 
@@ -133,6 +136,11 @@ Programs and logs: [`code/order4/`](../code/order4/) (see its README), with the 
 | §6, D₂₀ | `rows_a0.cpp`, `a0search.py`, `a0check.py` | `independent/c6e_d20.cpp` + `c6_closure.py` (block-by-block enumeration: 1600 rows, 3 orbits), `c6f_d20.cpp`, `c6_pairs.py` (0 compatible pairs); `pairq20.cpp` |
 | §6, Z₂ × Z₁₀ | `rows_a0.cpp`, `a0search.py` | `independent/pairq20.cpp` (own enumeration, own symmetry reduction, own pair test) |
 | §7 | `row100.py` | `independent/gen_rows.py` + `rowsearch.cpp`: 52 classes, 20 row-1 classes, compatible rows 40 to 1920, max 2 |
+
+**Audit re-computation (2026-12-27)**, [`code/order4/audit/tarr.py`](../code/order4/audit/tarr.py) (Python with NumPy), written from §5 and §7 without using the programs above. It uses only the left translation of a column and the permutation of the columns for row 1, lists all rows compatible with a row 1 by meeting in the middle with an exact re-check, and tests the compatibility of two such rows by characters.
+- §5, Z₄ ⋊ Z₄: 256 transversals in 16 classes under left translation; no multiset of 5 classes satisfies the row condition (0 rows).
+- §5, Z₄ × Z₄: 412 multisets of cell classes satisfy the row condition, that is 33,034,338,304 ordered 5-tuples of transversals (the number of `independent/gen_rows.py`), in 23 classes under Aut(S). For a representative row 1 of each class, the rows compatible with it number 0 (16 classes), 20,096, 23,360, 31,872, 34,368, 42,112, 42,720 and 43,088; the largest set of mutually compatible rows has 3 elements (5 are needed).
+- §7, Z₂ × Z₁₀: 372 multisets of cell classes satisfy the row condition, in 20 classes under Aut(H̄); the rows compatible with a row 1 number 40 to 1920; no two rows compatible with the same row 1 are compatible with each other (at most 2 mutually compatible rows; 4 are needed).
 
 ## References
 

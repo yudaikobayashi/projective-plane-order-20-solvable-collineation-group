@@ -16,7 +16,7 @@ Kramer 1985 states, by computer, that a plane of order 20 has no homology of ord
 
 **Relation to the literature.** For **abelian** groups, an (n, n, n, 1) relative difference set exists only if n is a prime power (Blokhuis–Jungnickel–Schmidt 2002); that excludes the abelian groups of order 400 here. We know that paper only by its title and statement and do not use it. The groups of order 400 that occur in Theorem 12 are mostly non-abelian. We did not find Theorem 12 in the literature we searched.
 
-**Confidence** (our own estimates after an independent re-derivation and an independent re-computation; not peer reviewed): Lemma 12.1 95%; Theorem 12 95%. The remaining doubt is in the list of groups of order 16 (standard) and in a misunderstanding that both implementations might share; the controls in §5 make the latter unlikely.
+**Checks** (not peer reviewed). Lemma 12.1 and the reduction (§1, §2, Steps 4–9) were re-derived line by line in an audit on 2026-12-27; the computations were made by two independent programs (§4, §5). **A second proof of Theorem 12, without the searches of this note:** a group P ⋊ S of order 400 contains the subgroup P ⋊ S′ of order 100 for any S′ ≤ S of order 4, and there is no {2, 5}-subgroup of order 100 (Corollary of [`h100c.md`](h100c.md), which uses Lemma 12.1 of this note but not Theorem 12). Also, by Theorem C5 of [`order4.md`](order4.md) (by hand), S is Z₄ × Z₄ or Z₄ ⋊ Z₄, in agreement with Proposition 12.3.
 
 ## 1. Lemma 12.1
 

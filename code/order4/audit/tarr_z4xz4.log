@@ -1,0 +1,32 @@
+z4xz4 |G| = 16 involutions 3 abelian True
+transversals 256
+cells up to left translation: 16
+rows 1 (multisets of cell classes with the row condition): 412
+ordered tuples of transversals with the row condition: 33034338304
+|Aut(G)| = 96
+rows 1 up to Aut(G), column permutations and translations: 23
+  row1 #0 (0, 0, 3, 15, 15): rows compatible with it 0
+  row1 #1 (0, 0, 7, 14, 15): rows compatible with it 20096 (1256 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #2 (0, 1, 3, 13, 15): rows compatible with it 34368 (2148 up to right translation), compatible pairs (rep, row) 576, largest set of mutually compatible rows (with row 1) 3
+  row1 #3 (0, 1, 7, 12, 15): rows compatible with it 23360 (1460 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #4 (0, 3, 3, 3, 15): rows compatible with it 0
+  row1 #5 (0, 3, 3, 6, 15): rows compatible with it 0
+  row1 #6 (0, 3, 3, 7, 14): rows compatible with it 42112 (2632 up to right translation), compatible pairs (rep, row) 192, largest set of mutually compatible rows (with row 1) 3
+  row1 #7 (0, 3, 3, 9, 15): rows compatible with it 0
+  row1 #8 (0, 3, 5, 12, 15): rows compatible with it 0
+  row1 #9 (0, 3, 5, 13, 14): rows compatible with it 31872 (1992 up to right translation), compatible pairs (rep, row) 128, largest set of mutually compatible rows (with row 1) 3
+  row1 #10 (0, 3, 6, 7, 14): rows compatible with it 42720 (2670 up to right translation), compatible pairs (rep, row) 192, largest set of mutually compatible rows (with row 1) 3
+  row1 #11 (0, 3, 6, 9, 15): rows compatible with it 0
+  row1 #12 (0, 3, 7, 9, 14): rows compatible with it 43088 (2693 up to right translation), compatible pairs (rep, row) 576, largest set of mutually compatible rows (with row 1) 3
+  row1 #13 (3, 3, 3, 3, 3): rows compatible with it 0
+  row1 #14 (3, 3, 3, 3, 6): rows compatible with it 0
+  row1 #15 (3, 3, 3, 3, 9): rows compatible with it 0
+  row1 #16 (3, 3, 3, 6, 6): rows compatible with it 0
+  row1 #17 (3, 3, 3, 6, 9): rows compatible with it 0
+  row1 #18 (3, 3, 3, 9, 9): rows compatible with it 0
+  row1 #19 (3, 3, 3, 9, 10): rows compatible with it 0
+  row1 #20 (3, 3, 6, 6, 9): rows compatible with it 0
+  row1 #21 (3, 3, 6, 9, 9): rows compatible with it 0
+  row1 #22 (3, 3, 6, 9, 10): rows compatible with it 0
+rows compatible with row 1: min 0 max 43088
+largest set of mutually compatible rows: 3 ; needed: 5

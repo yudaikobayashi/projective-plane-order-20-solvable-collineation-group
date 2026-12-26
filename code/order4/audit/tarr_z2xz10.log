@@ -1,0 +1,29 @@
+z2xz10 |G| = 20 involutions 3 abelian True
+transversals 1024
+cells up to left translation: 52
+rows 1 (multisets of cell classes with the row condition): 372
+ordered tuples of transversals with the row condition: 1428480000
+|Aut(G)| = 24
+rows 1 up to Aut(G), column permutations and translations: 20
+  row1 #0 (1, 13, 19, 47): rows compatible with it 260 (13 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #1 (1, 13, 19, 50): rows compatible with it 120 (6 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #2 (1, 13, 29, 50): rows compatible with it 340 (17 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #3 (1, 13, 30, 44): rows compatible with it 80 (4 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #4 (1, 13, 38, 44): rows compatible with it 160 (8 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #5 (1, 14, 21, 50): rows compatible with it 40 (2 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #6 (1, 14, 30, 49): rows compatible with it 160 (8 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #7 (1, 14, 38, 49): rows compatible with it 160 (8 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #8 (1, 17, 30, 47): rows compatible with it 120 (6 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #9 (1, 17, 30, 50): rows compatible with it 1920 (96 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #10 (1, 17, 38, 47): rows compatible with it 200 (10 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #11 (1, 17, 38, 50): rows compatible with it 120 (6 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #12 (4, 5, 30, 45): rows compatible with it 260 (13 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #13 (4, 5, 30, 48): rows compatible with it 180 (9 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #14 (4, 6, 30, 45): rows compatible with it 240 (12 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #15 (4, 6, 30, 48): rows compatible with it 240 (12 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #16 (4, 6, 38, 45): rows compatible with it 200 (10 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #17 (4, 6, 38, 48): rows compatible with it 120 (6 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #18 (4, 8, 13, 44): rows compatible with it 140 (7 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+  row1 #19 (4, 8, 14, 49): rows compatible with it 120 (6 up to right translation), compatible pairs (rep, row) 0, largest set of mutually compatible rows (with row 1) 2
+rows compatible with row 1: min 40 max 1920
+largest set of mutually compatible rows: 2 ; needed: 4

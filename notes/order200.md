@@ -16,7 +16,7 @@ The consequences for |Aut Π| are in Theorem B of [`solvable.md`](solvable.md) a
 
 **Relation to the literature.** For |H| = 400 the configuration is a (20, 20, 20, 1) relative difference set ([`order400.md`](order400.md)); for |H| = 200 it is a pair of such "half" sets, with two point orbits. We did not find Theorem 12.5 in the literature we searched.
 
-**Confidence** (our own estimates after an independent re-derivation and an independent re-computation; not peer reviewed): Theorem 12.5 **95%** (the hand part 97%, the computation 97%; the 95% includes Lemma 12.1, Lemma 4.1, Proposition 2 and Lemma P on which it depends).
+**Checks** (not peer reviewed). The hand part (§1, §2, and the reductions of §3, §4) was re-derived line by line in an audit on 2026-12-27; the computations were made by two independent programs (§4, §5). **A second proof of Theorem 12.5, without the searches of this note:** a group P ⋊ S of order 200 contains the subgroup P ⋊ S′ of order 100 for any S′ ≤ S of order 4, and there is no {2, 5}-subgroup of order 100 (Corollary of [`h100c.md`](h100c.md), which does not use this note). Also, Z₈ and Q₈ are excluded by hand (Theorem C3 and C4 of [`order4.md`](order4.md)), in agreement with Proposition 12.7.
 
 ## 1. Setting and orbits
 
