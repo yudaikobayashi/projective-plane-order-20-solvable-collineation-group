@@ -41,7 +41,7 @@ Rows as pairs of partitions of K (one per l-orbit) with the self-condition; cano
 
 ### 2.3 Status of program 1 for Z₁₀
 
-At the time of publication the C++ run had completed representatives 0–2116 and 2899–3828 and parts of 4600–5798 (about 60%), with no 10-level array. The logs will be added when it finishes. Program 2 has done all representatives.
+The C++ run has completed all 5,798 representatives (2026-12-26): 2,112 five-level arrays (768 + 1,344), none with a sixth level, so no 10-level array. The logs are `kstd10_z10a0_0_2899.log`, `kstd10_z10a0_2899_5798.log` (up to representative 4,710, where the run was interrupted) and `kstd10_z10a0_2899_5798_resumed.log` (resumed from the checkpoint; its last lines give the totals of the range) in [`code/order40/`](../code/order40/). Program 2 has done all representatives.
 
 ### 2.4 Controls
 

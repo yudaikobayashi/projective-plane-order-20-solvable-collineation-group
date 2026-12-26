@@ -1,0 +1,65 @@
+automorphisms used 4, BB=1
+case z10a0: |K|=10, half-2 configurations 69380, partitions(self<=4) 69380, canonical with a match 1259, rows before symmetry (half 2 reduced) 117995, row-1 representatives 5798
+rep 78: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 82: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 100/2899 rows2=24266 rows3=24 rows4=48 rows5=48 nodes=1167286741
+rep 155: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 157: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 200/2899 rows2=44154 rows3=48 rows4=96 rows5=96 nodes=2074011666
+rep 274: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 275: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 300/2899 rows2=73580 rows3=74 rows4=144 rows5=144 nodes=4197562219
+done 400/2899 rows2=95434 rows3=74 rows4=144 rows5=144 nodes=5229747870
+done 500/2899 rows2=119011 rows3=74 rows4=144 rows5=144 nodes=6358851572
+rep 526: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 528: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 600/2899 rows2=174098 rows3=136 rows4=192 rows5=192 nodes=13396831953
+done 700/2899 rows2=205993 rows3=136 rows4=192 rows5=192 nodes=15761584315
+done 800/2899 rows2=228193 rows3=136 rows4=192 rows5=192 nodes=16798218067
+done 900/2899 rows2=252390 rows3=136 rows4=192 rows5=192 nodes=17952671673
+rep 995: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 998: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 1000/2899 rows2=271345 rows3=184 rows4=240 rows5=240 nodes=18808279855
+done 1100/2899 rows2=340145 rows3=184 rows4=240 rows5=240 nodes=25968242214
+rep 1108: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 1116: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 1200/2899 rows2=415950 rows3=210 rows4=288 rows5=288 nodes=35107058968
+rep 1217: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 1219: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 1222: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 1232: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 1300/2899 rows2=482454 rows3=284 rows4=384 rows5=384 nodes=43046274860
+rep 1363: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 1383: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 1400/2899 rows2=505186 rows3=308 rows4=432 rows5=432 nodes=44107026833
+done 1500/2899 rows2=524630 rows3=308 rows4=432 rows5=432 nodes=44939562063
+done 1600/2899 rows2=593683 rows3=308 rows4=432 rows5=432 nodes=52795120603
+done 1700/2899 rows2=662957 rows3=310 rows4=432 rows5=432 nodes=61144744039
+rep 1744: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 1757: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 1800/2899 rows2=740427 rows3=346 rows4=480 rows5=480 nodes=70905125083
+done 1900/2899 rows2=821849 rows3=346 rows4=480 rows5=480 nodes=81192737852
+done 2000/2899 rows2=911929 rows3=346 rows4=480 rows5=480 nodes=92938819788
+rep 2005: rows5=48 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 2100/2899 rows2=998681 rows3=372 rows4=528 rows5=528 nodes=104287938927
+rep 2185: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 2192: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 2193: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 2196: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 2200/2899 rows2=1069814 rows3=444 rows4=624 rows5=624 nodes=112558983421
+rep 2229: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 2233: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 2300/2899 rows2=1157929 rows3=470 rows4=672 rows5=672 nodes=124573176458
+done 2400/2899 rows2=1246799 rows3=470 rows4=672 rows5=672 nodes=136465955325
+done 2500/2899 rows2=1334464 rows3=470 rows4=672 rows5=672 nodes=148139561644
+rep 2572: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 2573: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 2600/2899 rows2=1414670 rows3=512 rows4=720 rows5=720 nodes=158084977281
+rep 2636: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 2646: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 2700/2899 rows2=1486868 rows3=536 rows4=768 rows5=768 nodes=166247024895
+done 2800/2899 rows2=1568909 rows3=540 rows4=768 rows5=768 nodes=175033130888
+done 2899/2899 rows2=1614051 rows3=542 rows4=768 rows5=768 nodes=179055572930
+FINAL z10a0 range 0..2899 rows2=1614051 rows3=542 rows4=768 rows5(arrays)=768
+rejected by the dual condition: 336
+FINAL10 (this run only, not resumed counts) rows6=0 rows7=0 rows8=0 rows9=0 rows10(full arrays)=0

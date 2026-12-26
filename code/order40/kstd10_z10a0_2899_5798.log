@@ -1,0 +1,38 @@
+automorphisms used 4, BB=1
+case z10a0: |K|=10, half-2 configurations 69380, partitions(self<=4) 69380, canonical with a match 1259, rows before symmetry (half 2 reduced) 117995, row-1 representatives 5798
+done 2900/5798 rows2=234 rows3=0 rows4=0 rows5=0 nodes=11736966
+rep 2927: rows5=48 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 2928: rows5=48 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 3000/5798 rows2=81195 rows3=48 rows4=96 rows5=96 nodes=9380575940
+done 3100/5798 rows2=172336 rows3=48 rows4=96 rows5=96 nodes=21931247425
+done 3200/5798 rows2=252629 rows3=88 rows4=96 rows5=96 nodes=31429210767
+rep 3242: rows5=192 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 3259: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 3263: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 3300/5798 rows2=349160 rows3=256 rows4=336 rows5=336 nodes=44893141267
+done 3400/5798 rows2=428916 rows3=264 rows4=336 rows5=336 nodes=54929304720
+done 3500/5798 rows2=517665 rows3=266 rows4=336 rows5=336 nodes=67286653206
+done 3600/5798 rows2=606415 rows3=266 rows4=336 rows5=336 nodes=79118309849
+done 3700/5798 rows2=660782 rows3=278 rows4=336 rows5=336 nodes=85398155219
+done 3800/5798 rows2=723406 rows3=278 rows4=336 rows5=336 nodes=93186339624
+rep 3828: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 3833: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 3846: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 3847: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 3900/5798 rows2=807453 rows3=356 rows4=432 rows5=432 nodes=104716572733
+done 4000/5798 rows2=867997 rows3=356 rows4=432 rows5=432 nodes=112576820661
+done 4100/5798 rows2=953995 rows3=358 rows4=432 rows5=432 nodes=124172992767
+rep 4108: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 4109: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 4200/5798 rows2=1021155 rows3=382 rows4=480 rows5=480 nodes=132995607629
+rep 4296: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 4300/5798 rows2=1105145 rows3=402 rows4=504 rows5=504 nodes=144213962180
+rep 4300: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 4302: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 4309: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 4342: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 4345: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 4400/5798 rows2=1194615 rows3=480 rows4=624 rows5=624 nodes=156712614838
+done 4500/5798 rows2=1272885 rows3=480 rows4=624 rows5=624 nodes=166263382469
+done 4600/5798 rows2=1360233 rows3=480 rows4=624 rows5=624 nodes=178393233773
+done 4700/5798 rows2=1442909 rows3=504 rows4=624 rows5=624 nodes=189390617210

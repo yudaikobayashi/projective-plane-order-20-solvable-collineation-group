@@ -1,0 +1,29 @@
+automorphisms used 4, BB=1
+case z10a0: |K|=10, half-2 configurations 69380, partitions(self<=4) 69380, canonical with a match 1259, rows before symmetry (half 2 reduced) 117995, row-1 representatives 5798
+done 4800/5798 rows2=1533554 rows3=544 rows4=624 rows5=624 nodes=202219236816
+done 4900/5798 rows2=1619931 rows3=546 rows4=624 rows5=624 nodes=213841366829
+rep 4958: rows5=96 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 5000/5798 rows2=1704231 rows3=658 rows4=720 rows5=720 nodes=224782939327
+rep 5023: rows5=192 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 5100/5798 rows2=1800715 rows3=780 rows4=912 rows5=912 nodes=237187014346
+done 5200/5798 rows2=1895929 rows3=780 rows4=912 rows5=912 nodes=250918600563
+rep 5293: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 5295: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 5300/5798 rows2=1981157 rows3=804 rows4=960 rows5=960 nodes=261811531382
+rep 5374: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 5377: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 5400/5798 rows2=2066606 rows3=834 rows4=1008 rows5=1008 nodes=273612784998
+rep 5402: rows5=192 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 5500/5798 rows2=2147478 rows3=1008 rows4=1200 rows5=1200 nodes=284522820188
+done 5600/5798 rows2=2236823 rows3=1036 rows4=1200 rows5=1200 nodes=296985686961
+rep 5625: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 5627: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 5700/5798 rows2=2339383 rows3=1072 rows4=1248 rows5=1248 nodes=312529976842
+rep 5721: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 5722: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 5759: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+rep 5762: rows5=24 rows6=0 rows7=0 rows8=0 rows9=0 rows10=0
+done 5798/5798 rows2=2427028 rows3=1142 rows4=1344 rows5=1344 nodes=325349134598
+FINAL z10a0 range 2899..5798 rows2=2427028 rows3=1142 rows4=1344 rows5(arrays)=1344
+rejected by the dual condition: 1134
+FINAL10 (this run only, not resumed counts) rows6=0 rows7=0 rows8=0 rows9=0 rows10(full arrays)=0
