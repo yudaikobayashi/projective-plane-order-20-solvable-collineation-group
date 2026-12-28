@@ -1,0 +1,6 @@
+Program 1       : classes 1471625  4th rows 21899733  5th rows 23  classes by largest number of rows {3: 24, 4: 1471581, 5: 20}  complete 0  nodes 2183273665098  largest class 28389758 nodes
+Program 2, run A: classes 1471625  4th rows 21919438  5th rows 13  classes by largest number of rows {3: 37, 4: 1471575, 5: 13}  complete 0  nodes 2215612436504  largest class 41857938 nodes
+Program 2, run B: classes 1471625  4th rows 21899733  5th rows 23  classes by largest number of rows {3: 24, 4: 1471581, 5: 20}  complete 0  nodes 2183273665098  largest class 28389758 nodes
+Program 1 against run B: classes with a different line (rows, largest number of rows, nodes, complete): 0
+classes with 5 rows in ext*.txt: 20 (the same classes as in the logs; no 6th row)
+Program 2, enumeration: tasks 361  orthomorphisms 7043328000  representatives 1471625  nodes 129667603997

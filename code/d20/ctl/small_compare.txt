@@ -1,0 +1,26 @@
+brute groups/z5.txt: |Orth|=3 |E|=3 triangles=1 omega=3
+phase2 reps [0,1): nodes=9 Msum=2 Mmax=2  |E(Orth)|=3 (if full range) #triangles=1  omega=3  hist: 3:1  (4.30s wall)
+brute groups/z7.txt: |Orth|=19 |E|=10 triangles=10 omega=5
+phase2 reps [0,3): nodes=104 Msum=8 Mmax=4  |E(Orth)|=10 (if full range) #triangles=10  omega=5  hist: 1:1 5:2  (4.45s wall)
+brute groups/z2x2.txt: |Orth|=2 |E|=1 triangles=0 omega=2
+phase2 reps [0,1): nodes=4 Msum=1 Mmax=1  |E(Orth)|=1 (if full range) #triangles=0  omega=2  hist: 2:1  (4.57s wall)
+brute groups/z2x2x2.txt: |Orth|=48 |E|=288 triangles=160 omega=6
+phase2 reps [0,1): nodes=112 Msum=12 Mmax=12  |E(Orth)|=288 (if full range) #triangles=160  omega=6  hist: 6:1  (4.07s wall)
+brute groups/z2x4.txt: |Orth|=48 |E|=48 triangles=0 omega=2
+phase2 reps [0,1): nodes=77 Msum=2 Mmax=2  |E(Orth)|=48 (if full range) #triangles=0  omega=2  hist: 2:1  (4.79s wall)
+brute groups/d8.txt: |Orth|=48 |E|=0 triangles=0 omega=1
+phase2 reps [0,1): nodes=76 Msum=0 Mmax=0  |E(Orth)|=0 (if full range) #triangles=0  omega=1  hist: 1:1  (4.01s wall)
+brute groups/q8.txt: |Orth|=48 |E|=0 triangles=0 omega=1
+phase2 reps [0,1): nodes=79 Msum=0 Mmax=0  |E(Orth)|=0 (if full range) #triangles=0  omega=1  hist: 1:1  (1.84s wall)
+brute groups/z9.txt: |Orth|=225 |E|=0 triangles=0 omega=1
+phase2 reps [0,4): nodes=969 Msum=0 Mmax=0  |E(Orth)|=0 (if full range) #triangles=0  omega=1  hist: 1:4  (1.98s wall)
+brute groups/z3x3.txt: |Orth|=249 |E|=1248 triangles=800 omega=7
+phase2 reps [0,6): nodes=1846 Msum=134 Mmax=72  |E(Orth)|=1248 (if full range) #triangles=800  omega=7  hist: 2:2 7:4  (1.49s wall)
+brute groups/z11.txt: |Orth|=3441 |E|=2016 triangles=788 omega=9
+phase2 reps [0,11): nodes=26598 Msum=192 Mmax=162  |E(Orth)|=2016 (if full range) #triangles=788  omega=9  hist: 1:5 2:2 3:2 9:2  (1.63s wall)
+brute groups/a4.txt: |Orth|=3840 |E|=0 triangles=0 omega=1
+phase2 reps [0,9): nodes=77856 Msum=0 Mmax=0  |E(Orth)|=0 (if full range) #triangles=0  omega=1  hist: 1:9  (1.99s wall)
+brute groups/d12.txt: |Orth|=6336 |E|=3456 triangles=0 omega=2
+phase2 reps [0,23): nodes=200912 Msum=18 Mmax=4  |E(Orth)|=3456 (if full range) #triangles=0  omega=2  hist: 1:16 2:7  (4.40s wall)
+brute groups/z2x6.txt: |Orth|=16512 |E|=32256 triangles=7680 omega=4
+phase2 reps [0,52): nodes=454746 Msum=255 Mmax=48  |E(Orth)|=32256 (if full range) #triangles=7680  omega=4  hist: 1:23 2:18 3:3 4:8  (4.33s wall)

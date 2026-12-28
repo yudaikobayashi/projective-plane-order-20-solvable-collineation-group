@@ -1,0 +1,6 @@
+98903 refuted nodes=1552312 maxrows=5 S: row4=20(N=1309042) row5=1(N=242556) row6=0(N=714)
+580403 refuted nodes=1496969 maxrows=5 S: row4=15(N=1313994) row5=1(N=182249) row6=0(N=726)
+599331 refuted nodes=1494171 maxrows=5 S: row4=15(N=1311384) row5=1(N=182052) row6=0(N=735)
+683327 refuted nodes=1464933 maxrows=5 S: row4=14(N=1296544) row5=1(N=167710) row6=0(N=679)
+1017671 refuted nodes=1566499 maxrows=5 S: row4=23(N=1286479) row5=1(N=279323) row6=0(N=697)
+1036843 refuted nodes=1488132 maxrows=5 S: row4=15(N=1306933) row5=1(N=180514) row6=0(N=685)

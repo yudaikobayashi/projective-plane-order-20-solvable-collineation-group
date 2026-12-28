@@ -1,0 +1,1 @@
+run ../d20.reps mode 1 part 1/4: finished, 367906 classes, 545863297261 nodes, 18598s

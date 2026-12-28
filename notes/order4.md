@@ -18,6 +18,8 @@
 5. A Sylow 2-subgroup of G is 1, Z₂, Z₄, Z₂², Z₄ × Z₂, Z₄ × Z₄ or Z₄ ⋊ Z₄.
 6. If a 2-subgroup S contains an element of order 4, all its involutions have the same centre C and the same axis ℓ, Ω = Ω₁(S) ≤ E(C, ℓ), and S/Ω is semiregular on ℓ ∖ {C} and on the lines ≠ ℓ through C.
 
+*Note (2026-12-28) on Theorem C2.* D₂₀ (the dihedral group of order 20) is excluded by Theorem D20 of [`d20.md`](d20.md) (by hand + computer, two independent programs): there is no (D₂₀, 20, 1)-difference matrix with 20 rows, so E(C, ℓ) ≇ D₂₀, and G has no subgroup isomorphic to D₂₀ at all. So E(C, ℓ) is 1, Z₂, Z₂², Z₅, Z₁₀, D₁₀ or Z₂ × Z₁₀. Theorem D20 is not used in this note (the group Q ≅ D₂₀ of §6 is a quotient of H, not a subgroup of G).
+
 **Theorem 80.** G has no {2, 5}-subgroup of order 80. Hence a {2, 5}-subgroup whose order is divisible by 5 has order 5, 10, 20, 25, 40, 50 or 100 (with Corollary 12.6 of [`order200.md`](order200.md)); the 2-subgroups are those of Theorem C5, of order at most 16.
 
 **Proposition 100a.** Let H ≤ G have order 100 with Sylow 2-subgroup Z₂², and suppose some subgroup of order 5 of H consists of elations. Then there is a contradiction. In particular Z₂ × Z₅₀ and Z₅ × D₂₀ do not occur, and in Z₁₀ × Z₁₀ no subgroup of order 5 consists of elations.

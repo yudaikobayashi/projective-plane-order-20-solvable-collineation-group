@@ -1,0 +1,21 @@
+1000 refuted nodes=2449129 maxrows=4 row4: N=2178266 S=12 row5: N=270863 S=0 row6: S=0 found=0
+74571 refuted nodes=2484514 maxrows=4 row4: N=2185003 S=13 row5: N=299511 S=0 row6: S=0 found=0
+148142 refuted nodes=2426633 maxrows=4 row4: N=2196118 S=10 row5: N=230515 S=0 row6: S=0 found=0
+221713 refuted nodes=2551483 maxrows=4 row4: N=2193299 S=16 row5: N=358184 S=0 row6: S=0 found=0
+295284 refuted nodes=2572999 maxrows=4 row4: N=2211346 S=16 row5: N=361653 S=0 row6: S=0 found=0
+368855 refuted nodes=2712247 maxrows=4 row4: N=2194361 S=23 row5: N=517886 S=0 row6: S=0 found=0
+442426 refuted nodes=2531409 maxrows=4 row4: N=2214609 S=14 row5: N=316800 S=0 row6: S=0 found=0
+515997 refuted nodes=2494499 maxrows=4 row4: N=2221331 S=12 row5: N=273168 S=0 row6: S=0 found=0
+589568 refuted nodes=2520606 maxrows=4 row4: N=2204107 S=14 row5: N=316499 S=0 row6: S=0 found=0
+663139 refuted nodes=2519449 maxrows=4 row4: N=2204522 S=14 row5: N=314927 S=0 row6: S=0 found=0
+736710 refuted nodes=2474800 maxrows=4 row4: N=2199668 S=12 row5: N=275132 S=0 row6: S=0 found=0
+810281 refuted nodes=2513629 maxrows=4 row4: N=2171181 S=15 row5: N=342448 S=0 row6: S=0 found=0
+883852 refuted nodes=2606194 maxrows=4 row4: N=2195570 S=18 row5: N=410624 S=0 row6: S=0 found=0
+957423 refuted nodes=2486035 maxrows=4 row4: N=2166976 S=14 row5: N=319059 S=0 row6: S=0 found=0
+1030994 refuted nodes=2531936 maxrows=4 row4: N=2212504 S=14 row5: N=319432 S=0 row6: S=0 found=0
+1104565 refuted nodes=2719198 maxrows=4 row4: N=2197986 S=23 row5: N=521212 S=0 row6: S=0 found=0
+1178136 refuted nodes=2442444 maxrows=4 row4: N=2237444 S=9 row5: N=205000 S=0 row6: S=0 found=0
+1251707 refuted nodes=2471704 maxrows=4 row4: N=2198905 S=12 row5: N=272799 S=0 row6: S=0 found=0
+1325278 refuted nodes=2575156 maxrows=4 row4: N=2208597 S=16 row5: N=366559 S=0 row6: S=0 found=0
+1398849 refuted nodes=2373373 maxrows=4 row4: N=2214954 S=7 row5: N=158419 S=0 row6: S=0 found=0
+# list: reps=20 totalNodes=50457437 mean=2522872 complete=0 maxrows=4 time=73.6s (6.86e+05 nodes/s)

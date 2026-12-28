@@ -1,0 +1,11 @@
+1000 refuted nodes=2449129 maxrows=4 row4: N=2178266 S=12 row5: N=270863 S=0 row6: S=0 found=0
+148143 refuted nodes=2560203 maxrows=4 row4: N=2192786 S=16 row5: N=367417 S=0 row6: S=0 found=0
+295286 refuted nodes=2467007 maxrows=4 row4: N=2195787 S=12 row5: N=271220 S=0 row6: S=0 found=0
+442429 refuted nodes=2479915 maxrows=4 row4: N=2229207 S=11 row5: N=250708 S=0 row6: S=0 found=0
+589572 refuted nodes=2634932 maxrows=4 row4: N=2206486 S=19 row5: N=428446 S=0 row6: S=0 found=0
+736715 refuted nodes=2475635 maxrows=4 row4: N=2203338 S=12 row5: N=272297 S=0 row6: S=0 found=0
+883858 refuted nodes=2497631 maxrows=4 row4: N=2201142 S=13 row5: N=296489 S=0 row6: S=0 found=0
+1031001 refuted nodes=2573640 maxrows=4 row4: N=2211749 S=16 row5: N=361891 S=0 row6: S=0 found=0
+1178144 refuted nodes=2707357 maxrows=4 row4: N=2205297 S=22 row5: N=502060 S=0 row6: S=0 found=0
+1325287 refuted nodes=2597463 maxrows=4 row4: N=2207250 S=17 row5: N=390213 S=0 row6: S=0 found=0
+# list: reps=10 totalNodes=25442912 mean=2544291 complete=0 maxrows=4 time=17.9s (1.42e+06 nodes/s)

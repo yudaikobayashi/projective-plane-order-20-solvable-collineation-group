@@ -1,0 +1,6 @@
+group ok: dihedral of order 20, |Aut|=40
+records=1471625 all orthomorphisms, strictly increasing, lex-min; sum of orbit sizes=7043328000 (expected |Orth(D20)|=7043328000) OK
+
+real	1m50.869s
+user	0m0.015s
+sys	0m0.000s

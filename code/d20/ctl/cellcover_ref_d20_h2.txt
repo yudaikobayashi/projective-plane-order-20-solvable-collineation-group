@@ -1,0 +1,21 @@
+1000 refuted nodes=2636903 maxrows=4 row4: N=2189916 S=20 row5: N=446987 S=0 row6: S=0 found=0
+74571 refuted nodes=2527256 maxrows=4 row4: N=2213355 S=14 row5: N=313901 S=0 row6: S=0 found=0
+148142 refuted nodes=2334900 maxrows=4 row4: N=2109296 S=10 row5: N=225604 S=0 row6: S=0 found=0
+221713 refuted nodes=2477497 maxrows=4 row4: N=2162117 S=14 row5: N=315380 S=0 row6: S=0 found=0
+295284 refuted nodes=2526656 maxrows=4 row4: N=2191900 S=15 row5: N=334756 S=0 row6: S=0 found=0
+368855 refuted nodes=2365148 maxrows=4 row4: N=2188344 S=8 row5: N=176804 S=0 row6: S=0 found=0
+442426 refuted nodes=2596857 maxrows=4 row4: N=2150177 S=20 row5: N=446680 S=0 row6: S=0 found=0
+515997 refuted nodes=2507444 maxrows=4 row4: N=2148941 S=16 row5: N=358503 S=0 row6: S=0 found=0
+589568 refuted nodes=2593745 maxrows=4 row4: N=2167319 S=19 row5: N=426426 S=0 row6: S=0 found=0
+663139 refuted nodes=2460404 maxrows=4 row4: N=2149178 S=14 row5: N=311226 S=0 row6: S=0 found=0
+736710 refuted nodes=2445871 maxrows=4 row4: N=2134989 S=14 row5: N=310882 S=0 row6: S=0 found=0
+810281 refuted nodes=2581681 maxrows=4 row4: N=2114120 S=21 row5: N=467561 S=0 row6: S=0 found=0
+883852 refuted nodes=2561881 maxrows=4 row4: N=2140394 S=19 row5: N=421487 S=0 row6: S=0 found=0
+957423 refuted nodes=2564213 maxrows=4 row4: N=2163409 S=18 row5: N=400804 S=0 row6: S=0 found=0
+1030994 refuted nodes=2426955 maxrows=4 row4: N=2159830 S=12 row5: N=267125 S=0 row6: S=0 found=0
+1104565 refuted nodes=2486955 maxrows=4 row4: N=2151344 S=15 row5: N=335611 S=0 row6: S=0 found=0
+1178136 refuted nodes=2415240 maxrows=4 row4: N=2145452 S=12 row5: N=269788 S=0 row6: S=0 found=0
+1251707 refuted nodes=2621758 maxrows=4 row4: N=2170958 S=20 row5: N=450800 S=0 row6: S=0 found=0
+1325278 refuted nodes=2454920 maxrows=4 row4: N=2164982 S=13 row5: N=289938 S=0 row6: S=0 found=0
+1398849 refuted nodes=2726697 maxrows=4 row4: N=2187535 S=24 row5: N=539162 S=0 row6: S=0 found=0
+# refute: reps=20 totalNodes=50312981 mean=2515649 complete=0 maxrows=4 time=90.9s (5.54e+05 nodes/s)

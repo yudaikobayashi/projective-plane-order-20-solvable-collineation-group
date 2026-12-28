@@ -1,0 +1,21 @@
+1471605 refuted nodes=1758788 maxrows=4 row4: N=1332128 S=35 row5: N=426660 S=0 row6: S=0 found=0
+1471606 refuted nodes=1544094 maxrows=4 row4: N=1336326 S=17 row5: N=207768 S=0 row6: S=0 found=0
+1471607 refuted nodes=1676548 maxrows=4 row4: N=1335021 S=28 row5: N=341527 S=0 row6: S=0 found=0
+1471608 refuted nodes=1330141 maxrows=3 row4: N=1330141 S=0 row5: N=0 S=0 row6: S=0 found=0
+1471609 refuted nodes=1334075 maxrows=3 row4: N=1334075 S=0 row5: N=0 S=0 row6: S=0 found=0
+1471610 refuted nodes=1330779 maxrows=3 row4: N=1330779 S=0 row5: N=0 S=0 row6: S=0 found=0
+1471611 refuted nodes=1402506 maxrows=3 row4: N=1402506 S=0 row5: N=0 S=0 row6: S=0 found=0
+1471612 refuted nodes=2701671 maxrows=4 row4: N=1402360 S=101 row5: N=1299311 S=0 row6: S=0 found=0
+1471613 refuted nodes=2707072 maxrows=4 row4: N=1401676 S=102 row5: N=1305396 S=0 row6: S=0 found=0
+1471614 refuted nodes=2068344 maxrows=4 row4: N=1411156 S=53 row5: N=657188 S=0 row6: S=0 found=0
+1471615 refuted nodes=2854129 maxrows=4 row4: N=1392138 S=115 row5: N=1461991 S=0 row6: S=0 found=0
+1471616 refuted nodes=2914222 maxrows=4 row4: N=1400475 S=119 row5: N=1513747 S=0 row6: S=0 found=0
+1471617 refuted nodes=4207977 maxrows=4 row4: N=1400814 S=217 row5: N=2807163 S=0 row6: S=0 found=0
+1471618 refuted nodes=3800242 maxrows=4 row4: N=1393641 S=187 row5: N=2406601 S=0 row6: S=0 found=0
+1471619 refuted nodes=28389758 maxrows=4 row4: N=1420997 S=2145 row5: N=26968761 S=0 row6: S=0 found=0
+1471620 refuted nodes=2214943 maxrows=4 row4: N=1422195 S=64 row5: N=792748 S=0 row6: S=0 found=0
+1471621 refuted nodes=3525646 maxrows=4 row4: N=1412210 S=162 row5: N=2113436 S=0 row6: S=0 found=0
+1471622 refuted nodes=1961132 maxrows=4 row4: N=1404513 S=45 row5: N=556619 S=0 row6: S=0 found=0
+1471623 refuted nodes=2740680 maxrows=4 row4: N=1415081 S=104 row5: N=1325599 S=0 row6: S=0 found=0
+1471624 refuted nodes=3059319 maxrows=4 row4: N=1410262 S=130 row5: N=1649057 S=0 row6: S=0 found=0
+# list: reps=20 totalNodes=73522066 mean=3676103 complete=0 maxrows=4 time=94.4s (7.79e+05 nodes/s)

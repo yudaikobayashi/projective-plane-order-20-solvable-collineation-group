@@ -1,0 +1,14 @@
+phase1 tasks done this run 20 (task 31 of 288), 243s
+phase1 tasks done this run 40 (task 51 of 288), 517s
+phase1 tasks done this run 60 (task 71 of 288), 784s
+phase1 tasks done this run 80 (task 91 of 288), 1156s
+phase1 tasks done this run 100 (task 111 of 288), 1465s
+phase1 tasks done this run 120 (task 131 of 288), 1934s
+phase1 tasks done this run 140 (task 151 of 288), 2369s
+phase1 tasks done this run 160 (task 172 of 288), 2773s
+phase1 tasks done this run 180 (task 191 of 288), 3096s
+phase1 tasks done this run 200 (task 211 of 288), 3498s
+phase1 tasks done this run 220 (task 231 of 288), 4030s
+phase1 tasks done this run 240 (task 251 of 288), 4488s
+phase1 tasks done this run 260 (task 271 of 288), 4769s
+phase1x n=20 |Aut|=40 |W|=4800 K=2 tasks=288 : nodes(top)=19 nodes(subtrees)=131496735564 |Orth|=7043328000 reps=1471625 sum_orbit=7043328000  (5042.41s wall)

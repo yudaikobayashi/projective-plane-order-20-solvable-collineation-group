@@ -1,0 +1,12 @@
+0 refuted nodes=64 maxrows=3 row4: N=64 S=0 row5: N=0 S=0 row6: S=0 found=0
+1 refuted nodes=76 maxrows=4 row4: N=61 S=1 row5: N=15 S=0 row6: S=0 found=0
+2 refuted nodes=82 maxrows=4 row4: N=66 S=1 row5: N=16 S=0 row6: S=0 found=0
+3 refuted nodes=59 maxrows=3 row4: N=59 S=0 row5: N=0 S=0 row6: S=0 found=0
+4 COMPLETE nodes=154 maxrows=11 row4: N=75 S=1 row5: N=19 S=1 row6: S=1 found=1
+5 refuted nodes=56 maxrows=3 row4: N=56 S=0 row5: N=0 S=0 row6: S=0 found=0
+6 refuted nodes=53 maxrows=3 row4: N=53 S=0 row5: N=0 S=0 row6: S=0 found=0
+7 refuted nodes=55 maxrows=3 row4: N=55 S=0 row5: N=0 S=0 row6: S=0 found=0
+8 refuted nodes=62 maxrows=3 row4: N=62 S=0 row5: N=0 S=0 row6: S=0 found=0
+9 refuted nodes=77 maxrows=4 row4: N=64 S=1 row5: N=13 S=0 row6: S=0 found=0
+10 COMPLETE nodes=389 maxrows=11 row4: N=173 S=22 row5: N=149 S=2 row6: S=1 found=1
+# list: reps=11 totalNodes=1127 mean=102 complete=2 maxrows=11 time=2.1s (5.35e+02 nodes/s)
