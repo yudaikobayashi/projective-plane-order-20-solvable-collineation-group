@@ -157,6 +157,7 @@ Groups that are known not to occur:
 - [`code/t31/`](code/t31/): the programs and logs for Theorem T31, and (in `independent/`) the independent re-computation.
 - [`code/d20/`](code/d20/): the programs and logs for Theorem D20 (one line per class, compressed), and (in `independent/`) the independent re-computation.
 - [`code/charparity2/`](code/charparity2/): controls for Lemmas Q2 and Q3, and (in `independent/`) the re-checks (groups of order 16, the shapes of 2O and SL(2, 3), a second sample for Q3).
+- [`approaches-that-did-not-work/`](approaches-that-did-not-work/): attempts to exclude (C, ℓ)-transitive planes of order 20 through GH(20; EA(4)), and why they stopped.
 
 ## References
 
