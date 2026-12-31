@@ -1,0 +1,52 @@
+Z11 tasks 100/100 |Aut|=10 |W|=660 orthomorphisms=3441 classes=11 sum of orbit sizes=3441 equal=true nodes=19570 stabilisers={1: 3, 2: 4, 10: 2, 110: 1, 220: 1}
+method 1 cells 0: 11/11 classes (100.000%) rate 0.0/s left NaN h | row4 26 row5 3 maxrows {3:6 4:3 11:2} classes>=5rows 2 reaching 11 rows 2 | nodes 814 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 1 cells 1: 11/11 classes (100.000%) rate 0.0/s left NaN h | row4 26 row5 3 maxrows {3:6 4:3 11:2} classes>=5rows 2 reaching 11 rows 2 | nodes 824 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 0: 11/11 classes (100.000%) rate 0.0/s left NaN h | row4 26 row5 3 maxrows {3:6 4:3 11:2} classes>=5rows 2 reaching 11 rows 2 | nodes 1034 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 1: 11/11 classes (100.000%) rate 0.0/s left NaN h | row4 26 row5 3 maxrows {3:6 4:3 11:2} classes>=5rows 2 reaching 11 rows 2 | nodes 1021 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+  cells 0: methods agree class by class (11 classes)
+  cells 1: methods agree class by class (11 classes)
+Z13 tasks 144/144 |Aut|=12 |W|=936 orthomorphisms=79259 classes=117 sum of orbit sizes=79259 equal=true nodes=469944 stabilisers={1: 71, 2: 14, 3: 11, 4: 6, 6: 6, 9: 3, 12: 1, 18: 1, 36: 1, 156: 1, 312: 1, 468: 1}
+method 1 cells 0: 117/117 classes (100.000%) rate 0.0/s left NaN h | row4 212 row5 16 maxrows {3:37 4:73 5:2 6:1 7:1 13:3} classes>=5rows 7 reaching 13 rows 3 | nodes 35312 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 1 cells 1: 117/117 classes (100.000%) rate 0.0/s left NaN h | row4 204 row5 21 maxrows {3:41 4:68 5:3 7:2 13:3} classes>=5rows 8 reaching 13 rows 3 | nodes 34555 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 0: 117/117 classes (100.000%) rate 0.0/s left NaN h | row4 212 row5 10 maxrows {3:37 4:73 5:2 6:1 7:1 13:3} classes>=5rows 7 reaching 13 rows 3 | nodes 51879 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 1: 117/117 classes (100.000%) rate 0.0/s left NaN h | row4 204 row5 15 maxrows {3:41 4:68 5:3 7:2 13:3} classes>=5rows 8 reaching 13 rows 3 | nodes 49946 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+  cells 0: methods agree class by class (117 classes)
+  cells 1: methods agree class by class (117 classes)
+Z3^2 tasks 64/64 |Aut|=48 |W|=2592 orthomorphisms=249 classes=6 sum of orbit sizes=249 equal=true nodes=1303 stabilisers={18: 1, 48: 1, 108: 1, 144: 1, 324: 1, 2592: 1}
+method 1 cells 0: 6/6 classes (100.000%) rate 0.0/s left NaN h | row4 23 row5 4 maxrows {4:2 9:4} classes>=5rows 4 reaching 9 rows 4 | nodes 335 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 1 cells 1: 6/6 classes (100.000%) rate 0.0/s left NaN h | row4 19 row5 7 maxrows {3:1 4:1 9:4} classes>=5rows 4 reaching 9 rows 4 | nodes 347 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 0: 6/6 classes (100.000%) rate 0.0/s left NaN h | row4 23 row5 4 maxrows {4:2 9:4} classes>=5rows 4 reaching 9 rows 4 | nodes 444 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 1: 6/6 classes (100.000%) rate 0.0/s left NaN h | row4 19 row5 5 maxrows {3:1 4:1 9:4} classes>=5rows 4 reaching 9 rows 4 | nodes 426 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+  cells 0: methods agree class by class (6 classes)
+  cells 1: methods agree class by class (6 classes)
+Z2^4 tasks 225/225 |Aut|=20160 |W|=1935360 orthomorphisms=15296512 classes=44 sum of orbit sizes=15296512 equal=true nodes=95741624 stabilisers={1: 1, 2: 7, 4: 3, 5: 1, 6: 8, 8: 2, 10: 1, 12: 4, 18: 4, 24: 3, 32: 1, 72: 2, 96: 1, 108: 1, 216: 1, 288: 1, 480: 1, 1152: 1, 17280: 1}
+method 1 cells 0: 44/44 classes (100.000%) rate 0.0/s left NaN h | row4 8663 row5 557 maxrows {4:5 5:6 6:2 7:1 16:30} classes>=5rows 39 reaching 16 rows 30 | nodes 652147 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 1 cells 1: 44/44 classes (100.000%) rate 0.0/s left NaN h | row4 5730 row5 1134 maxrows {4:5 5:3 8:4 9:2 16:30} classes>=5rows 39 reaching 16 rows 30 | nodes 686583 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 0: 44/44 classes (100.000%) rate 0.0/s left NaN h | row4 8663 row5 479 maxrows {4:5 5:6 6:2 7:1 16:30} classes>=5rows 39 reaching 16 rows 30 | nodes 833296 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+method 2 cells 1: 44/44 classes (100.000%) rate 0.0/s left NaN h | row4 5730 row5 849 maxrows {4:5 5:3 8:4 9:2 16:30} classes>=5rows 39 reaching 16 rows 30 | nodes 799129 dup 0 parts finished 1/1 | ALL DONE, SEE COMPLETE*.txt
+  cells 0: methods agree class by class (44 classes)
+  cells 1: methods agree class by class (44 classes)
+Z2xZ6 tasks 121/121 |Aut|=12 |W|=864 orthomorphisms=16512 classes=52 sum of orbit sizes=16512 equal=true nodes=95742 stabilisers={1: 10, 2: 11, 4: 5, 6: 9, 8: 2, 12: 2, 18: 5, 24: 1, 36: 2, 48: 1, 54: 1, 72: 2, 432: 1}
+method 1 cells 0: 52/52 classes (100.000%) rate 0.0/s left NaN h | row4 33 row5 6 maxrows {3:33 4:15 5:4} classes>=5rows 4 reaching 12 rows 0 | nodes 5913 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 1 cells 1: 52/52 classes (100.000%) rate 0.0/s left NaN h | row4 34 row5 10 maxrows {3:34 4:16 5:2} classes>=5rows 2 reaching 12 rows 0 | nodes 5708 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 2 cells 0: 52/52 classes (100.000%) rate 0.0/s left NaN h | row4 33 row5 6 maxrows {3:33 4:15 5:4} classes>=5rows 4 reaching 12 rows 0 | nodes 7341 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 2 cells 1: 52/52 classes (100.000%) rate 0.0/s left NaN h | row4 34 row5 10 maxrows {3:34 4:16 5:2} classes>=5rows 2 reaching 12 rows 0 | nodes 7164 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+  cells 0: methods agree class by class (52 classes)
+  cells 1: methods agree class by class (52 classes)
+D12 tasks 121/121 |Aut|=12 |W|=864 orthomorphisms=6336 classes=23 sum of orbit sizes=6336 equal=true nodes=64927 stabilisers={1: 3, 2: 4, 4: 5, 6: 2, 8: 4, 12: 1, 16: 1, 24: 2, 48: 1}
+method 1 cells 0: 23/23 classes (100.000%) rate 0.0/s left NaN h | row4 4 row5 0 maxrows {3:20 4:3} classes>=5rows 0 reaching 12 rows 0 | nodes 2380 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 1 cells 1: 23/23 classes (100.000%) rate 0.0/s left NaN h | row4 1 row5 0 maxrows {3:22 4:1} classes>=5rows 0 reaching 12 rows 0 | nodes 2146 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 2 cells 0: 23/23 classes (100.000%) rate 0.0/s left NaN h | row4 4 row5 0 maxrows {3:20 4:3} classes>=5rows 0 reaching 12 rows 0 | nodes 2620 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 2 cells 1: 23/23 classes (100.000%) rate 0.0/s left NaN h | row4 1 row5 0 maxrows {3:22 4:1} classes>=5rows 0 reaching 12 rows 0 | nodes 2237 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+  cells 0: methods agree class by class (23 classes)
+  cells 1: methods agree class by class (23 classes)
+A4 tasks 121/121 |Aut|=24 |W|=1728 orthomorphisms=3840 classes=9 sum of orbit sizes=3840 equal=true nodes=57307 stabilisers={1: 1, 2: 1, 3: 1, 6: 1, 9: 1, 24: 1, 27: 1, 54: 1, 72: 1}
+method 1 cells 0: 9/9 classes (100.000%) rate 0.0/s left NaN h | row4 0 row5 0 maxrows {3:9} classes>=5rows 0 reaching 12 rows 0 | nodes 843 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 1 cells 1: 9/9 classes (100.000%) rate 0.0/s left NaN h | row4 0 row5 0 maxrows {3:9} classes>=5rows 0 reaching 12 rows 0 | nodes 866 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 2 cells 0: 9/9 classes (100.000%) rate 0.0/s left NaN h | row4 0 row5 0 maxrows {3:9} classes>=5rows 0 reaching 12 rows 0 | nodes 843 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+method 2 cells 1: 9/9 classes (100.000%) rate 0.0/s left NaN h | row4 0 row5 0 maxrows {3:9} classes>=5rows 0 reaching 12 rows 0 | nodes 866 dup 0 parts finished 1/1 | ALL DONE, no class reaches all rows
+  cells 0: methods agree class by class (9 classes)
+  cells 1: methods agree class by class (9 classes)
+D20 classes: 20 with 5 rows + 200 random
+# 220 classes 577397858 nodes 17.8s 3.248e7 nodes/s 80.81 ms/class
+D20: row4, row5, maxrows equal in all 220 classes

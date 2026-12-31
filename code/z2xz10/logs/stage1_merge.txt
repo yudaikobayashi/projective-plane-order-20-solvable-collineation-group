@@ -1,0 +1,1 @@
+﻿Z2x2x5.txt tasks 361/361 |Aut|=24 |W|=2880 orthomorphisms=34864619520 classes=12119401 sum of orbit sizes=34864619520 equal=true nodes=233382318639 stabilisers={1: 12092399, 2: 26511, 3: 48, 4: 359, 6: 30, 8: 33, 10: 1, 12: 7, 16: 6, 20: 2, 24: 1, 30: 1, 32: 1, 40: 1, 480: 1}

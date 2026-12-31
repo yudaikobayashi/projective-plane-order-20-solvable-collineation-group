@@ -1,0 +1,6 @@
+# 1000 classes 2544620065 nodes 80.2s 3.172e7 nodes/s 80.23 ms/class
+# 409 classes 1038401753 nodes 39.5s 2.630e7 nodes/s 96.53 ms/class
+uniform: row4,row5,maxrows,complete equal in 1000 classes
+symmetric: equal in 409 classes
+slice2: equal in 600 classes
+nodes/class, first 600: 2.54421e+06

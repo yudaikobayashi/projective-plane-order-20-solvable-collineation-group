@@ -1,0 +1,1 @@
+12119401/12119401 classes (100.000%) rate 0.0/s left NaN h | row4 4363754150 row5 181692 maxrows {4:11939256 5:180145} classes>=5rows 180145 reaching 20 rows 0 | nodes 30842231889876 dup 0 parts finished 12/12 | ALL DONE, no class reaches all rows

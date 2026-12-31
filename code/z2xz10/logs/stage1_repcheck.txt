@@ -1,0 +1,1 @@
+﻿group ok: Z2^2 x Z5, |Aut|=24 |W|=2880 records=12119401 all orthomorphisms, strictly increasing, lex-min; sum of orbit sizes=34864619520 (expected |Orth(Z2^2xZ5)|=34864619520) OK
